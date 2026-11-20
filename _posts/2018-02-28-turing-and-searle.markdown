@@ -109,7 +109,7 @@ Despite Turing's inspiring attempt to sideline it, the metaphysics of mind is a 
 	<div>
 		This was my first original philosophical argument. (The original version of it was much less clear though.)
 		<br><br>
-		These days I wouldn't use infallibilism as the baseball bat I did just there ("<i>Searle isn't certain so Searle doesn't know</i>."); I'd go for probabilism instead. That is, I think I now deny my premise (4).
+		These days I wouldn't use infallibilism as the baseball bat I did just there ("<i>Searle isn't certain so Searle doesn't know</i>."); I'd go for probabilism instead. That is, I think I now deny my premise (4). But you can patch the argument quite easily by just claiming that Searle doesn't have knowledge of the subjective experience of nonhumans, or (more redundantly) of syntactic systems.
 		<br><br>
 		And I'd say more about Searle's odd dichotomy between representational machines who are 'pure' syntax vs those which are fully semantic. But I've mostly left it as it was because I enjoy it.<br><br>
 	</div>

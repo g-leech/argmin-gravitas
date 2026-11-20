@@ -55,7 +55,7 @@ What gives?
 <div class="accordion">
 	<h3>"Tigers"?</h3>
 	<div>
-		The title alludes to the "<a href="https://qz.com/china-six-tigers-ai-startup-zhipu-moonshot-minimax-01ai-1851768509">6 AI Tigers</a>" named in business rags as DeepSeek, Moonshot, Z.ai, MiniMax, StepFun, and 01.ai. (This is because they're trying to hype startups specifically; the conglomerates Alibaba and Baidu are <i>way</i> more relevant than the latter two.)
+		The title alludes to the "<a href="https://qz.com/china-six-tigers-ai-startup-zhipu-moonshot-minimax-01ai-1851768509">6 AI Tigers</a>" named in business rags as Baichuan, Moonshot, Z.ai, MiniMax, StepFun, and 01.ai. (This is because they're trying to hype startups specifically; the startup DeepSeek and conglomerates Alibaba and Baidu are <i>way</i> more relevant than most of these.)
 	</div>
 	<h3>Filtered evidence</h3>
 	<div>
