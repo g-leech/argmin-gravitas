@@ -19,3 +19,5 @@ fi
 docker run --platform=linux/amd64 -v "$(pwd)/_site:/srv/jekyll/_site" argmin-gravitas/jekyll-dev bundle exec jekyll build --config $JEKYLL_CONFIG
 
 echo "Site built successfully into the ./_site directory."
+node -e "console.log('Running bounty claim tests...'); require('./scripts/test-bounty-claims');"
+node -e "console.log('Running bounty claim tests...'); require('./scripts/test-bounty-claims');"
