@@ -464,7 +464,7 @@ One way for generalisation to fail despite apparently strong eval performance is
         <div>
         Qwen3 seems clean on this benchmark, but <a href="https://www.interconnects.ai/p/reinforcement-learning-with-random">multiple lines</a> show that Qwen 2.5 trained on test (or at least rephrased test data and then trained on it). We know this because random rewards work on it nearly as well as correct rewards. This adds no information by definition, so the model must have already known the answers. "<i>Intriguingly, we find that any AIME24 gains achievable from training Qwen models with spurious rewards largely vanish when evaluating on AIME 2025.</i>" Taking the max performance of the random reward curve, they fall 88% [75%, 100%].<br><br>
         <!--  -->
-        Even more damning, <a href="https://arxiv.org/pdf/2507.10532v1#page=2">when</a> you give Qwen2.5-7B the first 40% of a MATH-500 test problem, it can reproduce the remaining 60% of the question word-for-word (with 41.2% accuracy). Llama3.1-8B fails at this completely (2%). <br><br>
+        Even more damning, <a href="https://arxiv.org/pdf/2507.10532v1#page=8">given the first 40%</a> of each MATH-500 problem, Qwen2.5-Math-7B reproduced the rest of the question word-for-word in 196 of 500 cases (39.2%). Qwen2.5-7B did so in 41 cases (8.2%), and Llama3.1-8B in three (0.6%). <br><br>
         <!--  -->
         In <a href="https://arxiv.org/pdf/2505.23281">this paper</a> the QwQ Qwen reasoning model was the worst by far, 60% contaminated.
         </div>
