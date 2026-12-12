@@ -6,7 +6,7 @@ permalink:  /clearer
 date:       2023-08-17  <!--site.time-->
 author:     Gavin
 
-img:        /img/ct.jpeg
+img:        /img/clearer/ct.jpeg
 published:  true
 visible:    1
 quality:    6

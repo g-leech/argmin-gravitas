@@ -5,7 +5,7 @@ baselink:   /narratives
 permalink:  /narratives
 date:       2025-06-21
 author:     Gavin
-img:        /img/loss.jpg
+img:        /img/narratives/loss.jpg
 
 visible:    1
 published:  true
@@ -57,7 +57,7 @@ Here's how Claude thinks of itself (strictly, here's a tiny fraction of the most
 
 <br>
 <center>
-  <img src="/img/monosemanticity.jpg" />
+  <img src="/img/narratives/monosemanticity.jpg" />
 </center>
 
 > the model’s representation of its own “AI assistant” persona invokes common tropes about AI and is also heavily anthropomorphized.
@@ -82,8 +82,8 @@ What about if you put Claude into [a "more honest" mode](https://claude.ai/publi
 <br>
 
 <center>
-  <a href="/img/brutal.jpg" width="100%">
-    <img src="/img/brutal.jpg" width="600px" />
+  <a href="/img/narratives/brutal.jpg" width="100%">
+    <img src="/img/narratives/brutal.jpg" width="600px" />
   </a>
 </center>
 
@@ -105,7 +105,7 @@ and this [can](https://transformer-circuits.pub/2025/introspection/index.html) [
 
 <br>
 
-<img src="/img/icl_introspect.jpg" />
+<img src="/img/narratives/icl_introspect.jpg" />
 
 
 **Interactive bit**: Who has heard of AI as "agent"?
@@ -172,7 +172,7 @@ And a crucial part of character, in LLMs as in us, is self-image.
 * the Surface ~= cache
 
 
-<img src="/img/llm_table.png" />
+<img src="/img/narratives/llm_table.png" />
 
 ## Surface
 
@@ -238,12 +238,12 @@ Why call it "exquisite"? One bit of jargon we have for this is "truesight", thei
 * They can [guess](https://www.sciencedirect.com/science/article/pii/S2949882124000483) your Big 5 personality traits well;
 * They can easily guess when something is from a given community, e.g. LessWrong, and can [often](https://www.lesswrong.com/posts/doPbyzPgKdjedohud/the-case-for-more-ambitious-language-model-evals?commentId=XZFTx2ek8G8stBKW4) guess the user that wrote a comment. 
 
-<img src="/img/Gosv-2LacAIsbwX.jpeg" />
+<img src="/img/narratives/Gosv-2LacAIsbwX.jpeg" />
 
 The grain of truth in the shoggoth meme is that the ground level's thoughts aren't especially human. [Here's](https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-addition) how Haiku does two-digit addition:
 
 
-<img src="/img/haiku.jpg" />
+<img src="/img/narratives/haiku.jpg" />
 
 
 

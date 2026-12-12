@@ -5,7 +5,7 @@ baselink:		/data-science
 permalink:		/data-science/
 date:   		2017-01-28  <!--site.time-->
 author:			Gavin	
-img:			/img/smolRelation.png
+img:			/img/data-science/smolRelation.png
 
 visible:		1
 
@@ -27,7 +27,7 @@ started:    	2017
 
 <div style="text-align:center">
 
-	<img src="/img/relation.png" style="height:60%;width:60%;"/><br>
+	<img src="/img/data-science/relation.png" style="height:60%;width:60%;"/><br>
 	<small>(c) Larry Leemis (2008) <a href="#fn:7" id="fnref:7">7</a></small>
 
 </div><br><br>

@@ -19,7 +19,7 @@ categories: review, scary-futurism, epistemology
 ---
 
 <center>
-	<img src="img/flu.jpg" width="35%" />
+	<img src="img/flu/flu.jpg" width="35%" />
 </center>
 
 {%	include flu/links.md		%}

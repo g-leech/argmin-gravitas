@@ -6,7 +6,7 @@ permalink:  /ai-ethics
 date:       2020-05-30
 author:     Gavin
 
-img:        /img/jessica-m-cooper.png
+img:        /img/ai-ethics/jessica-m-cooper.png
 published:  true
 visible:    1
 
@@ -118,7 +118,7 @@ Our choice of timeframe has intense practical consequences. From a short-term vi
 The worry about counterproductive work from the section above applies equally to short-termism. It would be quite a coincidence if picking the thing which is most politically palatable, which improves matters in the short-run was also the thing that helped us most in the long-run. One example of a short-term gain which could have perverse long-term effect is the present trend towards <a href="{{fort}}">national or (bloc) AI strategies</a> in the pursuit of local (zero-sum) economic or military gain, which could easily lead to an AI 'arms race' in which safety falls by the wayside. That said, there are plenty of opportunities which seem robustly good on all views, like increasing the transparency of AI.
 
 <center>
-	<img src="/img/whitt.png" /><br><br>
+	<img src="/img/ai-ethics/whitt.png" /><br><br>
 	<!--  -->
 	Sketch of a unified ethics of AI from <a href="{{prunkl}}">Prunkl & Whittlestone</a>.
 </center>

@@ -6,7 +6,7 @@ permalink:  /zhang
 date:       2017-01-22  <!--site.time-->
 author:     Gavin
 
-img:        /img/twins.jpg
+img:        /img/zhang/twins.jpg
 published:  true
 visible:    1
 quality:    3

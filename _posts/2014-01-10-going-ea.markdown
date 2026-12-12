@@ -25,7 +25,7 @@ categories: the-maths-of-goodness, becoming
 
 
 <div style="text-align: center;">
-<img src="/img/Meghan-Howland-Ennui-2012.jpg" width="60%" />
+<img src="/img/ea-origin/Meghan-Howland-Ennui-2012.jpg" width="60%" />
 <!--  -->
 <br>
 <span style="font-size: small;">

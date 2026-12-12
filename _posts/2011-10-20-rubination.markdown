@@ -5,7 +5,7 @@ baselink:   /rubin
 permalink:  /rubin
 date:       2011-10-20
 author:     Gavin   
-img:        /img/rubin.jpg
+img:        /img/rubin/rubin.jpg
 
 visible:    1
 published:  true
@@ -26,7 +26,7 @@ categories:	music, criticism, lists
 
 
 <center>
-	<img src="/img/rubin.jpg" /><br><br>
+	<img src="/img/rubin/rubin.jpg" /><br><br>
 	<h3><a href="{{playlist}}">Playlist</a></h3>
 </center>
 
@@ -230,7 +230,7 @@ Tucker Zimmerman (& Big Thief) on Dance of Love
 
 
 <center>
-	<img src="/img/rubin2.jpg" />
+	<img src="/img/rubin/rubin2.jpg" />
 </center>
 <br><br>
 

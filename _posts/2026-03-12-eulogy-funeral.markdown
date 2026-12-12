@@ -5,7 +5,7 @@ baselink:   /eulogy
 permalink:  /eulogy
 date:       2026-03-12
 author:     Gavin
-img:        /img/mam.jpg
+img:        /img/eulogy/mam.jpg
 
 visible:    1
 published:  true

@@ -6,7 +6,7 @@ permalink:  /stopping
 date:       2024-04-03  <!--site.time-->
 author:     Gavin
 
-img:        /img/skylla_og_charybdis.jpg
+img:        /img/stopping/skylla_og_charybdis.jpg
 published:  true
 visible:    1
 quality:    

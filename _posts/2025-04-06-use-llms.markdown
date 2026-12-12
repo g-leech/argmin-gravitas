@@ -5,7 +5,7 @@ baselink:   /llms
 permalink:  /llms
 date:       2025-04-08
 author:     Gavin   
-img:        /img/mmohr.png
+img:        /img/llms/mmohr.png
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Constellation, Berkeley"
 ---
 
 <center>
-	<img src="/img/mmohr.png" /><br>
+	<img src="/img/llms/mmohr.png" /><br>
 	<small>Manfred Mohr, <i>Cubic Limit: P-197</i> (1977)</small>
 </center>
 
@@ -133,7 +133,7 @@ In order of frequency x usefulness:
 * Deep Research is kinda useful. But if Google was as good as it was in 2012 I wouldn't use DR - and also if my employer didn't pay for it I wouldn't. (I _intensely_ resent them diluting the word "deep" and the word "research" to mean stupidly skimming and summarising existing texts. I would probably use it twice as often if I didn't have to play along with this degradation. Actually let me just write a Stylus rule to rename it in the UI.)
 
 <center>
-	<img src="/img/deepresearch.png" />
+	<img src="/img/llms/deepresearch.png" />
 </center>
 
 <br>
@@ -206,7 +206,7 @@ Except... I have a powerful urge to John Henry my way through this age. Let the 
 <br>
 
 <center>
-	<img width="70%" src="/img/ballard.png" />
+	<img width="70%" src="/img/llms/ballard.png" />
 	<br>(This is wrong.)
 </center>
 

@@ -5,7 +5,7 @@ baselink:   /bristol
 permalink:  /bristol
 date:       2024-11-29
 author:     Gavin   
-img:        /img/bris.png
+img:        /img/bristol/bris.png
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Taipei"
 ---
 
 <center>
-	<img width="70%" src="/img/stokes.png" />
+	<img width="70%" src="/img/bristol/stokes.png" />
 </center>
 
 
@@ -51,7 +51,7 @@ I lived in Bristol for 5 years, including one _total_ year (in lockdown). As lon
 	* One of the last places where advertising is viewed as pollution (a 2003-era opinion I miss).
 
 <center>
-	<img src="/img/ttip.png" />
+	<img src="/img/bristol/ttip.png" />
 </center>
 <br>
 
@@ -59,10 +59,10 @@ I lived in Bristol for 5 years, including one _total_ year (in lockdown). As lon
 
 <br>
 
-<img src="/img/arms.png"	/>
+<img src="/img/bristol/arms.png"	/>
 <br>
 
-<img src="/img/weber.png" />
+<img src="/img/bristol/weber.png" />
 
 <br>
 

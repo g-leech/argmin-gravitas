@@ -6,7 +6,7 @@ permalink:  /dark-math
 date:       2023-09-02  <!--site.time-->
 author:     Gavin
 
-img:        /img/astro.jpg
+img:        /img/dark-math/astro.jpg
 published:  true
 visible:    1
 quality:    6
@@ -135,10 +135,10 @@ University maths, physics, engineering are looking under the streetlight
 <br><br>
 
 <center>
-<img width="60%" src="/img/mathmeme1.jpg" /><br>
-<img width="60%" src="/img/mathmeme1point5.jpg" /><br>
-<img width="60%" src="/img/mathmeme2.jpg" /><br>
-<img src="/img/mathmeme3.png" />
+<img width="60%" src="/img/dark-math/mathmeme1.jpg" /><br>
+<img width="60%" src="/img/dark-math/mathmeme1point5.jpg" /><br>
+<img width="60%" src="/img/dark-math/mathmeme2.jpg" /><br>
+<img src="/img/dark-math/mathmeme3.png" />
 </center>
 <!-- https://x.com/aeporreca/status/1669988344980185089 -->
 

@@ -5,7 +5,7 @@ baselink:   /music2024
 permalink:  /music2024
 date:       2025-09-11
 author:     Gavin
-img:        /img/2024m.png
+img:        /img/music2024/2024m.png
 
 visible:    1
 published:  true
@@ -44,7 +44,7 @@ The biggest single difference between the critics and the users is, as ever, hip
 
 People (again, just _the weirdo people who write about music online_) think in genre in a particular tired, decadent way. Here's the top genres on AOTY:
 
-<img src="/img/genre.png" />
+<img src="/img/music2024/genre.png" />
 
 So old. "Plugg" and "rage" are quite new, but both are just minor elaborations on trap; drill is an old minor elaboration. The word "abstract hip hop" is only about 10 years old but it's just backpack and Def Jux again. Cloud rap is again 15 years old but had some new sounds. K-pop has only bombed the west for the last 10 years, but it's just involuted J-pop. The formulaic sound people now call "metalcore" is I guess only 15 years old but really blew up in the last 8 for some reason.
 

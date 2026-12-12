@@ -6,7 +6,7 @@ permalink:  /google
 date:       2024-03-16  <!--site.time-->
 author:     Gavin
 
-img:        /img/google.jpg
+img:        /img/google/google.jpg
 published:  true
 visible:    1
 quality:    
@@ -191,7 +191,7 @@ One particularly powerful trick which deserves a full description: how to find c
 
 <br>
 <center>
-    <img width="90%" src="/img/gleech_masks.png" />
+    <img width="90%" src="/img/google/gleech_masks.png" />
 </center>
 <br>
 

@@ -11,7 +11,7 @@
 		<br><br>
 		<!--  -->
 		<center>
-			<img src="/img/temp.png" width="60%" />
+			<img src="/img/measure/temp.png" width="60%" />
 		</center>
 	</div>
 	<!--  -->

@@ -5,7 +5,7 @@ baselink:   /god
 permalink:  /god
 date:       2025-10-28
 author:     Gavin
-img:        /img/hq720.jpg
+img:        /img/god/hq720.jpg
 
 visible:    1
 published:  true

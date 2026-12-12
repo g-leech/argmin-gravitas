@@ -6,7 +6,7 @@ permalink:  /bayes
 date:       2026-06-20  <!--site.time-->
 author:     Gavin
 
-img:        /img/3ca33b80-6077-11ef-aea1-e764981585c4.jpg
+img:        /img/bayes/3ca33b80-6077-11ef-aea1-e764981585c4.jpg
 published:  true
 visible:    1
 quality:    
@@ -262,12 +262,12 @@ Something makes us fail here, and it's not lack of talent. Humans fail here beca
 		Draw a bunch of Venn diagrams.<br><br>
 		<!--  -->
 		Let $$\Omega$$ be the set of all possible events. Let $$A$$ be some event. Let $$P(A)$$ be its area.<br><br>
-		<img src="/img/bayes-venn-omega.png" alt="Venn diagram: event A inside the sample space Omega"><br><br>
+		<img src="/img/bayes/bayes-venn-omega.png" alt="Venn diagram: event A inside the sample space Omega"><br><br>
 		<!--  -->
 		Let $$P(A \mid B)$$ be the area of A that is inside B: the conditional probability of A given B.<br><br>
 		We can also read | as "zoom". A zoom B.<br><br>
-		<img src="/img/bayes-venn-zoom.png" alt="Venn diagram: the overlap of A and B"><br><br>
-		<img src="/img/bayes-venn-cond.png" alt="Venn diagram: zooming in so that B becomes the whole space"><br><br>
+		<img src="/img/bayes/bayes-venn-zoom.png" alt="Venn diagram: the overlap of A and B"><br><br>
+		<img src="/img/bayes/bayes-venn-cond.png" alt="Venn diagram: zooming in so that B becomes the whole space"><br><br>
 		<!--  -->
 		<b>Interactive</b>: what's $$P(A \mid A)$$? It equals 1 — iff $$P(A) > 0$$.<br><br>
 		Conditioning means to assume true. It is <i>zooming</i> in such that nothing exists except in B.<br><br>

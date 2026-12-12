@@ -6,7 +6,7 @@ permalink:  /pi-tau/
 date:       2017-02-25  <!--site.time-->
 author:     Gavin   
 
-img:        /img/pitau.png
+img:        /img/pi-tau/pitau.png
 published:  true
 visible:	1
 quality:    4
@@ -39,7 +39,7 @@ wordcount:		870
 
 
 
-<img src="/img/pitau.png" />
+<img src="/img/pi-tau/pitau.png" />
 
 <div align="center"><small>polemical circles (2010) by Michael Hartl</small>
 </div><br>

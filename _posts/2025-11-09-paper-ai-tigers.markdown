@@ -5,7 +5,7 @@ baselink:   /paper
 permalink:  /paper
 date:       2025-11-16
 author:     Gavin
-img:        /img/1950-08-Paper_Tiger.png
+img:        /img/paper/1950-08-Paper_Tiger.png
 
 visible:    1
 published:  true
@@ -84,7 +84,7 @@ The [naive view](https://artificialanalysis.ai/) - the benchmark view - is that 
 
 <br>
 <center>
-<img width="80%" src="/img/supposed-parity.jpg" />
+<img width="80%" src="/img/paper/supposed-parity.jpg" />
 </center>
 
 But these benchmarks are not strong evidence about performance on new inputs or the latent (general and unobserved) capabilities. It'd be natural to read "89%" success on a maths benchmark as meaning an 89% probability that it would correctly handle unseen questions of that difficulty in that domain (and indeed this is what [cross-validation](https://en.wikipedia.org/wiki/Empirical_risk_minimization) was originally designed to estimate). But in the kitchen-sink era of AI, where every system has seen a large proportion of all data ever digitised, and so has already seen some variant of many benchmark questions, you can't read it that way.
@@ -489,7 +489,7 @@ outlier and outperforms the expected human-aligned performance by nearly 60%, in
 <!--  -->
 		Claude is adorably confused about this. I didn't even ask it for this analysis:<br><br>
 <!--  -->
-		<img src="/img/adorable.jpg" /><br><br>
+		<img src="/img/paper/adorable.jpg" /><br><br>
 		TODO: Another way to get past goodharting pressure is to look at hard but obscure evals which no one ever reports / which manage to keep the test set private. e.g. <a href="https://x.com/teortaxesTex/status/1988932008693964845">PROOFGRID</a>.
         <br><br>
     <div class="accordion">
@@ -537,7 +537,7 @@ outlier and outperforms the expected human-aligned performance by nearly 60%, in
 
 2026 EDIT: Igor Kotenkov [tests](https://www.ikot.blog/the-illusion-of-parity) Kimi 2.5T on every new benchmark released after its training and finds a huge -24pp deficit compared to OpenAI/Anthropic. 
 
-<img src="/img/kotenkov.jpg" width="50%" />
+<img src="/img/paper/kotenkov.jpg" width="50%" />
 
 <br>
 
@@ -547,7 +547,7 @@ outlier and outperforms the expected human-aligned performance by nearly 60%, in
 
 The DeepSeek R1 32B distill they test is about as good (total area) as o1-mini. Not bad!
 
-<img src="/img/adele.jpg" />
+<img src="/img/paper/adele.jpg" />
 
 TODO: Run Kimi against GPT-5.1.
 
@@ -586,7 +586,7 @@ Also Qwen is famous for 'capability density': the small versions are surprisingl
 
 Distillation is [second-rate](https://www.rohan-paul.com/p/recent-advancements-in-distillation) intelligence, and there's [some](https://www.ft.com/content/a0dfedd1-5255-4fa9-8ccc-1fe01de87ea6) [evidence](https://www.reddit.com/r/LocalLLaMA/comments/1m2w5ge/did_kimi_k2_train_on_claudes_generated_code_i/) that they are distilling off of American models to some extent. See also the excellent Slop Profile from [EQ Bench](https://eqbench.com/creative_writing.html), which estimates that the new Kimi is closer to Claude than its own base model. 
 <br><br>
-<img src="/img/kimi-is-claude.png" />
+<img src="/img/paper/kimi-is-claude.png" />
 <!--  -->
 <!-- Kimi-Instruct is as close in style to o3 as GPT-5 is and Kimi-Thinking is as close to Opus 4 as Sonnet 4.5 is. -->
 <br><br>But anyway I don't claim this is a major factor here, maybe another 5%.
@@ -609,7 +609,7 @@ There are various worse agent benchmarks, and e.g. [the new Kimi](https://moonsh
 
 EDIT: Kimi K2 Thinking [ended up](https://x.com/METR_Evals/status/1991658241932292537/photo/1) at the same task horizon as Sonnet 3.7 (a model 9 months older than it) on HCAST, with an asterisk (the provider they had to use for privacy reasons may well have underelicited the model).
 
-<img src="/img/kimihcast.jpeg" />
+<img src="/img/paper/kimihcast.jpeg" />
 
 ### Harder to elicit?
 
@@ -634,16 +634,16 @@ Distinguish intelligence (max performance), intelligence per token (efficiency),
 
 The 5x discounts I quoted are per-token, not per-success. If you had to use 6x more tokens to get the same quality, then there would be no real discount. And indeed DeepSeek and Qwen (see also anecdote here about [Kimi](https://www.reddit.com/r/LocalLLaMA/comments/1oth5pw/comment/no4kgsp/), uncontested) are very hungry:
 
-<img src="/img/semi-token-hungry.png" />
+<img src="/img/paper/semi-token-hungry.png" />
 
 And in [this](https://artificialanalysis.ai/#output-tokens) graph you can clearly see a 2-4x difference (with Gemini and Kimi K2-base as the big exceptions):
 
-<img src="/img/aa-token-hunger.jpg" />
+<img src="/img/paper/aa-token-hunger.jpg" />
 
 And the resulting cost is a mixed bag:<br><br>
 
 <center>
-	<img width="75%" src="/img/aa-cost.jpg" />
+	<img width="75%" src="/img/paper/aa-cost.jpg" />
 </center>
 
 I won't [use](https://artificialanalysis.ai/#cost) AA's efficiency estimates, because again I think the benchmarks underlying them are bad evidence.
@@ -720,7 +720,7 @@ In the browser, they're actually [slower](https://newsletter.semianalysis.com/p/
 
 And over API, everyone except Anthropic dominate, even in raw token rate (not counting efficiency):
 
-<img src="/img/speed.jpg" />
+<img src="/img/paper/speed.jpg" />
 
 
 <!-- (On the few occasions I've used the Kimi API, it had constant RateLimitErrors but was still faster per token than Claude. But again much worse utility per token!) -->
@@ -733,8 +733,8 @@ There's a pretty big ick factor to the CCP, and the companies are indeed forced 
 
 <br>
 <center>
-	<img src="/img/deepseek-censor.png" />
-	<img src="/img/kimi.jpg" />
+	<img src="/img/paper/deepseek-censor.png" />
+	<img src="/img/paper/kimi.jpg" />
 </center>
 
 But there are [uncensored](https://huggingface.co/perplexity-ai/r1-1776) finetunes from reputable names. But then again see (3): it doesn't make sense for most enterprises to conduct and host finetunes themselves.
@@ -749,7 +749,7 @@ Lambert notes that the people he speaks privately to are really worried about le
 
 [There is something to this](https://arxiv.org/pdf/2411.06032v1) currently (but not a lot given the size of the English internet in the training corpus and the relative lack of soft-post-training skill or effort in Chinese labs):<br><br>
 <center>
-	<img width="56%" src="/img/chinese-values.jpg" />
+	<img width="56%" src="/img/paper/chinese-values.jpg" />
 </center>
 
 But it's valid to assume this will get worse as the CCP get more aware and the companies put more effort into personality and post-training.

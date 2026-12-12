@@ -5,7 +5,7 @@ baselink:	/automatic
 permalink:	/automatic/
 date:   	2016-10-20
 author:		Gavin	
-img:		/img/blueprint.jpg
+img:		/img/automatic/blueprint.jpg
 
 visible:	1
 published: 	true
@@ -26,7 +26,7 @@ argument:   nonvicious/argument.html
 {%	include nonvicious/links.md		%}
 
 
-<div style="text-align:center"><img width="100%" src="/img/blueprint.jpg" /></div>
+<div style="text-align:center"><img width="100%" src="/img/automatic/blueprint.jpg" /></div>
 
 <br><br>
 
@@ -105,8 +105,8 @@ I am not very sure of any of the above; the <a href="{{loGrowth}}">actual stats 
 
 
 
-<div class="separator" style="clear: both; text-align: center;"><a href="/img/awwww.png" imageanchor="1" 
-	style="margin-left: 1em; margin-right: 1em;"><img width="100%" border="0" src="/img/awwww.png" /></a><br><br>
+<div class="separator" style="clear: both; text-align: center;"><a href="/img/automatic/awwww.png" imageanchor="1" 
+	style="margin-left: 1em; margin-right: 1em;"><img width="100%" border="0" src="/img/automatic/awwww.png" /></a><br><br>
 <small>(c) GE Thyer (1988)</small></div>
 
 <br><br>

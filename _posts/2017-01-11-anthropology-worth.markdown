@@ -5,7 +5,7 @@ baselink:   /anthropology
 permalink:  /anthropology/
 date:       2017-01-11  <!--site.time-->
 author:     Gavin   
-img:        /img/smolOlduvai.png
+img:        /img/anthropology/smolOlduvai.png
 
 visible:    1
 
@@ -23,7 +23,7 @@ argument:   anth-argument.html
 
 {%  include anthro/links.md   %}
 
-<img src="/img/Olduvai.jpg" />
+<img src="/img/anthropology/Olduvai.jpg" />
 
 <div align="center">
     <small>Olduvai Gorge (2009), by <a href="{{feans}}">Noel Feans</a></small>

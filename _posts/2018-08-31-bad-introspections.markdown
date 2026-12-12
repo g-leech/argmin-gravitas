@@ -6,7 +6,7 @@ permalink:  /introspect
 date:       2019-08-17
 author:     Gavin
 
-img:        /img/intro.jpg
+img:        /img/introspect/intro.jpg
 published:	true
 visible: 	1
 quality: 	6

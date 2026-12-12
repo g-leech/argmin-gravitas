@@ -5,7 +5,7 @@ baselink:   /emergence
 permalink:  /emergence
 date:       2026-09-28
 author:     Gavin
-img:        /img/sergeant-doakes-james-doakes.png
+img:        /img/emergence/sergeant-doakes-james-doakes.png
 
 visible:    1
 published:  true
@@ -19,7 +19,7 @@ categories: ai
 where:
 ---
 
-In 2018, no program could take arbitrary unstructured English input and give a related continuation of it. In 2019, [one](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) could.
+In 2018, no program could take arbitrary unstructured English input and give a related continuation of it. In 2019, [one](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) could. <a href="#fn:2" id="fnref:2">2</a>
 
 You don't hear so much about these "emergent capabilities" <a href="#fn:1" id="fnref:1">1</a> anymore, partly because things are a lot more intentional now and partly because the new ones are subtle when compared to BERT and GPT-2 _suddenly beginning to understand all of natural language_.
 
@@ -93,7 +93,7 @@ You don't hear so much about these "emergent capabilities" <a href="#fn:1" id="f
     </tr>
     <tr>
       <th scope="row">2026</th>
-      <td><a class="not" href="#ai-eng">(AI eng wasn't emergent)</a></td>
+      <td><a class="not" href="#ai-eng">Semantic tunneling</a></td>
       <td><a href="#latent-reasoning">RL-driven latent reasoning</a></td>
       <td><a href="#cot-shaping">CoT shaping</a><br><a href="#j-space">J-space shaping</a></td>
       <td><a href="#cot-obfuscation">CoT obfuscation</a><br><a href="#self-jailbreaking">Self-jailbreaking</a></td>
@@ -205,6 +205,9 @@ You don't hear so much about these "emergent capabilities" <a href="#fn:1" id="f
 
 ## 2026
 
+* <a id="latent-reasoning"></a>**Semantic tunnelling.** Now, models [can](https://x.com/IonelChiosa/status/2131072612159611191) encode images and videos _in the medium of arbitrary words_, without needing a standard coding scheme, and can transmit them consistently across model families. 
+
+
 * <a id="latent-reasoning"></a>**RL-driven latent reasoning.** Now, a huge, depressing leap at reasoning inside a single forward pass, i.e. with no visible chain of thought. GPT-5.5, answering immediately, solves about half of maths problems that take a human three minutes, while Astra is [up to 30-minuters](https://www.lesswrong.com/posts/ntKx9YHWCwxSeGbRB/estimating-gpt-6-astra-s-no-cot-time-horizon). Tomek Korbak says that Astra is the [first model](https://x.com/tomekkorbak/status/2095596848581071020) he's seen where RL is driving this densification and secrecy. ([Gould et al. (2026)](https://arxiv.org/abs/2606.07157); [Greenblatt (2025)](https://blog.redwoodresearch.org/p/measuring-no-cot-math-time-horizon). 
 
 * <a id="cot-shaping"></a>**CoT shaping.** Now, models [can](https://deploymentsafety.openai.com/gpt-6-astra/external-evaluation-for-monitorability---uk-aisi) [control](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=149) what shows up in their reasoning trace ('solve a genetics problem without writing "chromosome"'), sometimes 90% of the time. [Wasn't true](https://arxiv.org/abs/2603.05706) in March. Obvious result is hiding misbehaviour from a CoT monitor. ([Chen et al. (2026)](https://arxiv.org/abs/2603.05706); [Haskins, Chughtai & Engels (2026)](https://arxiv.org/abs/2605.15257)).
@@ -221,6 +224,9 @@ You don't hear so much about these "emergent capabilities" <a href="#fn:1" id="f
 	<li class="footnote" id="fn:1">
 		I'm using "emergent" in the loose sense: unplanned and absent in the previous generation. (For the strict sense - unpredictable and sharp appearance - see <a href="https://arxiv.org/abs/2206.07682">Wei et al. (2022)</a> and <a href="https://arxiv.org/abs/2304.15004">Schaeffer et al. (2023)</a>.)
 	</li>
+  <li class="footnote" id="fn:2">
+    For an even more limited model that could sometimes do this for individual sentences, see <a href="https://github.com/tensorflow/models/blob/2a5a559689128e6618bd64a8f0b223413a0e57fc/lm_1b/README.md#L119-L134">Vinyals and Pan 2016</a>.
+  </li>
 </ol>
 </div>
 

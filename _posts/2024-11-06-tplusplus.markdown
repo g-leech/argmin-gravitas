@@ -5,7 +5,7 @@ baselink:   /tplus
 permalink:  /tplus
 date:       2024-11-06
 author:     Gavin   
-img:        "/img/First-1100 kV-HVDC-transformer-in-the-world.jpg"
+img:        "/img/tplus/First-1100 kV-HVDC-transformer-in-the-world.jpg"
 
 visible:    1
 published:  true

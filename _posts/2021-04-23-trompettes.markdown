@@ -5,7 +5,7 @@ baselink:   /vegetables
 permalink:  /vegetables
 date:       2021-04-24
 author:     Gavin   
-img:        /img/trompette-de-la-mort.jpg
+img:        /img/vegetables/trompette-de-la-mort.jpg
 
 visible:    1
 published:  true
@@ -29,7 +29,7 @@ where:      "Elgin"
 
 
 <center>
-	<img width="50%" src="/img/tromp.jpg" />
+	<img width="50%" src="/img/vegetables/tromp.jpg" />
 	<br><br>
 	<h2><a href="{{yt}}">Listen</a></h2>
 </center>
@@ -85,7 +85,7 @@ and I came back fighting<br>
 
 <br>
 <center>
-    <img width="50%" src="/img/trompette-de-la-mort.jpg" />
+    <img width="50%" src="/img/vegetables/trompette-de-la-mort.jpg" />
 </center>
 <br>
 

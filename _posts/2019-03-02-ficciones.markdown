@@ -19,7 +19,7 @@ wordcount:
 
 
 <center>
-	<img src="/img/borg.jpeg" width="30%" />
+	<img src="/img/ficciones/borg.jpeg" width="30%" />
 </center><br>
 
 

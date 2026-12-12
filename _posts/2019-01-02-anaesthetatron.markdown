@@ -6,7 +6,7 @@ permalink:  /anaesthetatron
 date:       2014-01-15
 author:     Gavin
 
-img:        /img/anaesth.jpg
+img:        /img/anaesthetatron/anaesth.jpg
 published:	true
 visible: 	1
 quality: 	5

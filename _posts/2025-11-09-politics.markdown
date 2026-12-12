@@ -5,7 +5,7 @@ baselink:   /pol
 permalink:  /pol/
 date:       2025-11-18  <!--site.time-->
 author:     Gavin   
-img:        /img/psychology-of-human-judgment.jpg
+img:        /img/pol/psychology-of-human-judgment.jpg
 
 visible:    1
 published:	true

@@ -6,7 +6,7 @@ permalink:  /stats
 date:       2023-08-24  <!--site.time-->
 author:     Gavin
 
-img:        /img/badsciencelong.png
+img:        /img/stats/badsciencelong.png
 published:  true
 visible:    1
 quality:    4

@@ -5,7 +5,7 @@ baselink:   /codes
 permalink:  /codes
 date:       2021-10-25
 author:     Gavin   
-img:        /img/mops.jpg
+img:        /img/cultural/mops.jpg
 
 visible:    1
 published:  true

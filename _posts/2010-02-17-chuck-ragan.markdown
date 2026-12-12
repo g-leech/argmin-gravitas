@@ -6,7 +6,7 @@ permalink:  /ragan
 date:       2010-02-17  <!--site.time-->
 author:     Gavin
 
-img:        /img/chuck.jpg
+img:        /img/ragan/chuck.jpg
 published:  true
 visible:    1
 quality:    3

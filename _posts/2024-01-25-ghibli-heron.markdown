@@ -6,7 +6,7 @@ permalink:  /heron
 date:       2024-01-07  <!--site.time-->
 author:     Gavin
 
-img:        /img/mistake.jpg
+img:        /img/heron/mistake.jpg
 published:  true
 visible:    1
 quality:    3

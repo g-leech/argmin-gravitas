@@ -5,7 +5,7 @@ baselink:   /disco
 permalink:  /disco
 date:       2023-01-18
 author:     Gavin   
-img:        /img/thought2.png
+img:        /img/disco/thought2.png
 
 visible:    1
 published:  true
@@ -65,14 +65,14 @@ argument:   disco/argument.html
 <br><br>
 
 
-Most games are mindless. But, on launch, _Disco Elysium_ presents you with <a href="/img/discoskill.webp">24 bizarre skills</a>, half of which you can't even vaguely understand. These are actually your mind, your subpersonalities. <a href="#fn:8" id="fnref:8">8</a> As well as this incredibly loud internal chorus, your character state includes your overall archetype ("Intellectual, Psyche, Motorics, Physique"); your political ideologies (nonexclusive); your identity projects and Idees fixes ("Thought Cabinet"); and crucially your outfit, which drastically alters your personality and capacities.
+Most games are mindless. But, on launch, _Disco Elysium_ presents you with <a href="/img/disco/discoskill.webp">24 bizarre skills</a>, half of which you can't even vaguely understand. These are actually your mind, your subpersonalities. <a href="#fn:8" id="fnref:8">8</a> As well as this incredibly loud internal chorus, your character state includes your overall archetype ("Intellectual, Psyche, Motorics, Physique"); your political ideologies (nonexclusive); your identity projects and Idees fixes ("Thought Cabinet"); and crucially your outfit, which drastically alters your personality and capacities.
 
 The script is about <a href="https://www.dualshockers.com/disco-elysium-script-length-one-million-words/">2000</a> pages long. <!-- The soundtrack screeches at you.--> It took <a href="https://www.articy.com/en/showcase/disco-elysium/">19 years</a> to make in one sense -- but even its 5 years of intensive development is unusual. 
 <!-- The branching factor on most conversations is well above 1.  -->
 You _could_ reconstruct its <a href="http://fayde.co.uk/search?query=sorry&WordBoundaries=0&actor1=&actor2=&VariableSearch=0&commit=Search">great and vast dialogue tree</a> in a mere novel... if you printed dozens of choose-your-own adventure paper books with thousands of post-its inside. So: it's excessive.
 
 
-<img src="/img/DiscoElysium_Articy_Flow_HangedMan.jpg" />
+<img src="/img/disco/DiscoElysium_Articy_Flow_HangedMan.jpg" />
 <br><center><small>Now imagine 10,000 screens like this</small></center>
 <br>
 
@@ -164,7 +164,7 @@ It's melancholy but not self-pitying and not life-denying. <a href="#fn:7" id="f
 <br>
 
 <center>
-    <img src="/img/insulinde.jpeg" /><br>
+    <img src="/img/disco/insulinde.jpeg" /><br>
     <small>(c) <a href="{{luis}}">Luís Melo</a></small>
 
 </center>
@@ -539,7 +539,7 @@ You are stuck in a tiny corner of a large ultra-detailed world. Wanting to leave
 
 > VOLITION - I have bad news for you.<br>
 YOU - What?<br>
-VOLITION - You know <a href="/img/discoskill.webp">these guys</a>?<br><br>
+VOLITION - You know <a href="/img/disco/discoskill.webp">these guys</a>?<br><br>
 LOGIC: – Who, me?<br>
 DRAMA - Yes, you. He's talking about you, you boring stiff.<br>
 VOLITION - You too.<br>

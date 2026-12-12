@@ -5,7 +5,7 @@ baselink:   /perelman
 permalink:  /perelman
 date:       2019-01-08
 author:     Gavin   
-img:        /img/ricci.png
+img:        /img/perelman/ricci.png
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ categories: greats, maths, ethics, review
 
 
 <center>
-	<img src="/img/perel.jpg" width="30%" />
+	<img src="/img/perelman/perel.jpg" width="30%" />
 </center><br>
 
 _A review of 'Perfect Rigour' (2009) by Masha Gessen_.
@@ -63,7 +63,7 @@ The great mystery, which Gessen understandably can't touch, is why after 36 year
 <br/><br>
 
 
-<img src="/img/ricci.png" width="75%" /><br><br>
+<img src="/img/perelman/ricci.png" width="75%" /><br><br>
 
 
 ### Coffins

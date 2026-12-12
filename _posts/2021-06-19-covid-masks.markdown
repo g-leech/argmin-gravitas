@@ -5,7 +5,7 @@ baselink:   /masks
 permalink:  /masks
 date:       2021-06-19
 author:     Gavin   
-img:        /img/papers/masks.png
+img:        /img/papers/DALLE 2022-08-03 101622.jpg
 
 visible:    1
 published:  true

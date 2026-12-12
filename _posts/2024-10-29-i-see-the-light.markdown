@@ -5,7 +5,7 @@ baselink:   /dance
 permalink:  /dance
 date:       2024-11-06
 author:     Gavin   
-img:        /img/hixxy.jpg
+img:        /img/dance/hixxy.jpg
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Shanghai"
 ---
 
 <center>
-	<img width="60%" src="/img/hixxy.jpg" />
+	<img width="60%" src="/img/dance/hixxy.jpg" />
 </center>
 
 

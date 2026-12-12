@@ -5,7 +5,7 @@ baselink: /conversion
 permalink: /conversion/
 date:     2015-02-06
 author:   Gavin 
-img:      /img/table.jpg
+img:      /img/conversion/table.jpg
 
 visible:    1
 published:  true

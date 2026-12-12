@@ -34,7 +34,7 @@ where:      "Elgin, Scotland"
 </div>
 
 <center>
-	<img src="/img/Penrose.jpg">
+	<img src="/img/mysticism/Penrose.jpg">
 	<br>
 	<small>
 		(c) Roger Penrose, 1999

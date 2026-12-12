@@ -6,7 +6,7 @@ permalink:  /cornaro
 date:       2020-09-28
 author:     Gavin
 
-img:        /img/nietzsche.png
+img:        /img/cornaro/nietzsche.png
 published:  true
 visible:    1
 
@@ -50,13 +50,13 @@ This has a sad practical implication: all but the most careful studies of diet c
 The usual idea is that by restricting your diet you live longer.
 <br>
 <center>
-	<img src="/img/standard.png" />
+	<img src="/img/cornaro/standard.png" />
 </center>
 
 The sceptical hypothesis is that you have a metabolic setpoint, which determines your diet and your longevity, and which explains most of the correlation.
 
 <center>
-	<img src="/img/nietzsche.png" />
+	<img src="/img/cornaro/nietzsche.png" />
 </center>
 
 You need careful experiments to check the latter. There's <a href="{{ssc}}">some evidence</a> that there is a small effect of calorie restriction (evidence mostly from nonhuman models):

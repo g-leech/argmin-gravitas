@@ -5,7 +5,7 @@ baselink:   /culture
 permalink:  /culture
 date:       2020-08-17
 author:     Gavin   
-img:        /img/arcology.jpg
+img:        /img/culture/arcology.jpg
 
 visible:    1
 published:  true
@@ -32,7 +32,7 @@ https://www.thenewatlantis.com/publications/the-ambiguous-utopia-of-iain-m-banks
 -->
 
 <center>
-	<img src="/img/windward.png" />
+	<img src="/img/culture/windward.png" />
 </center>
 <br>
 

@@ -6,7 +6,7 @@ permalink:  /browser
 date:       2018-09-01
 author:     Gavin
 
-img:        /img/attack.jpg
+img:        /img/browser/attack.jpg
 published:  true
 visible:    1
 

@@ -5,7 +5,7 @@ baselink:   /genes-out
 permalink:  /genes-out/
 date:       2017-03-28  <!--site.time-->
 author:     Gavin   
-img:		/img/bio.jpg
+img:		/img/genes-out/bio.jpg
 
 visible:    1
 quality:    6
@@ -24,7 +24,7 @@ started:    2017
 {%	include genes/links.md	%} 
 
 <div align="center">
-	<img src="/img/bio.jpg" /><br>
+	<img src="/img/genes-out/bio.jpg" /><br>
 	<small>Gene linkage in a small part of a genome</small>
 </div>
 <br>

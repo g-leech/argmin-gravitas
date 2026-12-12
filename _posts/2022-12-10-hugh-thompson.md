@@ -5,7 +5,7 @@ baselink:   /thompson
 permalink:  /thompson
 date:       2022-12-10
 author:     Gavin
-img:        /img/obit-thompson.jpg
+img:        /img/thompson/obit-thompson.jpg
 
 visible:    1
 published:  true
@@ -14,7 +14,7 @@ summary:    "The man who stopped My Lai"
 categories: death
 ---
 
-![Hugh Thompson Jr. - Wikipedia](/img/obit-thompson.jpg)
+![Hugh Thompson Jr. - Wikipedia](/img/thompson/obit-thompson.jpg)
 
 > *On the 30th anniversary of the massacre, Thompson went back to My Lai and met some of the people whose lives he had saved. *
 > 

@@ -5,7 +5,7 @@ baselink:   /jvn
 permalink:  /jvn
 date:       2022-01-01
 author:     Gavin   
-img:        /img/smaljvn.jpg
+img:        /img/jvn/smaljvn.jpg
 
 visible:    1
 published:  true
@@ -19,7 +19,7 @@ categories:	greats
 ---
 
 <center>
-  <img src="img/vonbook.jpg" width="60%" />
+  <img src="img/jvn/vonbook.jpg" width="60%" />
 </center>
 
 <br>

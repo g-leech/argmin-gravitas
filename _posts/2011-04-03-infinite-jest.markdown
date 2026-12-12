@@ -25,7 +25,7 @@ argument:
 {%	include jest/links.md		%}
 
 <center>
-	<img src="/img/jest.jpg" />
+	<img src="/img/jest/jest.jpg" />
 	<br>
 	<small>(c) <a href="{{cody}}">Cody Hoyt</a> (2009)</small>
 	<br><br>

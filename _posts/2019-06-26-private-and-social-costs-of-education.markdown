@@ -6,7 +6,7 @@ permalink:  /education
 date:       2017-07-02
 author:     Gavin
 
-img:        /img/ivory.jpg
+img:        /img/education/ivory.jpg
 published:  true
 visible:    1
 

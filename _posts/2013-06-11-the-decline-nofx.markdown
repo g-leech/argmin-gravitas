@@ -105,7 +105,7 @@ First off: <em>The Decline</em> is really an EP of many 30 second songs stitched
 I find it helpful to write out the themes. The main epic one at 6:15, 10:34, call it "[The Decline]":<br />
 <br />
 <div class="separator" style="clear: both; text-align: center;">
-    <img src="/img/thedecline.png" />
+    <img src="/img/nofx/thedecline.png" />
 </div>
 
 

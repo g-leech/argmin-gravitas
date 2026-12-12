@@ -5,7 +5,7 @@ baselink:   /logoff
 permalink:  /logoff
 date:       2022-01-22
 author:     Gavin   
-img:        /img/Burnham.jpg
+img:        /img/logoff/Burnham.jpg
 
 visible:    1
 published:  true
@@ -27,7 +27,7 @@ categories: music, art, subculture, lists
 
 
 <center>
-<img width="60%" src="/img/Burnham.jpg" />
+<img width="60%" src="/img/logoff/Burnham.jpg" />
 </center>
 <br>
 

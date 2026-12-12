@@ -5,7 +5,7 @@ baselink:   /php
 permalink:  /php
 date:       2015-10-15
 author:     Gavin
-img:        /img/php.jpg
+img:        /img/php/php.jpg
 
 visible:    1
 published:  true
@@ -22,7 +22,7 @@ where:      "Glasgow"
 
 <div class="separator" style="clear: both; text-align: center;">
 
-<img src="/img/php.jpg" />
+<img src="/img/php/php.jpg" />
 
 <br>
 <small>(c) <a href="https://www.flickr.com/photos/raindrift/sets/72157629492908038/">Ian Baker</a> (2012)</small>

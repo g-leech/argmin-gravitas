@@ -6,7 +6,7 @@ permalink:  /anti-ethics
 date:       2018-07-31  <!--site.time-->
 author:     Gavin
 
-img:        /img/proc.jpeg
+img:        /img/anti-ethics/proc.jpeg
 published:	true
 visible: 	1
 quality: 	5
@@ -30,7 +30,7 @@ wordcount:		14,501
 
 <br>
 
-<a href="/img/why moral theory is boring and corrupt - Unknown.doc">One of my favourite philosophy papers</a> recently disappeared from the internet. It's anonymous, a beautiful and caustic dismissal of all rationalistic theories of ethics, which the author groups together as "Master Factor" theories (which reduce action to one dimension, when they think this cannot and should not be done).
+<a href="/img/anti-ethics/why moral theory is boring and corrupt - Unknown.doc">One of my favourite philosophy papers</a> recently disappeared from the internet. It's anonymous, a beautiful and caustic dismissal of all rationalistic theories of ethics, which the author groups together as "Master Factor" theories (which reduce action to one dimension, when they think this cannot and should not be done).
 
 > <i>moral theory is exclusive, reductively narrow in its approach to the practical questions that we need to answer; these features of moral theory make it boring, because monotonous, and corrupting, because they encourage us to see this monotony, wrongly, as a good thing; they make moral theory actually corrupt, where mauvaise foi is involved.</i>
 
@@ -48,7 +48,7 @@ It reads like a farewell to academia, a cry of exhaustion from a foiled job-seek
 
 <br>
 
-I'm a thoroughgoing Boring-Corrupt consequentialist myself, but I like this paper and don't want it to fall down the digital hole. <span style="font-weight: bold"><a href="/img/why moral theory is boring and corrupt - Unknown.doc">Here's the original .doc</a></span> (<a href="{{arch}}">Internet Archive</a>) which I happened upon sometime in 2009. 
+I'm a thoroughgoing Boring-Corrupt consequentialist myself, but I like this paper and don't want it to fall down the digital hole. <span style="font-weight: bold"><a href="/img/anti-ethics/why moral theory is boring and corrupt - Unknown.doc">Here's the original .doc</a></span> (<a href="{{arch}}">Internet Archive</a>) which I happened upon sometime in 2009. 
 
 (I spent a little while trying to work out who wrote it, based on their personal acknowledgments to various St Andrews, Leeds, and Sheffield philosophers, but decided I don't care.)
 

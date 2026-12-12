@@ -5,7 +5,7 @@ baselink:   /editron
 permalink:  /editron
 date:       2025-10-15
 author:     Gavin
-img:        /img/lish.jpeg
+img:        /img/editron/lish.jpeg
 
 visible:    1
 published:  true

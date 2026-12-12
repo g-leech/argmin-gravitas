@@ -5,7 +5,7 @@ baselink:	/turing-model
 permalink:	/turing-model
 date:   	2017-10-20
 author:		Gavin
-img:		/img/apple.jpeg
+img:		/img/turing-model/apple.jpeg
 
 visible:	1
 published: 	false

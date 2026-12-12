@@ -5,7 +5,7 @@ baselink:   /affluent
 permalink:  /affluent
 date:       2020-05-16
 author:     Gavin   
-img:        /img/gather.jpg
+img:        /img/affluent/gather.jpg
 
 visible:    1
 published:  false

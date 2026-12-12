@@ -6,7 +6,7 @@ permalink:  /pills
 date:       2019-12-10
 author:     Gavin
 
-img:        /img/Vulnerable-ghost.png
+img:        /img/pills/Vulnerable-ghost.png
 published:  true
 visible:    1
 

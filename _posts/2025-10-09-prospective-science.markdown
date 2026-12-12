@@ -5,7 +5,7 @@ baselink:   /prospect
 permalink:  /prospect
 date:       2025-10-28
 author:     Gavin
-img:        /img/janus.jpg
+img:        /img/prospect/janus.jpg
 
 visible:    1
 published:  true
@@ -149,10 +149,10 @@ I [complain](https://www.gleech.org/psych) [about](https://pmc.ncbi.nlm.nih.gov/
 	</div>
 	<h3>Proxies: UI changes as tells of motivation </h3>
 	<div>
-		This excellent chart from <a href="https://web.archive.org/web/20250206165606/https://searchengineland.com/search-ad-labeling-history-google-bing-254332">SearchEngineLand</a> shows how, starting in 2011, Google Ads have been steadily made more stealthy and resultlike. <a href="/img/GoogleAds_Timeline_FNL2.001.png">Click it for full-size</a>:
+		This excellent chart from <a href="https://web.archive.org/web/20250206165606/https://searchengineland.com/search-ad-labeling-history-google-bing-254332">SearchEngineLand</a> shows how, starting in 2011, Google Ads have been steadily made more stealthy and resultlike. <a href="/img/prospect/GoogleAds_Timeline_FNL2.001.png">Click it for full-size</a>:
 		<br><br>
 		<center>
-			<a target="_blank" width="100%" href="/img/GoogleAds_Timeline_FNL2.001.png"><img src="/img/GoogleAds_Timeline_FNL2.001.png" /></a>
+			<a target="_blank" width="100%" href="/img/prospect/GoogleAds_Timeline_FNL2.001.png"><img src="/img/prospect/GoogleAds_Timeline_FNL2.001.png" /></a>
 		</center>
 	</div>
 	<h3>Proxies: Journalism</h3>
@@ -193,7 +193,7 @@ What can we do about it?
 
 You could probably do some limited good by finding common queries which <a href="https://web.archive.org/web/20250000000000*/https://www.google.com/search?q=shoes">happened</a> to get tracked on the Internet Archive:
 
-<img src="/img/ia_shoes.jpg" />
+<img src="/img/prospect/ia_shoes.jpg" />
 
 
 ### Project TODO: The second-best time is now

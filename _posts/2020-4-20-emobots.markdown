@@ -5,7 +5,7 @@ baselink:   /emobots
 permalink:  /emobots
 date:       2020-04-20
 author:     Gavin   
-img:        /img/her(Custom).png
+img:        /img/emobots/her(Custom).png
 
 visible:    1
 published:  true

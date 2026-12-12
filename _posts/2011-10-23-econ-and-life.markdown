@@ -6,7 +6,7 @@ permalink:  /econ-life
 date:       2011-10-23
 author:     Gavin
 
-img:        /img/maxim.jpg
+img:        /img/econ-life/maxim.jpg
 published:  true
 visible:    1
 
@@ -22,7 +22,7 @@ wordcount:
 
 
 <div align="center">
-	<img src="/img/maxim.jpg"	width="65%" /><br /><br />
+	<img src="/img/econ-life/maxim.jpg"	width="65%" /><br /><br />
 	<!--  -->
 	<!--  -->
 	<blockquote>

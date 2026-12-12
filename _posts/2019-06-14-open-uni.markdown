@@ -6,7 +6,7 @@ permalink:  /ou
 date:       2019-03-24
 author:     Gavin
 
-img:        /img/ou.png
+img:        /img/ou/ou.png
 published:  true
 visible:    1
 quality: 	4

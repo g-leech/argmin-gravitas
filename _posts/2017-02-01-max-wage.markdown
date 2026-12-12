@@ -5,7 +5,7 @@ baselink:   /maximum
 permalink:  /maximum/
 date:       2014-01-11  <!--site.time-->
 author:     Gavin   
-img:		/img/fish.jpg
+img:		/img/maximum/fish.jpg
 
 visible:    1
 simple:		true

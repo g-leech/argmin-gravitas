@@ -5,7 +5,7 @@ baselink:   /erect
 permalink:  /erect
 date:       2025-08-20
 author:     Gavin
-img:        /img/monolith.jpg
+img:        /img/erect/monolith.jpg
 
 visible:    1
 published:  true
@@ -23,7 +23,7 @@ Here is a [plot](https://www.frontiersin.org/journals/ecology-and-evolution/arti
 <br><br>
 
 <center>
-	<img src="/img/brainss.png" width="54%" />
+	<img src="/img/erect/brainss.png" width="54%" />
 	<br>
 	<a href="#fn:1" id="fnref:1">1</a>
 </center>
@@ -35,7 +35,7 @@ i.e. brains got 5-10 times bigger, with most of this happening in the last 2 mil
 <br>
 
 <center>
-	<img src="/img/desilva.jpg" width="70%" />
+	<img src="/img/erect/desilva.jpg" width="70%" />
 </center>
 
 OK, as we should have guessed, [it's _Homo_](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.742639/full).
@@ -66,7 +66,7 @@ This quickly completely transforms human society:
 	* _Gracilisation_. This in turn allows reallocating resources from muscles (and skeletons) to brains. Erectus is bigger than habilis but less muscular per weight; sapiens is smaller and less muscular.
 * This in turn actually increases intra-group competition, since social skill, coalition-building, and scheming are less fixed traits than Being Big and so more open to entrants. Now everyone needs theory of mind.
 
-<img src="/img/coalition.png" />
+<img src="/img/erect/coalition.png" />
 
 <br>
 <div class="accordion">
@@ -97,7 +97,7 @@ Well, throwing spears are insane tech in the prey-animal meta. They still haven'
 We can build up a graph of guesswork on top of this sound basis:
 
 
-<img src="/img/brain-graph2.png" />
+<img src="/img/erect/brain-graph2.png" />
 
 Going upright is then a main cause of the most recent intelligence explosion, us.
 
@@ -106,7 +106,7 @@ Going upright is then a main cause of the most recent intelligence explosion, us
 
 <br>
 <center>
-	<img src="/img/social_learning.jpg" />
+	<img src="/img/erect/social_learning.jpg" />
 <br>(<a href="https://www.goodreads.com/book/show/25761655-the-secret-of-our-success">Henrich</a>)
 </center>
 

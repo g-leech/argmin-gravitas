@@ -6,7 +6,7 @@ permalink:  /acais
 date:       2020-07-29
 author:     Gavin
 
-img:        "/img/closeup.png"
+img:        "/img/acais/closeup.png"
 published:  true
 visible:    1
 
@@ -144,8 +144,8 @@ This is only half of the ledger. One of the big advantages of academic work is t
 <a href="{{top}}">Here’s a top-down model</a> arguing that technical AI academics could have the same order of effect as EA, even under a heavy impact discount, even when ignoring other fields and the useful features of academia. <a href="{{bottom}}">Here’s an (incomplete) bottom-up model</a> to check if it’s roughly sensible. As you can see from the variance, the output means are not to be trusted.
 
 <center>
-	<img src="/img/eaais.png" /><br>
-	<img src="/img/noeaais.jpg" /><br>
+	<img src="/img/acais/eaais.png" /><br>
+	<img src="/img/acais/noeaais.jpg" /><br>
 	<small>A “confidence” interval </small>
 </center>
 

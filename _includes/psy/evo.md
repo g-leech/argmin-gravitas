@@ -10,7 +10,7 @@
 			<li><span class="b">Original paper</span>: '<a href="{{daly}}">Do pretty women inspire men to discount the future?</a>', Wilson and Daly 2003. n=209 (but only n=52 for each cell in the 2x2) <br>(&#126;560 citations).</li><br>
 			<li><span class="b">Critiques</span>: <a href="{{shanks}}">Shanks et al</a> (2015): show that the 43 previous studies have an unbelievably bad funnel plot. They also run 8 failed replications.
 			(total citations: &#126;80) </li><br><br>
-			<img src="/img/shanks.png" />
+			<img src="/img/psych/shanks.png" />
 			<br><br>
 			<li><span class="b">Original effect size</span>: d=0.55 [-0.04, 1.13] for the difference between men and women. Meta-analytic d= 0.57 [0.49, 0.65] !</li><br>
 			<li><span class="b">Replication effect size</span>: 0.00 [-0.12, 0.11]</li>

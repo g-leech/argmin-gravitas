@@ -6,7 +6,7 @@ permalink:  /odyssey
 date:       2019-09-03
 author:     Gavin
 
-img:        /img/odyss.jpg
+img:        /img/odyssey/odyss.jpg
 published:	true
 visible: 	1
 
@@ -22,7 +22,7 @@ warnings: 	murder, hypocrisy, imperialism, the bad guy wins
 {%	assign egan = "https://en.wikipedia.org/wiki/The_Moral_Virologist"	%}
 
 <center>
-	<img src="/img/odyss.jpg" width="30%" />
+	<img src="/img/odyssey/odyss.jpg" width="30%" />
 </center><br>
 
 I don't want to hector Homer, but somehow this was both boring and evil, childish and didactic. I won't belabour the book's immorality, since it's so obvious; it's the near-total absence of artistic merit that is not obvious. I found nothing in it worth reading or quoting until Book 9, nearly halfway through. These are songs of praise of warmongering pirates. (People love pirates, and I say let em. Just don't call them paragons.) 

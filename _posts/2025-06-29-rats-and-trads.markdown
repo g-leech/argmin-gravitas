@@ -5,7 +5,7 @@ baselink:   /rats-and-trads
 permalink:  /rats-and-trads
 date:       2025-07-06
 author:     Gavin   
-img:        /img/defaced.jpg
+img:        /img/rats-and-trads/defaced.jpg
 
 visible:    1
 published:  true

@@ -5,7 +5,7 @@ baselink:   /essays
 permalink:  /essays
 date:       2025-01-04
 author:     Gavin   
-img:        /img/orw.png
+img:        /img/essays/orw.png
 
 visible:    1
 published:  true

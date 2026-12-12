@@ -5,7 +5,7 @@ baselink:   /punk
 permalink:  /punk
 date:       2010-09-06
 author:     Gavin   
-img:        /img/Greg_Graffin_UCLA_professor_Bad_Religion.jpg
+img:        /img/punk/Greg_Graffin_UCLA_professor_Bad_Religion.jpg
 
 visible:    1
 published:  true
@@ -26,7 +26,7 @@ where:      "Aberdeen, Scotland"
 
 
 <div align="center">
-	<img src="/img/punk.jpg" width="75%" />
+	<img src="/img/punk/punk.jpg" width="75%" />
 	<!-- Church of Euthanasia 'activist', c.2005. -->
 	<br><br><br>
 	<blockquote>
@@ -122,7 +122,7 @@ This clunky approach lets us account for the mind-jarring variety of people that
 <br>
 
 <center>
-	<img border=1 width="60%" src="/img/tentacle.jpg" />
+	<img border=1 width="60%" src="/img/punk/tentacle.jpg" />
 	<br>
 	<small>There's a reason the <a href="{{quincy}}">Quincy Punk</a> idea persisted though.</small>
 </center>
@@ -185,7 +185,7 @@ This clunky approach lets us account for the mind-jarring variety of people that
 ### Peripheral elements
 
 <center>
-	<img src="/img/misandao.png" width="70%" />
+	<img src="/img/punk/misandao.png" width="70%" />
 	<br>	<small>MiSanDao, Chinese oi</small>
 </center>
 <br>

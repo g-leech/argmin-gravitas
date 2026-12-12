@@ -5,7 +5,7 @@ baselink:   /adventure
 permalink:  /adventure
 date:       2020-12-02
 author:     Gavin   
-img:        /img/at.jpg
+img:        /img/adventure/at.jpg
 
 visible:    1
 published:  true
@@ -32,7 +32,7 @@ warnings:   Spoilers. Not a good intro.
 
 
 <center>
-    <img width="70%" src="/img/AT_earth2.jpg" />
+    <img width="70%" src="/img/adventure/AT_earth2.jpg" />
 </center>
 <br>
 
@@ -121,7 +121,7 @@ You can retcon this as his defence mechanism from shame, but I find the neurolog
 
 * We have one bit of concept art showing him after the Guardian fight with a head wound.
 
-<img src="/img/martin.jpg" />
+<img src="/img/adventure/martin.jpg" />
 
 * He vaguely remembers Finn and sits with him in a young dad way. In my telling, this is unconscious muscle memory.
 

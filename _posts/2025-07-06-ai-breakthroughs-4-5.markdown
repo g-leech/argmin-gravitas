@@ -5,7 +5,7 @@ baselink:   /ai-24-25
 permalink:  /ai-24-25
 date:       2025-10-20
 author:     Gavin
-img:        /img/hogan.jpg
+img:        /img/ai-24-25/hogan.jpg
 
 visible:    1
 published:  true

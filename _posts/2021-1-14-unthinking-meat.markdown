@@ -5,7 +5,7 @@ baselink:   /meat
 permalink:  /meat
 date:       2021-01-31
 author:     Gavin   
-img:        /img/meat.png
+img:        /img/meat/meat.png
 
 visible:    1
 published:  true

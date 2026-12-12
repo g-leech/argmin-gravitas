@@ -5,7 +5,7 @@ baselink:   /vegan
 permalink:  /vegan
 date:       2016-08-22
 author:     Gavin   
-img:        /img/minced-meat-lucian-tidorescu.jpg
+img:        /img/vegan/minced-meat-lucian-tidorescu.jpg
 
 visible:    1
 published:  true
@@ -21,7 +21,7 @@ categories: ethics
 ---
 
 <center>
-<img src="/img/minced-meat-lucian-tidorescu.jpg" />
+<img src="/img/vegan/minced-meat-lucian-tidorescu.jpg" />
 
 <small>(c) <a href="http://luciantidorescu.blogspot.co.uk/">Lucian Tidorescu</a> (2013)</small>
 

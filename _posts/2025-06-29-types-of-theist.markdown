@@ -5,7 +5,7 @@ baselink:   /theisms
 permalink:  /theisms
 date:       2025-06-29
 author:     Gavin
-img:        /img/liverpool_glass.png
+img:        /img/theisms/liverpool_glass.png
 
 visible:    1
 published:  true
@@ -38,11 +38,11 @@ I'm a fourth-generation atheist.<a href="#fn:1" id="fnref:1">1</a> That's one re
 
 <br>
 <center>
-	<img src="/img/liverpool_dark.png" />
+	<img src="/img/theisms/liverpool_dark.png" />
 	<br><br>
-	<img src="/img/liverpool_glass.png" />
+	<img src="/img/theisms/liverpool_glass.png" />
 	<br><br>
-	<img src="/img/christ.jpg" />
+	<img src="/img/theisms/christ.jpg" />
 </center>
 
 But there in the foyer of the great hell hall was... a nice stall run by the Liverpool Catholic Women's League, selling homemade jam and so on. Staffed by the kind of stout cardigan lady I recognized from Women's Institute coffee mornings and that one friend's grandmother.

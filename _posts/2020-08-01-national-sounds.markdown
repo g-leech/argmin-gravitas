@@ -6,7 +6,7 @@ permalink:  /nation-sound
 date:       2020-09-02
 author:     Gavin
 
-img:        /img/tonga.png
+img:        /img/nation-sound/tonga.png
 published:  true
 visible:    1
 

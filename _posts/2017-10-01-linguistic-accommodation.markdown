@@ -24,7 +24,7 @@ wordcount: 		12,600
 {%  include accommodation/links.html %}
 
 
-<center><img src="/img/bruegel.jpg" width="50%" height="50%" />
+<center><img src="/img/accommodation/bruegel.jpg" width="50%" height="50%" />
 	<br>
 	<a href="#fn:0" id="fnref:0">0</a>
 	<br>

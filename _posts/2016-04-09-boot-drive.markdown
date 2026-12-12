@@ -5,7 +5,7 @@ baselink:   /boot
 permalink:  /boot
 date:       2016-04-09
 author:     Gavin   
-img:        /img/bofh_bofh-copy-2158851190.png
+img:        /img/boot/bofh_bofh-copy-2158851190.png
 
 visible:    1
 published:  true

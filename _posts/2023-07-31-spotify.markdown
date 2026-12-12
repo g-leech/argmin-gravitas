@@ -6,7 +6,7 @@ permalink:  /spotify-trawl
 date:       2023-09-10  <!--site.time-->
 author:     Gavin
 
-img:        /img/spot.jpg
+img:        /img/spotify-trawl/spot.jpg
 published:  true
 visible:    1
 quality:    6
@@ -46,7 +46,7 @@ where:      "Tallinn"
 {%  assign tried = "https://techcrunch.com/2010/04/27/major-update-from-spotify-introduces-new-social-features/" %}
 
 
-<img src="/img/minutes.png" />
+<img src="/img/spotify-trawl/minutes.png" />
 <hr />
 
 <br>

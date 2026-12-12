@@ -5,7 +5,7 @@ baselink:   /end
 permalink:  /end
 date:       2024-10-26
 author:     Gavin   
-img:        /img/d1.jpg
+img:        /img/end/d1.jpg
 
 visible:    1
 published:  true
@@ -22,9 +22,9 @@ I've rescued an amazing old book: "<a href="/dennis">The End of the World</a>" (
 
 > Flourish of nominal trumpets over, real arguments enter the field.
 
-<a href="/dennis"><img width="50%" src="/img/d2.jpg" /></a>
+<a href="/dennis"><img width="50%" src="/img/end/d2.jpg" /></a>
 
-<a href="/dennis"><img width="50%" src="/img/d3.jpg" /></a>
+<a href="/dennis"><img width="50%" src="/img/end/d3.jpg" /></a>
 
 <br>
 

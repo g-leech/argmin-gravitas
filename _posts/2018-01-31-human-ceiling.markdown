@@ -6,7 +6,7 @@ permalink:  /ceiling
 date:       2018-01-31  <!--site.time-->
 author:     Gavin
 
-img:        /img/agz_3b.png
+img:        /img/ceiling/agz_3b.png
 published:	true
 visible: 	1
 quality:    5
@@ -26,7 +26,7 @@ wordcount:		192
 This figure appears in DeepMind's instant-classic paper '<a href="{{agz}}">Mastering the Game of Go without Human Knowledge</a>' (2017):
 <br><br>	
 
-<div style="text-align:center"><img src="/img/agz_3b.png" width="70%"/></div>
+<div style="text-align:center"><img src="/img/ceiling/agz_3b.png" width="70%"/></div>
 
 
 <blockquote>

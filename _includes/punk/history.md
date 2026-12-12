@@ -36,7 +36,7 @@
 	<div>
 		A quick way to get up to speed on the aesthetic is Wikipedia's list of punk <a href="{{bands}}">band names</a> ("Teenage Jesus and the Jerks", "the Vibrators", "the Lunachicks", "the Meat Puppets", "Black Flag/White Flag/Anti-Flag", "Vegan Reich").
 		<br><br>
-		<img src="/img/bands.png" width="25%" />
+		<img src="/img/punk/bands.png" width="25%" />
 
 		An overlooked essential part is <i>collage</i>
 	</div> -->
@@ -98,7 +98,7 @@
 			</li>
 			<br><br>
 			<center>
-				<img src="/img/pistolschart.jpg" width="90%" />
+				<img src="/img/punk/pistolschart.jpg" width="90%" />
 				<small>The WH Smiths chart on the week the Sex Pistols peaked</small>
 			</center>
 		</ul>

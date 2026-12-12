@@ -5,7 +5,7 @@ baselink:   /suffer
 permalink:  /suffer
 date:       2015-02-11
 author:     Gavin   
-img:        /img/haring.jpg
+img:        /img/suffer/haring.jpg
 
 visible:    1
 published:  false
@@ -24,7 +24,7 @@ https://www.lesswrong.com/posts/8rdoea3g6QGhWQtmx/existential-angst-factory
 
 
 <div align="center">
-	<img src="/img/haring.jpg" /><br>
+	<img src="/img/suffer/haring.jpg" /><br>
 	<span style="font-size: small;"> 'The Marriage of Heaven and Hell', (c) Keith Haring (1984) </span><br />
 </div>
 <br>

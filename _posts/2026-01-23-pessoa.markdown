@@ -5,7 +5,7 @@ baselink:   /pessoa
 permalink:  /pessoa
 date:       2026-01-23
 author:     Gavin
-img:        /img/hat.jpg
+img:        /img/pessoa/hat.jpg
 
 visible:    1
 published:  false
@@ -21,7 +21,7 @@ where:      "Lisbon and Moray"
 ---
 
 <center>
-<img src="/img/pessoa.jpg" width="50%" />
+<img src="/img/pessoa/pessoa.jpg" width="50%" />
 </center>
 <br>
 
@@ -81,7 +81,7 @@ Kierkegaard had 14.
 
 Here is a sensible ontology 
 
-<img src="/img/pessoa_flat.jpg" />
+<img src="/img/pessoa/pessoa_flat.jpg" />
 
 Pessoa circle = Soares
   Caeiro, Reis, Campos large
@@ -94,7 +94,7 @@ Here is Pizarro and Ferrari's one
 
 And here is what Pessoa would have us think 
 
-<img src="/img/no_ground.jpg" />
+<img src="/img/pessoa/no_ground.jpg" />
 
 
 Simulation but not dissimulation

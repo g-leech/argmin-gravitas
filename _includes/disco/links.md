@@ -1,5 +1,5 @@
 {%   assign luis = "https://www.inprnt.com/gallery/luis_melo/disco-elysium-insulidian-phasmid/"   %}
-{%   assign thought = "/img/fullthought.jpg"   %}
+{%   assign thought = "/img/disco/fullthought.jpg"   %}
 {%   assign baby = "https://genius.com/Against-me-baby-im-an-anarchist-lyrics"   %}
 {%   assign kim = "http://fayde.co.uk/dialojue/3460074" %}
 {%   assign kurv = "https://www.youtube.com/watch?v=9X0-W5erEXw" %}

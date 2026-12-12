@@ -6,7 +6,7 @@ permalink:  /compare
 date:       2014-07-31
 author:     Gavin
 
-img:        /img/star.jpg
+img:        /img/compare/star.jpg
 published:  true
 visible:    1
 
@@ -23,7 +23,7 @@ argument:   compare/argument.md
 {%	include compare/links.md	%}
 
 <center>
-	<img width="30%" src="/img/calvin.jpg" /><br><br>
+	<img width="30%" src="/img/compare/calvin.jpg" /><br><br>
 </center>
 
 > Everything is amazing right now, and nobody’s happy... I was on an airplane and there was internet, high speed internet on the airplane... I'm watching YouTube clips; it's amazing... then it breaks down and they apologize: 'the internet is not working'. And the guy next to me goes 'pah! this is bullshit!' ...<br><br>

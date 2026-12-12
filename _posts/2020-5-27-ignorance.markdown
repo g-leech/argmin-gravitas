@@ -5,7 +5,7 @@ baselink:   /ignorance
 permalink:  /ignorance
 date:       2020-06-22
 author:     Gavin   
-img:        /img/zaky.png
+img:        /img/ignorance/zaky.png
 
 visible:    1
 published:  true
@@ -62,7 +62,7 @@ A natural answer is to start at the <a href="{{dl}}">beginning</a>: go read the 
 <br>
 
 <center>
-	<img src="/img/dl.png" />
+	<img src="/img/ignorance/dl.png" />
 </center>
 <br>
 
@@ -87,8 +87,8 @@ With such a burden, how does anyone do new work? Well, by not doing any such thi
 
 <br>
 
-<a href="/img/islandsmol.jpg">
-	<img src="/img/islandsmol.jpg" />
+<a href="/img/ignorance/islandsmol.jpg">
+	<img src="/img/ignorance/islandsmol.jpg" />
 </a>
 
 Even after we reject foundationalism, the practical problem remains: what to learn, and how? I've been trying to think new things for about 6 years, but only recently got any good at it. Here are some things that may have helped:

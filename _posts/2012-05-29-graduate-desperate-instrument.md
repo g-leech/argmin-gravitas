@@ -23,7 +23,7 @@ where: 		"Aberdeen"
 ---
 
 <div align="center">
-	<img src="/img/instru.jpg" />
+	<img src="/img/instrument/instru.jpg" />
 </div>
 <br>
 

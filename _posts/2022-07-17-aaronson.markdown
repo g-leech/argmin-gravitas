@@ -5,7 +5,7 @@ baselink:   /aaronson
 permalink:  /aaronson
 date:       2022-08-01
 author:     Gavin   
-img:        "/img/DALLE 2022-07-17 233705 - quantum computer on the farm, pale watercolours, artstation.jpg"
+img:        "/img/aaronson/DALLE 2022-07-17 233705 - quantum computer on the farm, pale watercolours, artstation.jpg"
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Tallinn, Estonia"
 ---
 
 <center>
-    <img width="60%" src="/img/stablediffusion1pt4.jpg" />
+    <img width="60%" src="/img/aaronson/stablediffusion1pt4.jpg" />
     <br>
     <small><i>"Quantum computer on the farm, watercolour 4k"</i> (Stable Diffusion 1.4)</small>
 </center>

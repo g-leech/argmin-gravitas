@@ -5,7 +5,7 @@ baselink:   /aid
 permalink:  /aid/
 date:       2012-05-01
 author:     Gavin   
-img:		/img/smolSamar.jpg
+img:		/img/aid/smolSamar.jpg
 
 visible:	1
 published:	true
@@ -26,7 +26,7 @@ started:    2012
 
 
 <div align="center">
-	<img src="/img/samari.jpg" width="50%" height="50%" /><br>
+	<img src="/img/aid/samari.jpg" width="50%" height="50%" /><br>
 	<small>'<i>The Good Samaritan, after Delacroix</i>' (1890) by van Gogh</small>
 </div>
 <br><br>

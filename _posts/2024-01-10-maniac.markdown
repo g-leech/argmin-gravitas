@@ -6,7 +6,7 @@ permalink:  /maniac
 date:       2024-01-10  <!--site.time-->
 author:     Gavin
 
-img:        /img/vn.jpg
+img:        /img/maniac/vn.jpg
 published:  true
 visible:    1
 quality:    6

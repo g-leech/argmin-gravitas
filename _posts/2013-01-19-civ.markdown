@@ -6,7 +6,7 @@ permalink:  /civ
 date:       2013-01-19  <!--site.time-->
 author:     Gavin
 
-img:        /img/jeanne.png
+img:        /img/civ/jeanne.png
 published:  true
 visible:    1
 quality:    4
@@ -21,7 +21,7 @@ wordcount:
 ---
 
 <center>
-    <img src="/img/joan.png" />
+    <img src="/img/civ/joan.png" />
     <br>
     <small>Dreyer's <i>La Passion de Jeanne d'Arc</i> (1928)</small>
 </center>

@@ -5,7 +5,7 @@ baselink:   /human-nature
 permalink:  /human-nature
 date:       2025-08-20
 author:     Gavin
-img:        /img/way2.png
+img:        /img/human-nature/way2.png
 
 visible:    1
 published:  false
@@ -39,8 +39,8 @@ What property A is true of H and no other set?
 	$$A(H)  ∧  ∀ I != H : ¬A(I)$$
 
 
-<img src="/img/way1.jpg" width="70%" />
-<img src="/img/way2.jpg" width="70%" />
+<img src="/img/human-nature/way1.jpg" width="70%" />
+<img src="/img/human-nature/way2.png" width="70%" />
 
 
 cooking!

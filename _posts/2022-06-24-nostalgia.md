@@ -6,7 +6,7 @@ permalink:  /nownost
 date:       2022-06-24
 author:     Gavin
 
-img:        /img/sepia.jpg
+img:        /img/nownost/sepia.jpg
 published:	true
 visible: 	1
 quality: 	5

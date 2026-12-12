@@ -5,7 +5,7 @@ baselink:   /stims
 permalink:  /stims
 date:       2020-10-07
 author:     Gavin   
-img:        /img/caffeine-bomb01.jpg
+img:        /img/stims/caffeine-bomb01.jpg
 
 visible:    1
 published:  true
@@ -64,8 +64,8 @@ Consider two (extreme) scenarios for a quickly-eliminated, chronic-use substance
 
 
 <center>
-	<img src="/img/positive.svg" /><br>
-	<img src="/img/reversal.svg" /><br>
+	<img src="/img/stims/positive.svg" /><br>
+	<img src="/img/stims/reversal.svg" /><br>
 	<a href="#fn:4" id="fnref:4">4</a>
 </center><br>
 
@@ -103,7 +103,7 @@ It's fairly unlikely.
 
 
 <center>
-	<img src="/img/a.gv.svg" /><br>
+	<img src="/img/stims/a.gv.svg" /><br>
 </center>
 <!-- - Caffeine $$\to$$ arousal $$\to$$ productivity +$$a$$
 - Caffeine $$\to$$ poor sleep $$\to$$ fatigue $$\to$$ poor cognition $$\to$$ productivity -$$b$$
@@ -175,8 +175,8 @@ Keywords: "withdrawal reversal", "net [beneficial] effects of chronic administra
 I found one good recent study with strong pre-hoc controls for confounding: <a href="https://web.archive.org/web/20220221045536/https://sci-hub.se/10.1007/s00213-012-2889-4">Rogers (2013)</a>, n=369, blinded:
 
 <center>
-	<img src="/img/caff.png" />
-	<img src="/img/rec.jpg" />
+	<img src="/img/stims/caff.png" />
+	<img src="/img/stims/rec.jpg" />
 </center>
 
 The terribly named "Non-low" mean "non-consumer or low-consumer of caffeine".

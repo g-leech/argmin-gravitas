@@ -5,7 +5,7 @@ baselink:   /bright
 permalink:  /bright
 date:       2023-10-06
 author:     Gavin   
-img:        "/img/xavier.jpg"
+img:        "/img/bright/xavier.jpg"
 
 visible:    1
 published:  true

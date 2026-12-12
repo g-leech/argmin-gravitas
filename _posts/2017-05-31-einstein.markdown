@@ -20,7 +20,7 @@ categories: greats, science
 
 <center>
 
-<img src="/img/eins.jpg" width="40%" /> <br><br>
+<img src="/img/einstein/eins.jpg" width="40%" /> <br><br>
 
 <blockquote>Physics becomes in those years the greatest collective work of art of the twentieth century.</blockquote>
 Jacob Bronowski</center><br>
@@ -99,14 +99,14 @@ What to say about the stereotypically great? Start by scrubbing off the accumula
 </div>
 <br>
 
-Besides his own prize, confirmations of Einstein's theories have led to 4 Nobel Prizes (1922, 1923, 1997, 2001) so far, and first-order extensions several more (1927, 1929, 1933, 2020 at very least). We should expect a few more, for grav waves and not inconceivably for wormholes, some day.<br>
+Besides his own prize, confirmations of Einstein's theories have led to 5 Nobel Prizes (1922, 1923, 1997, 2001, 2017) so far, and first-order extensions several more (1927, 1929, 1933, 2020 at very least). We should expect a few more - not inconceivably for wormholes, some day.<br>
 
 <br>
 
 Isaacson, like most people, portrays Einstein's post-1935 work as a dogmatic waste - he spent about thirty years straining to produce a field theory that could get rid of the spookiness and probabilism of QM. If you compare the output of the first half of his life to the second, sure it looks bad. But he was giving classical physics (determinism, continuousness, simplicity, fierce parsimony, beauty-based reasoning) a well-deserved last shake. <br>
 
 <center>
-	<img src="/img/einstein2.png" width="40%" /> <br><br>
+	<img src="/img/einstein/einstein2.png" width="40%" /> <br><br>
 </center>
 
 Imagine maintaining full-time effort over thirty years of failure, with your whipsmart peers all tutting and ignoring you. His <a href="https://en.wikipedia.org/wiki/Classical_unified_field_theories#Einstein.27s_geometric_approaches">unified field</a> efforts are methodologically sort of like string theory: a hubristic search over mathematical forms without contact with the actually physical to help limit the formal space.<br>

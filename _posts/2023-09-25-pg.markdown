@@ -6,7 +6,7 @@ permalink:  /pg
 date:       2023-09-01  <!--site.time-->
 author:     Gavin
 
-img:        /img/babel.jpg
+img:        /img/pg/babel.jpg
 published:  true
 visible:    1
 quality:    4

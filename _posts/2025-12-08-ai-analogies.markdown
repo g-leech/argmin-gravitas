@@ -5,7 +5,7 @@ baselink:   /ai2025
 permalink:  /ai2025
 date:       2025-12-08
 author:     Gavin
-img:        /img/sigmoid.jpg
+img:        /img/ai2025/sigmoid.jpg
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Somerset"
 cross:		  https://www.lesswrong.com/posts/Q9ewXs8pQSAX5vL7H/ai-in-2025-gestalt
 ---
 
-<center><img width="60%" src="/img/fullsig.jpg" /></center>
+<center><img width="60%" src="/img/ai2025/fullsig.jpg" /></center>
 
 This is the editorial for this year's "[Shallow Review of AI Safety](https://shallowreview.ai/)". (It got long enough to stand alone.)
 
@@ -148,7 +148,7 @@ Or, another way: maybe 2025 was the year of *increased* [*jaggedness*](https://w
 (You were about to nod sagely and let me get away without checking, but the ADeLe work also lets us just _see_ if the jaggedness is changing.)
 
 <center>
-	<img width="50%" src="/img/2025-jag.jpg" />
+	<img width="50%" src="/img/ai2025/2025-jag.jpg" />
 </center>
 
 It is!

@@ -6,7 +6,7 @@ permalink:  /med
 date:       2023-12-10
 author:     Gavin
 
-img:        /img/cell.jpg
+img:        /img/med/cell.jpg
 published:  true
 visible:    1
 

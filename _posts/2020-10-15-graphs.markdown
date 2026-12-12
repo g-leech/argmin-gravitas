@@ -6,7 +6,7 @@ permalink:  /graphs
 date:       2020-11-20
 author:     Gavin
 
-img:        /img/hyper.jpg
+img:        /img/graphs/hyper.jpg
 published:  true
 visible:    1
 
@@ -64,7 +64,7 @@ In some sense anyway, whether it's mathematical equivalence , having a 1-1 mappi
 
 <br>
 <center>
-	<img src="/img/deep.jpg" />
+	<img src="/img/graphs/deep.jpg" />
 	<small>
 		<a href="{{dm}}">
 			Battaglia et al (2018)
@@ -110,7 +110,7 @@ Under <a href="{{hc}}">very general conditions</a>, joint distributions have gra
 Statistics is one of the hardest things I ever learned. It's just so vast, and even a good grasp of the theory (which almost no-one has) does not prevent 100 completely fatal silent mistakes. Graphs unify the <a href="{{zoo}}">stats zoo</a>.
 
 <center>
-	<img src="/img/gmka.gif" />
+	<img src="/img/graphs/gmka.gif" />
 </center>
 <br>
 
@@ -144,7 +144,7 @@ The <a href="{{t}}">Transformer</a> is a graphnet.
 <a href="{{dm}}">This paper</a> tries to unify many of the discrete neural nets that have sprung up into one framework, and it has an extreme grandeur.
 
 <center>
-	<img src="/img/gnn.png" />
+	<img src="/img/graphs/gnn.png" />
 </center>
 <br><br>
 

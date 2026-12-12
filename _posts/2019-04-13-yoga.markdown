@@ -6,7 +6,7 @@ permalink:  /why-yoga
 date:       2019-04-13
 author:     Gavin
 
-img:        /img/don.jpg
+img:        /img/why-yoga/don.jpg
 published:  true
 visible:    1
 quality: 	4

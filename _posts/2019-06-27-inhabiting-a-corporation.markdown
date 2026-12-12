@@ -6,7 +6,7 @@ permalink:  /corp
 date:       2019-07-15
 author:     Gavin
 
-img:        /img/smolShot.jpg
+img:        /img/corp/smolShot.jpg
 published:  true
 visible:    1
 

@@ -5,7 +5,7 @@ baselink:   /sweep
 permalink:  /sweep
 date:       2022-07-06
 author:     Gavin   
-img:        "/img/a2historical starting blocks sprint, watercolours artstation 4k.jpg"
+img:        "/img/sweep/a2historical starting blocks sprint, watercolours artstation 4k.jpg"
 
 visible:    1
 published:  true
@@ -20,7 +20,7 @@ where:      "Nassau, Bahamas"
 ---
 
 <center>
-    <img width="60%" src="/img/historical starting blocks sprint, watercolours artstation 4k.jpg" />
+    <img width="60%" src="/img/sweep/historical starting blocks sprint, watercolours artstation 4k.jpg" />
     <br>
     <small><i>"historical starting blocks sprint, watercolours artstation 4k"</i></small>
 </center>
@@ -45,7 +45,7 @@ where:      "Nassau, Bahamas"
 
 <a href="{{chr}}">ChronoZoom</a>
 
-<img src="/img/humans.gif" />
+<img src="/img/sweep/humans.gif" />
 
 
 <br>
@@ -87,7 +87,7 @@ where:      "Nassau, Bahamas"
 
 <br>
 
-<img src="/img/Cosmic_Calendar.png" />
+<img src="/img/sweep/Cosmic_Calendar.png" />
 
 <br>
 
@@ -230,7 +230,7 @@ Sixty life times ago, a man named Abram left Ur of the Chaldees and took his fam
 
 <br><br>
 
-<img src="/img/a2historical starting blocks sprint, watercolours artstation 4k.jpg" />
+<img src="/img/sweep/a2historical starting blocks sprint, watercolours artstation 4k.jpg" />
 
 <br><br>
 

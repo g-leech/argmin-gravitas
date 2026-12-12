@@ -6,7 +6,7 @@ permalink:  /mitchell
 date:       2024-08-02  <!--site.time-->
 author:     Gavin
 
-img:        /img/mitchell.jpg
+img:        /img/mitchell/mitchell.jpg
 published:  true
 visible:    1
 quality:    4

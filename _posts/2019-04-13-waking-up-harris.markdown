@@ -5,7 +5,7 @@ baselink:   /meditation
 permalink:  /meditation
 date:       2019-04-26
 author:     Gavin   
-img:        /img/harris.jpg
+img:        /img/meditation/harris.jpg
 
 visible:    1
 published:  true
@@ -22,7 +22,7 @@ argument:
 {%	include harris/links.md		%}
 
 <center>
-	<img src="/img/harris.jpg" width="30%">
+	<img src="/img/meditation/harris.jpg" width="30%">
 	<br><br>
 <!--  -->
 <!--  -->

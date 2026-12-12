@@ -6,7 +6,7 @@ permalink:  /frege
 date:       2012-04-01  <!--site.time-->
 author:     Gavin
 
-img:        /img/frege.jpg
+img:        /img/frege/frege.jpg
 published:	true
 visible: 	1
 quality: 	5

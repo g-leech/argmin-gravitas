@@ -5,7 +5,7 @@ baselink:   /spotify
 permalink:  /spotify
 date:       2025-02-20
 author:     Gavin   
-img:        /img/pelly.jpg
+img:        /img/spotify/pelly.jpg
 
 visible:    1
 published:  true
@@ -21,7 +21,7 @@ argument: 	spot/argument.html
 ---
 
 <center>
-	<img width="80%" src="/img/pelly.jpg" />
+	<img width="80%" src="/img/spotify/pelly.jpg" />
 </center>
 
 <br>

@@ -5,7 +5,7 @@ baselink:	/idiolect
 permalink:	/idiolect/
 date:   	2017-05-31  <!--site.time-->
 author:		Gavin	
-img:		/img/explain.jpg
+img:		/img/idiolect/explain.jpg
 
 visible:	0
 published: 	false

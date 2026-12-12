@@ -5,7 +5,7 @@ baselink:   /stevie
 permalink:  /stevie
 date:       2022-07-17
 author:     Gavin   
-img:        "/img/DALLE 2022-07-17 213748 - square black sunglasses, sun flare, watercolours, artstation.jpg"
+img:        "/img/stevie/DALLE 2022-07-17 213748 - square black sunglasses, sun flare, watercolours, artstation.jpg"
 
 visible:    1
 published:  false

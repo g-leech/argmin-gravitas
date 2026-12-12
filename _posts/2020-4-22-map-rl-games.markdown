@@ -5,7 +5,7 @@ baselink:	/games-of-life
 permalink:	/games-of-life
 date:		2020-04-14
 author:		Gavin   
-img:		/img/fitness.jpg
+img:		/img/games-of-life/fitness.jpg
 
 visible:	1
 published:	true

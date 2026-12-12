@@ -5,7 +5,7 @@ baselink:   /strength
 permalink:  /strength
 date:       2020-02-22
 author:     Gavin   
-img:        /img/fool.jpg
+img:        /img/strength/fool.jpg
 
 visible:    1
 published:  true
@@ -26,7 +26,7 @@ argument:
 
 
 <center>
-	<img src="/img/start.jpg" width="30%" /><br><br>
+	<img src="/img/strength/start.jpg" width="30%" /><br><br>
 </center>
 
 
@@ -57,7 +57,7 @@ It begins with a metaphilosophical salvo(!)
 This message is repulsive, unjust, and almost exactly fits my experience. (Though he's being imprecise: better to say "the most important <i>foundation</i>", that fitness is a key instrument rather than the highest terminus. Though even then it's not "most important", since it neglects even larger nonintellectual effects on my philosophy of life: love, and <a href="https://www.gleech.org/x-for-all">grand moral scheming</a>.) <br><br>
 
 <center>
-	<img src="/img/phys.png" width="75%" /><br><br>
+	<img src="/img/strength/phys.png" width="75%" /><br><br>
 </center>
 
 There is lots of reasoning from first principles, which is satisfying and gives it an Athenian air, but which I can just barely evaluate. Luckily it is just so easy to check if he's right (for your case).<br><br>
@@ -83,7 +83,7 @@ There is too much detail here - he discusses variants of the movements and the d
 </blockquote>There's an abrupt shift in tone, in the chapter on lifting for kids: he starts citing University press books and listing comparative numbers for his claims. So this is a crusade for him.<br><br>It is unlikely that you'd learn form from this alone, even like reading it and applying it live with a mirror. It is unlikely that you could find a PT with this much physical knowledge or clarity.<br><br>He's quite bitchy, which I like but you might not:<br>
 
 <center>
-	<img src="/img/foolfull.png" width="50%" /><br><br>
+	<img src="/img/strength/foolfull.png" width="50%" /><br><br>
 </center>
 
 

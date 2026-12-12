@@ -5,7 +5,7 @@ baselink:   /phil-harvey
 permalink:  /phil-harvey
 date:       2022-03-04
 author:     Gavin   
-img:        /img/philharvey.jpg
+img:        /img/phil-harvey/philharvey.jpg
 
 visible:    1
 published:  true

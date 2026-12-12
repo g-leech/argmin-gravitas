@@ -5,7 +5,7 @@ baselink:   /kent
 permalink:  /kent
 date:       2022-06-10
 author:     Gavin
-img:        /img/obit-kent.jpg
+img:        /img/kent/obit-kent.jpg
 
 visible:    1
 published:  true
@@ -14,7 +14,7 @@ summary:    "Elegy for the priest who led the first mass movement against x-risk
 categories: death
 ---
 
-![Image](/img/obit-kent.jpg)
+![Image](/img/kent/obit-kent.jpg)
 
 *Tank officer, Catholic monsignor, head of the British Campaign for Nuclear Disarmament 1980-1985.*
 

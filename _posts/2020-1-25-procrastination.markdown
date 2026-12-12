@@ -24,7 +24,7 @@ argument:
 
 
 <center>
-	<img src="/img/perry.jpg" width="35%" />
+	<img src="/img/procrastination/perry.jpg" width="35%" />
 </center><br>
 
 

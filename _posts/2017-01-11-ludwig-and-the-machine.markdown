@@ -27,7 +27,7 @@ categories:	philosophy-of-science, language, machine-learning
 <!-- https://homepages.cwi.nl/~rdewolf/publ/philosophy/phthesis.pdf -->
 
 
-<img src="/img/two-var.png" />
+<img src="/img/machine-epistemology/two-var.png" />
 
 
 <ul>

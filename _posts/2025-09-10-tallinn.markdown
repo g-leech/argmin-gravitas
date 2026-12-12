@@ -5,7 +5,7 @@ baselink:   /tallinn
 permalink:  /tallinn
 date:       2025-10-11
 author:     Gavin
-img:        /img/mustame.jpg
+img:        /img/tallinn/mustame.jpg
 
 visible:    1
 published:  true
@@ -49,7 +49,7 @@ An icon which comes to mind is seeing clubbers tottering along Valli Street on h
 
 ## Then
 
-<img src="/img/Tallinna_vanalinn_päikesetõusu_ajal.jpg" />
+<img src="/img/tallinn/Tallinna_vanalinn_päikesetõusu_ajal.jpg" />
 
 
 
@@ -102,7 +102,7 @@ An icon which comes to mind is seeing clubbers tottering along Valli Street on h
 
 <!--  -->
 <center>
-	<img src="/img/ural.png" width="100%" />
+	<img src="/img/tallinn/ural.png" width="100%" />
 </center>
 <br>
 
@@ -114,8 +114,8 @@ An icon which comes to mind is seeing clubbers tottering along Valli Street on h
 <br>
 
 <center>
-<a href="/img/onion2.jpeg">
-	<img src="/img/onion2.jpeg" />
+<a href="/img/tallinn/onion2.jpeg">
+	<img src="/img/tallinn/onion2.jpeg" />
 </a>
 <br><br>
 From "Our Dumb World: The Onion World Atlas"
@@ -166,9 +166,9 @@ The first three crusades having gone so well, the Pope [declared](https://en.wik
 Above, I listed a bewildering array of occupiers, but throughout there were only really two rulers: the Baltic Germans (1250-1920) and the Soviet nomenklatura (1944-1991). Consider the relative length of the occupations:
 
 <center>
-	<img src="/img/tallinnocc.png" /><br><a href="#fn:2" id="fnref:2">2</a><br><br>
+	<img src="/img/tallinn/tallinnocc.png" /><br><a href="#fn:2" id="fnref:2">2</a><br><br>
 	and the relative linguistic influence:<br><br>
-	<img src="/img/Estonian_vocabulary.png" />
+	<img src="/img/tallinn/Estonian_vocabulary.png" />
 </center>
 <!-- In the above occupation timeline I left out Baltic German time during Swedish rule because they lost full self-government privileges around 1680 -->
 
@@ -202,7 +202,7 @@ Before the Soviets, the [ruling class](https://en.wikipedia.org/wiki/Estonian_Kn
 <!-- Do I want to know about the fate of the equally long-standing Estonian Jews? -->
 
 <center>
-	<img src="/img/tamms.jpg" width="35%" />
+	<img src="/img/tallinn/tamms.jpg" width="35%" />
 </center>
 
 
@@ -210,7 +210,7 @@ Before the Soviets, the [ruling class](https://en.wikipedia.org/wiki/Estonian_Kn
 
 [Here's](https://colab.research.google.com/drive/16II4J8Yy1CoiA9ru6hKkr8XxcKDU5g_U?usp=sharing) some extremely fuzzy population figures for Tallinn which it is irresponsible to use without error bars. <a href="#fn:4" id="fnref:4">4</a>
 
-<img src="/img/tallinnpop.png" />
+<img src="/img/tallinn/tallinnpop.png" />
 
 As usual, the Industrial Revolution population hockeystick hides millennia of fires and plagues and sieges. But actually this time it doesn't manage to hide all of them:
 
@@ -218,7 +218,7 @@ As usual, the Industrial Revolution population hockeystick hides millennia of fi
 * What's that huge dip around 1990?: The first big exodus of Russians (30% gone in 6 years), but also a huge one (25%) of Estonians using those long-awaited open borders. <a href="#fn:7" id="fnref:7">7</a>
 * The above chart does however hide one gigantic tragedy. Here's the stunning bit: the _proportions of groups_ in Tallinn over time. Notice the German iron grip over the city to 1800 (orange line):
 
-<img src="/img/tallinnprop.png" />
+<img src="/img/tallinn/tallinnprop.png" />
 <br><br>
 
 and then their precipitous decline to almost _zero_ between 1800 and 1920. 
@@ -283,7 +283,7 @@ Although also
 ## National "Awakening"
 
 <center>
-	<img src="/img/tallinnwood.jpg" width="90%" />
+	<img src="/img/tallinn/tallinnwood.jpg" width="90%" />
 </center>
 
 
@@ -334,14 +334,14 @@ Philby!
 
 
 <center>
-<img src="/img/onion1.jpeg" /><br>
+<img src="/img/tallinn/onion1.jpeg" /><br>
 From "Our Dumb World: The Onion World Atlas"
 </center>
 
 ## The Estonian SSR (1944-1991)
 
 <center>
-	<img src="/img/kgb.png" width="50%" border="1px black" />
+	<img src="/img/tallinn/kgb.png" width="50%" border="1px black" />
 </center>
 
 
@@ -452,11 +452,11 @@ Come, friends, to the shop party! Surely come! See yas chaps!<br><br>
 	<div>
 	<center>
 		Up to around 1700:<br>
-		<img src="/img/tallinn1.jpg" />
+		<img src="/img/tallinn/tallinn1.jpg" />
 		<br><br>Up to around 1920:<br>
-		<img src="/img/tallinn2.jpg" />
+		<img src="/img/tallinn/tallinn2.jpg" />
 		<br><br>Up to 2025:<br>
-		<img src="/img/tallinn3.jpg" />
+		<img src="/img/tallinn/tallinn3.jpg" />
 	</center>
 	</div>
 	<h3>Architecturally</h3>
@@ -464,23 +464,27 @@ Come, friends, to the shop party! Surely come! See yas chaps!<br><br>
 		Tallinn is a lovely mix of styles, all somehow intact:	<br><br>
 <!--  -->
 	Hansa <br>
-	<img src="/img/Tallinna_vanalinn_päikesetõusu_ajal.jpg" />
+	<img src="/img/tallinn/Tallinna_vanalinn_päikesetõusu_ajal.jpg" />
 	<br><br>
 <!--  -->
 	C19th wood<br>
-	<img src="/img/tallinnwood.jpg" width="70%" />
+	<img src="/img/tallinn/tallinnwood.jpg" width="70%" />
+	<br><br>
+<!--  -->
+	Limestone functionalism<br>
+	<img src="/img/tallinn/tallinnlimestone.jpg" width="70%" />
 	<br><br>
 <!--  -->
 	Khrushchevska:<br>
-	<img src="/img/mustame.jpg" />
+	<img src="/img/tallinn/mustame.jpg" />
 	<br><br>
 <!--  -->
 	White brick<br>
-	<img src="/img/tallinnwhitebrick.jpg" width="70%" />
+	<img src="/img/tallinn/tallinnwhitebrick.jpg" width="70%" />
 	<br><br>
 <!--  -->
 	Scandi corpo<br>
-	<img src="/img/caption.jpg" />
+	<img src="/img/tallinn/caption.jpg" />
 <!--  -->
 	</div>
 </div>
@@ -511,7 +515,7 @@ Come, friends, to the shop party! Surely come! See yas chaps!<br><br>
 	* The biggest event every four years are the folk Song and [Dance](https://www.youtube.com/watch?v=xReUEc7tp2g) Festivals. [3%](https://2025.laulupidu.ee/en/general-information/fun-facts/) of the country _participate onstage_; another 6% watch (assuming like 10% of the audience are instead tourists).
 	* Obsessed with gardens and nature walks and mushroom-picking and jam-making and such. Hobbity. Talupaev, Metsaraie.
 
-<img src="/img/cute.jpg" />
+<img src="/img/tallinn/cute.jpg" />
 
 
 * In other ways very Haute European, what with the mid-size city with an opera house, and the tracked schools producing Excellence in the form of kids with signet rings
@@ -583,7 +587,7 @@ Can't think of an elegant segue from that:
 <!-- * **Living writer**: Robert Kurvitz. -->
 * **Videogame**: _<a href="/disco">Disco Elysium</a>_. One of the five best ever made. It was made in London and games are a huge team thing but the auteurs are from Tallinn: Kurvitz, Tuulik, Hindpere, Rostov.
 
-<center><img src="/img/disco.jpeg" width="50%" /></center>
+<center><img src="/img/tallinn/disco.jpeg" width="50%" /></center>
 
 <!-- * **Memoir**:  -->
 * **Blog**: [Flatfish](https://flatfish.ee/), by American expat Eric Johnson. He's been here since Soviet times, paying close attention to the food. Wonderful. http://elm.estinst.ee/ is good. [This one's](https://vellovikerkaar.blogspot.com/2010/07/normaalne.html) pretty good too.

@@ -5,7 +5,7 @@ baselink:   /enhance
 permalink:  /enhance
 date:       2026-02-20
 author:     Gavin
-img:        /img/Cat3export_1182x.png
+img:        /img/enhance/Cat3export_1182x.png
 
 visible:    1
 published:  true
@@ -80,16 +80,16 @@ And so: a new era of mass chemical enhancement and healthy <a href="https://en.w
 </style>
 
 <div class="imgContainer">
-	<img width="49%" style="border: 0px" src="/img/ssri.jpg" />
-	<img width="50%" style="border: 0px" src="/img/stims.jpg" />
+	<img width="49%" style="border: 0px" src="/img/enhance/ssri.jpg" />
+	<img width="50%" style="border: 0px" src="/img/enhance/stims.jpg" />
 </div>
 
 ([link](https://aspe.hhs.gov/sites/default/files/documents/1ef68c455fa5aa5932acf481b0954ddf/DataPoint_PsychRxPrev_BHDAP_20250409%20July%2031%202025.pdf), [link](https://www.deadiversion.usdoj.gov/pubs/docs/IQVIA-Report-on-Stimulant-Trends-2024.pdf))
 
 <br>
 <div class="imgContainer">
-	<img width="42%" style="border: 0px" src="/img/Use-of-Weight-Loss-Injectables-More-Than-Doubles-in-Under-Two-Years.png" />
-	<img width="57%" style="border: 0px" src="/img/testo.jpg" />
+	<img width="42%" style="border: 0px" src="/img/enhance/Use-of-Weight-Loss-Injectables-More-Than-Doubles-in-Under-Two-Years.png" />
+	<img width="57%" style="border: 0px" src="/img/enhance/testo.jpg" />
 </div>
 
 ([link](https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx), [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11355536/))
@@ -97,15 +97,15 @@ And so: a new era of mass chemical enhancement and healthy <a href="https://en.w
 <br>
 <div class="imgContainer">
 	<center>
-	<img width="65%" style="border: 0px" src="/img/roids.jpg" /></center>
+	<img width="65%" style="border: 0px" src="/img/enhance/roids.jpg" /></center>
 </div>
 
 ([link](https://pubmed.ncbi.nlm.nih.gov/24582699/))
 
 <br>
 <div class="imgContainer">
-	<center><img width="59%" style="border: 0px" src="/img/hrt_usage_timeseries.png" />
-	<img width="40%" style="border: 0px" src="/img/twengetrans.png" /></center>
+	<center><img width="59%" style="border: 0px" src="/img/enhance/hrt_usage_timeseries.png" />
+	<img width="40%" style="border: 0px" src="/img/enhance/twengetrans.png" /></center>
 </div>
 
 ([link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11437377/) - a huge decline but still 1% of US pop! And trans is up to [another 1%](https://www.generationtechblog.com/p/transgender-identity-how-much-has))
@@ -117,7 +117,7 @@ And so: a new era of mass chemical enhancement and healthy <a href="https://en.w
 
 
 <!-- <a href="https://trends.google.com/trends/explore?date=all&q=%2Fm%2F07_71,%2Fg%2F11dyzd5snl,%2Fm%2F02_ggb,%2Fm%2F027hm4,%2Fm%2F07m9q&hl=en">
-	<img src="/img/juicing.jpg" />
+	<img src="/img/enhance/juicing.jpg" />
 </a>
 <center>
 	<small>(<a href="https://trends.google.com/trends/explore?date=all&q=%2Fm%2F07_71,%2Fg%2F11dyzd5snl,%2Fm%2F02_ggb,%2Fm%2F027hm4,%2Fm%2F07m9q&hl=en">link</a>)</small>
@@ -127,7 +127,7 @@ And so: a new era of mass chemical enhancement and healthy <a href="https://en.w
 <br>
 
 <!-- <center>
-	<img src="img/Obesity-Showing-Signs-of-Decline-in-U.S.png" />
+	<img src="img/enhance/Obesity-Showing-Signs-of-Decline-in-U.S.png" />
 </center>
  -->
 
@@ -148,10 +148,10 @@ A weak reason to think it's fine is that we've been doing it for all of history 
 
 <center>
 Classic:<br>
-	<img width="50%" src="/img/oldtech.jpg" />
+	<img width="50%" src="/img/enhance/oldtech.jpg" />
 	<br><br>
 New:<br>
-	<img width="50%" src="/img/normtrans.png" />
+	<img width="50%" src="/img/enhance/normtrans.png" />
 </center>
 
 <style type="text/css">
@@ -291,8 +291,8 @@ It's pretty obvious why tech which gives you options is used, on average, to nor
 
 <br>
 <center>
-	<img width="49.7%" src="/img/transh.jpg" />
-	<img width="49.7%" src="/img/housewives.jpg" />
+	<img width="49.7%" src="/img/enhance/transh.jpg" />
+	<img width="49.7%" src="/img/enhance/housewives.jpg" />
 </center>
 
 
@@ -344,7 +344,7 @@ You don't need any new or unpopular premises at all to justify enhancement. Tran
 
 Medicine has been expanding for centuries, especially in the last two decades. This is true in volume (spending) and in domains (new treatments, new powers, new areas brought within the ambit). 
 
-<img src="/img/nhe.png" />
+<img src="/img/enhance/nhe.png" />
 
 In absolute terms (multiplying [healthcare share](https://ourworldindata.org/grapher/total-healthcare-expenditure-gdp?tab=table&tableSearch=world) by [GWP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)) we spent maybe $2-3tn in 2000, maybe $7-10tn in 2022 (and more now).
 

@@ -6,7 +6,7 @@ permalink:  /measure
 date:       2020-06-29
 author:     Gavin
 
-img:        /img/planck.jpg
+img:        /img/measure/planck.jpg
 published:  false
 visible:    1
 

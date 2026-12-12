@@ -6,7 +6,7 @@ permalink:  /swift
 date:       2023-05-31
 author:     Gavin
 
-img:        /img/tttt.jpg
+img:        /img/swift/tttt.jpg
 published:  true
 visible:    1
 
@@ -91,7 +91,7 @@ So if the music is uninteresting the phenomenon isn't. She plays the world like 
 
 <br>
 
-<img src="/img/your-lips-my-lip-apocalypse.png" />
+<img src="/img/swift/your-lips-my-lip-apocalypse.png" />
 
 
 <br>
@@ -219,7 +219,7 @@ But as usual the revolutionaries ran to excess in their imperial era: poptimism 
 (Pitchfork, once a caricature of thoughtless hipster antipathy to the mainstream, made the _Red_ reissue an album of the year. Until 2017 they were able to totally ignore her, never reviewing any of it.)<br><br> 
 
 
-<img src="/img/hip.jpg" />
+<img src="/img/swift/hip.jpg" />
 
 <!-- https://www.tiktok.com/@vsprice7/video/7326059623377849646 -->
 
@@ -306,7 +306,7 @@ Yet another strat: the pretence that TS is uncool, the victim of snobbery, mean 
 <br>
 
 <center>
-    <img width="50%" src="/img/whos-taylor-anyway.jpg" />
+    <img width="50%" src="/img/swift/whos-taylor-anyway.jpg" />
 </center>
 
 <br>
@@ -559,7 +559,7 @@ Washed up and ranting about the same old bitter things
     <!--  -->
     <h3>lyricist</h3>
     <div>
-        <img src="/img/hallvswift.jpg" />
+        <img src="/img/swift/hallvswift.jpg" />
         <br><br>
         I'm told that Swift's own self-conception and real talents lie in lyric-writing. I don't see it but will quote <a href="{{kontext}}">Kontextmaschine</a> for completeness:
         <br><br>
@@ -573,6 +573,7 @@ Washed up and ranting about the same old bitter things
 
 * https://suspendedreason.com/2022/01/11/all-communication-is-manipulation/
 * https://samkriss.substack.com/p/taylor-swift-does-not-exist
+* https://www.vanityfair.com/story/the-mastermind
 * https://notebook.substack.com/p/taylor-swift-studies-takes-a-detour
 * https://notebook.substack.com/p/taylor-swift-studies-contd
 * https://notebook.substack.com/p/but-im-only-looking-at-you

@@ -6,7 +6,7 @@ permalink:  /siderea
 date:       2024-02-29  <!--site.time-->
 author:     Gavin
 
-img:        /img/siderea.jpg
+img:        /img/siderea/siderea.jpg
 published:  true
 visible:    1
 quality:    
@@ -25,7 +25,7 @@ where:      "Taipei"
 {%   assign sid = "https://siderea.dreamwidth.org/"   %}
 
 
-<img src="/img/sidint.png" />
+<img src="/img/siderea/sidint.png" />
 
 <br>
 

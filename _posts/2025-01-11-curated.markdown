@@ -5,7 +5,7 @@ baselink:   /curate
 permalink:  /curate
 date:       2025-01-11
 author:     Gavin   
-img:        "/img/curated.png"
+img:        "/img/curate/curated.png"
 
 visible:    1
 published:  true

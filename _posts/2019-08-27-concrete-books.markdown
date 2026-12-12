@@ -6,7 +6,7 @@ permalink:  /concrete-books
 date:       2019-08-09  <!--site.time-->
 author:     Gavin
 
-img:        /img/dilemma.jpeg
+img:        /img/concrete-books/dilemma.jpeg
 published:  false
 visible:    1
 

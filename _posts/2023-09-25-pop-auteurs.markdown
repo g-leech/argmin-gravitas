@@ -6,7 +6,7 @@ permalink:  /svengali
 date:       2023-09-03  <!--site.time-->
 author:     Gavin
 
-img:        /img/sveng.jpg
+img:        /img/svengali/sveng.jpg
 published:  true
 visible:    1
 quality:    4

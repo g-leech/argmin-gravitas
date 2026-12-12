@@ -26,7 +26,7 @@ wordcount:
 
 <center>
     <a href="{{bris}}">
-        <img width="80%" src="/img/thesis.png" />
+        <img width="80%" src="/img/thesis/thesis.png" />
     </a>
     <br><br>    
 </center>
@@ -159,7 +159,7 @@ Seasonal variation in SARS-CoV-2
 
 Man. I still think to myself that some people do real phds. Discoveries. You know, <a href="https://www.paulriechers.com/">something like</a>:
 
-<img src="/img/riechers.png" />
+<img src="/img/thesis/riechers.png" />
 
 
 

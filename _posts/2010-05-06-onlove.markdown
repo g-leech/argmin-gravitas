@@ -25,7 +25,7 @@ where:      "Aberdeen"
 
 
 
-<img id="BLOGGER_PHOTO_ID_5468199242010030626" src="/img/%210.jpg" border="0" />
+<img id="BLOGGER_PHOTO_ID_5468199242010030626" src="/img/love/%210.jpg" border="0" />
 
 
 <!-- For some, a rational analysis of love is an enraging idea; you obviously get that way without much prompting by the world - but this approach to the matter is largely in an appendix at the end, so you may simply avoid it.  -->

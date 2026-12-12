@@ -19,7 +19,7 @@ wordcount:
 ---
 
 <center>
-	<img src="/img/scar.jpg" width="45%" />
+	<img src="/img/scarcity/scar.jpg" width="45%" />
 </center><br>
 
 {%	assign lux = "https://en.wikipedia.org/wiki/Luxury_goods"	%}
@@ -137,7 +137,7 @@ Only not five stars because we can't give any social science book five stars unt
 Then [O'Donnell 2021](https://www.pnas.org/content/118/44/e2103313118)'s bundle of 20 replications
 
 
-<img src="/img/scarce_evidence.jpg" />
+<img src="/img/scarcity/scarce_evidence.jpg" />
 
 
 

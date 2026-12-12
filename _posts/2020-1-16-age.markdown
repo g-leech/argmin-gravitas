@@ -5,7 +5,7 @@ baselink:   /ages
 permalink:  /ages
 date:       2015-09-17
 author:     Gavin   
-img:        /img/funes.jpg
+img:        /img/ages/funes.jpg
 
 visible:    1
 published:  true

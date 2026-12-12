@@ -5,7 +5,7 @@ baselink:   /curiosity
 permalink:  /curiosity
 date:       2018-07-02
 author:     Gavin   
-img:        /img/ball.jpg
+img:        /img/curiosity/ball.jpg
 
 visible:    1
 published:  true
@@ -49,7 +49,7 @@ categories: review, science, history, philosophy
 {%	include curio/links.md	%}
 
 <center>
-	<img src="/img/ball.jpg" />
+	<img src="/img/curiosity/ball.jpg" />
 </center>
 <br><br>
 

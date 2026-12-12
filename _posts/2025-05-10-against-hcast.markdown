@@ -5,7 +5,7 @@ baselink:   /hcast
 permalink:  /hcast
 date:       2025-05-12
 author:     Gavin
-img:        /img/hcast.jpg
+img:        /img/hcast/hcast.jpg
 
 visible:    1
 published:  false

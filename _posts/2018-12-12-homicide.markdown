@@ -21,7 +21,7 @@ categories: review, stats
 {%	assign hacker = "https://news.ycombinator.com/item?id=17521127&fbclid=IwAR1uFwE3NzWZMLp4v6VyJSuaXt9A5znB27peiHbndeg0k4ojVVVdHqUvEBg"	%}
 
 <center>
-	<img src="/img/simon.jpg" /><br><br>
+	<img src="/img/homicide/simon.jpg" /><br><br>
 </center>
 
 A character study of twenty vengeful people and the awful indispensable institution they serve and constitute. The detectives are intelligent and hilarious, but have to navigate two extreme and depressing environments: the streets and City Hall, violence and politics.

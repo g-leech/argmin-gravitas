@@ -24,7 +24,7 @@ categories: the-maths-of-goodness, becoming
 <!-- (or, the Problem of Pluralistic Consequentialism (or, What's the point if <a href="http://www.thebaffler.com/salvos/whats-the-point-if-we-cant-have-fun">we</a> can't have <a href="http://lesswrong.com/lw/xy/the_fun_theory_sequence/">fun</a>?)) -->
 
 <div style="text-align: center;">
-    <img src="/img/cezanne-battle.png" />
+    <img src="/img/aesthetics-and-ethics/cezanne-battle.png" />
     <br>
     <span style="font-size: x-small;">'The Battle of Love' by Cézanne (1880)</span>
     <br><br>

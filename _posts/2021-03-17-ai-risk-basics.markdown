@@ -6,7 +6,7 @@ permalink:  /ai-risk
 date:       2021-03-21  <!--site.time-->
 author:     Gavin
 
-img:        /img/chimp_horiz.jpg
+img:        /img/ai-risk/chimp_horiz.jpg
 published:  true
 visible:    1
 
@@ -193,7 +193,7 @@ The thought is that humans are to chimps as AGI is to humans.
 
 
 <center>
-	<img width="40%" src="/img/chimp.png" />
+	<img width="40%" src="/img/ai-risk/chimp.png" />
 </center>
 
 <br>
@@ -232,7 +232,7 @@ They come up with ingenious ways to subvert their goals, if that is easier than 
 * Coastrunners. An RL bot was given the goal of winning the race as fast as possible. It worked out that actually it could get infinite points if it never finished the race, but just collected these powerups forever.
 
 <center>
-	<img src="/img/cr.gif" />
+	<img src="/img/ai-risk/cr.gif" />
 </center>
 
 <br>
@@ -240,7 +240,7 @@ They come up with ingenious ways to subvert their goals, if that is easier than 
 * <a href="{{dhp}}">A robot was trained</a> to grasp a ball in a virtual environment. This is hard, so instead it learned to pretend to grasp it, by moving its hand in between the ball and the camera. Trying to deceive us.
 
 <center>
-	<img src="/img/gifhandlerresized.gif" />
+	<img src="/img/ai-risk/gifhandlerresized.gif" />
 </center>
 
 <br>

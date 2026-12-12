@@ -6,7 +6,7 @@ permalink:  /fivebooks
 date:       2019-01-13
 author:     Gavin
 
-img:        /img/welt.jpg
+img:        /img/fivebooks/welt.jpg
 published:  true
 visible:    1
 quality:    6

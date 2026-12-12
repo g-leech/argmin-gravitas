@@ -6,7 +6,7 @@ permalink:  /better-maths
 date:       2020-09-26
 author:     Gavin
 
-img:        /img/cursed.jpg
+img:        /img/better-maths/cursed.jpg
 published:  true
 visible:    1
 
@@ -87,7 +87,7 @@ Here are some different ways of doing it, less optimised for past masters.
 Use colours to instantly relate symbols to explanations, whether verbal or graphical. Like Eric Jang's incredible '<a href="{{jang}}">Dijkstras in Disguise</a>':
 
 <center>
-	<img loading="lazy" data-src="/img/bellmanford.png" />
+	<img loading="lazy" data-src="/img/better-maths/bellmanford.png" />
 </center>
 
 This is also an instance of giving people several angles of attack on the same concept.
@@ -120,7 +120,7 @@ finite alphabet of input symbols, $$q_0$$ is the start state, $$F$$ is the set o
 Michael Sipser has good comments on all the proofs in <a href="{{sipser}}">his great CS book</a>:
 
 <center>
-	<img loading="lazy" data-src="/img/sipss.png" />
+	<img loading="lazy" data-src="/img/better-maths/sipss.png" />
 </center>
 <br>
 
@@ -128,7 +128,7 @@ Michael Sipser has good comments on all the proofs in <a href="{{sipser}}">his g
 	<h3>Diagonalisation</h3>
 	<div>
 		<center>
-		<img width="100%" loading="lazy" data-src="/img/diag.png" />
+		<img width="100%" loading="lazy" data-src="/img/better-maths/diag.png" />
 		</center>
 	</div>
 </div>
@@ -157,7 +157,7 @@ Most maths writing jumps straight to the general definitions. But at least some 
 This is another place that <a href="{{chen}}">Chen's basic book</a> beats high-status university texts:
 
 <center>
-	<img loading="lazy" data-src="/img/chen.png" />
+	<img loading="lazy" data-src="/img/better-maths/chen.png" />
 </center>
 <br>
 
@@ -173,7 +173,7 @@ There is an ignorant way of asking "Why should I care?": the way with no sense o
 
 Here's proof by induction as an algorithm:
 <center>
-	<img loading="lazy" data-src="/img/induct.png" />
+	<img loading="lazy" data-src="/img/better-maths/induct.png" />
 </center>
 
 You then see that for any given instance you just need to write the two subroutines `BaseCase` and `InductiveStep`. I find this much easier to understand.
@@ -198,7 +198,7 @@ Here's an unfair but illuminating rant:
 Is maths a directed graph of theorem to theorem? Close enough! But even <a href="{{mackay}}">chapter-level</a> can be helpful:
 
 <center>
-	<img loading="lazy" data-src="/img/mackay.png" />
+	<img loading="lazy" data-src="/img/better-maths/mackay.png" />
 </center>
 
 <br>

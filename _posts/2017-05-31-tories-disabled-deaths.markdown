@@ -5,7 +5,7 @@ baselink:	/esa-deaths
 permalink:	/esa-deaths/
 date:   	2018-02-25  <!--site.time-->
 author:		Gavin	
-img:		/img/daniel.jpg
+img:		/img/esa-deaths/daniel.jpg
 
 visible:	1
 published: 	true

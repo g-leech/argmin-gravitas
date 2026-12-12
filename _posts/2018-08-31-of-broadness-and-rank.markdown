@@ -6,7 +6,7 @@ permalink:  /broadness
 date:       2018-08-23
 author:     Gavin
 
-img:        /img/broad.jpg
+img:        /img/broad/broad.jpg
 published:	true
 visible: 	1
 quality: 	3
@@ -188,7 +188,7 @@ Can you be explanatory if you aren't predictive? The converse happens all the ti
 
 
 
-<img src="/img/poll-poll.png" style="border:5px solid black" /><br><br>
+<img src="/img/broad/poll-poll.png" style="border:5px solid black" /><br><br>
 
 ## See also
 

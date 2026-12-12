@@ -5,7 +5,7 @@ baselink:   /farmer
 permalink:  /farmer
 date:       2022-03-24
 author:     Gavin
-img:        /img/obit-farmer-haiti.png
+img:        /img/farmer/obit-farmer-haiti.png
 
 visible:    1
 published:  true
@@ -24,7 +24,7 @@ They do a huge, huge variety of things, under the root-cause theory of public he
 
 Farmer's most notable work is being the single most powerful advocate for Haitian public health; PIH staff serve nearly [half](https://www.pih.org/press/worst-is-yet-to-come-in-haiti) the entire country, and he was mates with Bills Clinton and Gates. Haiti will need another Farmer:
 
-![](/img/obit-farmer-haiti.png)
+![](/img/farmer/obit-farmer-haiti.png)
 
 He was an anthropologist by trade. In the past I've gotten annoyed with anthropology for bad epistemics (or for conflating good epistemics and good activism). But it's hard to fault Farmer as exemplar of the general approach "don't just watch, do something".
 

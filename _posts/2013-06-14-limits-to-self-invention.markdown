@@ -5,7 +5,7 @@ baselink:   /bootstraps
 permalink:  /bootstraps
 date:       2013-06-14
 author:     Gavin   
-img:        /img/barao2.jpg
+img:        /img/bootstraps/barao2.jpg
 
 visible:    1
 published:  true
@@ -76,7 +76,7 @@ With enough work, maybe there is no-one you cannot associate with. (Barring thei
 <!-- Bootstrapping goes against the pessimism of e.g. <a href="{{anth}}">anthropology</a>, whose solution to Western imperialism sometimes seems to be to lock us all away into impermeable cultures. Protecting other cultures from us by enforcing the same border as the ethnocentrists. I'll grant their point about the incommensurability of world-schemata if they grant <br><br> -->
 
 <center>
-	<img src="/img/kamachumu.jpg" width="80%" />
+	<img src="/img/bootstraps/kamachumu.jpg" width="80%" />
 </center>
 
 <br>

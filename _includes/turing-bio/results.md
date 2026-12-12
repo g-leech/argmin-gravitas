@@ -87,7 +87,7 @@
 			1952: <i>Mathematical biology</i>:<br> <a href="https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis">a profound chemical theory</a> of how life grows, now a textbook model of morphogenesis.
 		</li><br>
 		<li>
-			1952: <i>Number theory</i>:<br> Numerical evidence (computed on the Manchester Baby) for thousands of values of the zeta-function.
+			1952: <i>Number theory</i>:<br> Numerical evidence (computed on the Manchester Mark 1) for thousands of values of the zeta-function.
 		</li><br>
 		<li>
 			1952: <i>Pattern formation</i>:<br> <a href="https://web.archive.org/web/20220211182034/https://people.bath.ac.uk/jhpd20/publications/after1952.pdf">Construction</a> of the "Swift-Hohenberg" equation, 23 years before them. 

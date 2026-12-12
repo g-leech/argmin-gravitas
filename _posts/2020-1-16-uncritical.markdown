@@ -6,7 +6,7 @@ permalink:  /uncritical
 date:       2020-01-16
 original:	2015?
 author:     Gavin   
-img:        /img/alex.jpg
+img:        /img/uncritical/alex.jpg
 
 visible:    1
 published:  true
@@ -42,7 +42,7 @@ This was an amusing triple failure of critical thinking: they confuse correlatio
 3. A philosophy degree causes critical thinking. 
 4. Therefore, critical thinking is valued in industry. 
 
-<center><img src="/img/yes.jpg" width="15%" /></center>
+<center><img src="/img/uncritical/yes.jpg" width="15%" /></center>
 
 <br>
 

@@ -1,7 +1,7 @@
 {%		assign dennis = "https://privacy.net/analyzer/"		%}
-{%		assign piholeImg = "/img/pi.png"		%}
+{%		assign piholeImg = "/img/browser/pi.png"		%}
 {%	assign strange = "https://www.gwern.net/Noteslittlewoods-law-and-the-global-media"	%}
-{%		assign attackImg = "/img/attack.jpg"	%}
+{%		assign attackImg = "/img/browser/attack.jpg"	%}
 {%    assign xkey = "https://en.wikipedia.org/wiki/XKeyscore"       %}
 {%    assign ech = "https://en.wikipedia.org/wiki/ECHELON"         %}
 {%    assign fb = "https://www.theguardian.com/commentisfree/2018/mar/28/all-the-data-facebook-google-has-on-you-privacy"  %}

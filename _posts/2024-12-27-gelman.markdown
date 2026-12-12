@@ -5,7 +5,7 @@ baselink:   /gelman
 permalink:  /gelman
 date:       2024-12-27
 author:     Gavin   
-img:        "/img/gelman.png"
+img:        "/img/gelman/gelman.png"
 
 visible:    1
 published:  false

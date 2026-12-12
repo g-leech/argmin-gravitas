@@ -6,7 +6,7 @@ permalink:  /hume
 date:       2013-04-11  <!--site.time-->
 author:     Gavin
 
-img:        /img/hume.jpg
+img:        /img/hume/hume.jpg
 published:	true
 visible: 	1
 quality: 	5

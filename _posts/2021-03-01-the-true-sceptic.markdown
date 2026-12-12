@@ -6,7 +6,7 @@ permalink:  /sceptic
 date:       2021-03-06  <!--site.time-->
 author:     Gavin
 
-img:        /img/angst.jpg
+img:        /img/sceptic/angst.jpg
 published:  true
 visible:    1
 

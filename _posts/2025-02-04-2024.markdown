@@ -5,7 +5,7 @@ baselink:   /2024
 permalink:  /2024
 date:       2025-02-04
 author:     Gavin   
-img:        /img/mihaly.png
+img:        /img/2024/mihaly.png
 
 visible:    1
 published:  true

@@ -5,7 +5,7 @@ baselink:   /nysound
 permalink:  /nysound
 date:       2025-10-23
 author:     Gavin
-img:        /img/4.28.11BroadwayTheatreByLuigiNovi.jpg
+img:        /img/nysound/4.28.11BroadwayTheatreByLuigiNovi.jpg
 
 visible:    1
 published:  true

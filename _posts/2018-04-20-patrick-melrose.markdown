@@ -27,7 +27,7 @@ wordcount:  1000
 
 
 <center>
-	<img src="/img/mel.jpg" width="35%" />
+	<img src="/img/aubyn/mel.jpg" width="35%" />
 </center><br>
 
 

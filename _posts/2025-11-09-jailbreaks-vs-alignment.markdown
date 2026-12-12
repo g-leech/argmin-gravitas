@@ -5,7 +5,7 @@ baselink:   /jailbreak
 permalink:  /jailbreak
 date:       2025-11-09
 author:     Gavin
-img:        /img/jailbreak.jpg
+img:        /img/jailbreak/jailbreak.jpg
 
 visible:    1
 published:  true

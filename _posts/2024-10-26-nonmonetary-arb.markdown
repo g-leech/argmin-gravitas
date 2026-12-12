@@ -5,7 +5,7 @@ baselink:   /nonmoney
 permalink:  /nonmoney
 date:       2024-10-26
 author:     Gavin   
-img:        /img/barter.png
+img:        /img/nonmoney/barter.png
 
 visible:    1
 published:  true

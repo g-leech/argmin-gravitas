@@ -5,7 +5,7 @@ baselink:   /inference
 permalink:  /inference
 date:       2025-10-13
 author:     Gavin
-img:        /img/jensenh.jpg
+img:        /img/inference/jensenh.jpg
 
 visible:    1
 published:  true

@@ -6,7 +6,7 @@ permalink:  /life
 date:       2026-07-03  <!--site.time-->
 author:     Gavin
 
-img:        /img/wings.png
+img:        /img/life/wings.png
 published:  true
 visible:    1
 quality:    
@@ -37,7 +37,7 @@ These three things are connected! Becoming the world’s greatest violinist is g
 A simple hack is to see if anything is in the triple intersection for you.
 
 <center>
-  <img src="/img/triple-intersection.jpg" />
+  <img src="/img/life/triple-intersection.jpg" />
 </center>
 
 
@@ -85,7 +85,7 @@ You are born. You gain awareness and skill. You are faced with a huge practicall
 
 <br>
 <center>
-  <img src="/img/inflife.png" />
+  <img src="/img/life/inflife.png" />
 </center>
 
 **Interactive**: Well, how do you solve a problem with too many dimensions?
@@ -186,7 +186,7 @@ The terrible thing - the diabolical thing - about status is that talking about i
 To stay sane, the minds of adults look like this over the course of their lives:
 
 <center>
-  <img width="70%" src="/img/settling.png" />
+  <img width="70%" src="/img/life/settling.png" />
 </center>
 
 

@@ -5,7 +5,7 @@ baselink:   /stuff
 permalink:  /stuff
 date:       2020-04-11
 author:     Gavin   
-img:        /img/corn.jpg
+img:        /img/stuff/corn.jpg
 
 visible:    1
 published:  true
@@ -19,7 +19,7 @@ wordcount:  1300
 categories: self-help, lists, stats, becoming
 ---
 
-<img src="/img/still-life.jpg" /><br>
+<img src="/img/stuff/still-life.jpg" /><br>
 
 
 <center>
@@ -284,7 +284,7 @@ Rather than just telling you their cost, I should say how much good they do per 
 
 
 <center>
-	<img src="/img/stash.jpg" width="60%" />
+	<img src="/img/stuff/stash.jpg" width="60%" />
 </center>
 <br><br>
 

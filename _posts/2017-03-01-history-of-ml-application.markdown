@@ -10,7 +10,7 @@ published:		false
 visible:		0
 quality:    	
 
-img:			/img/al-adli.png
+img:			/img/machine-march/al-adli.png
 summary:		
 confidence: 	70% on equations' truth (because vague). 80% that it's worth doing.
 categories: 	code

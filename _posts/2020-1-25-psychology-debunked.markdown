@@ -5,7 +5,7 @@ baselink:   /psych
 permalink:  /psych
 date:       2020-01-26	
 author:     Gavin   
-img:        "/img/DALLE 2022-07-17 233306 - two spidermans pointing at each other, van door, watercolour, artstation.jpg"
+img:        "/img/psych/DALLE 2022-07-17 233306 - two spidermans pointing at each other, van door, watercolour, artstation.jpg"
 
 visible:    1
 published:  true

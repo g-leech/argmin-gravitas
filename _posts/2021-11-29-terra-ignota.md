@@ -5,7 +5,7 @@ baselink:   /palmer
 permalink:  /palmer
 date:       2021-11-29
 author:     Gavin   
-img:        /img/terra.png
+img:        /img/palmer/terra.png
 
 visible:    1
 published:  true

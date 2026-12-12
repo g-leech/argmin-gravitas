@@ -6,7 +6,7 @@ permalink:  /sincerity
 date:       2021-01-09
 author:     Gavin
 
-img:        /img/yoda.png
+img:        /img/sincerity/yoda.png
 published:	true
 visible: 	1
 quality: 	3
@@ -145,7 +145,7 @@ The only reason this post isn't useless, that it isn't fatal to squash them, is 
 
 <a href="{{auer}}">Auerbach</a>: trust x agency.
 
-<img src="/img/auerbach.jpg" />
+<img src="/img/sincerity/auerbach.jpg" />
 
 ---
 

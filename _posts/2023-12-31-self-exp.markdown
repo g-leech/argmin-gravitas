@@ -6,7 +6,7 @@ permalink:  /experi
 date:       2023-12-31  <!--site.time-->
 author:     Gavin
 
-img:        /img/selfexp.jpg
+img:        /img/experi/selfexp.jpg
 published:  true
 visible:    1
 quality:    4

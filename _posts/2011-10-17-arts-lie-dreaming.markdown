@@ -6,7 +6,7 @@ permalink:  /dreaming
 date:       2011-10-17
 author:     Gavin
 
-img:        /img/moore.jpg
+img:        /img/dreaming/moore.jpg
 published:  true
 visible:    1
 
@@ -230,7 +230,7 @@ Yeats says that "the arts lie dreaming of the life to come". But we shouldn't th
 <br>
 
 <center>
-    <img width="50%" src="/img/memoore.jpeg" />
+    <img width="50%" src="/img/dreaming/memoore.jpeg" />
 
 <br>
 (2024 addition)

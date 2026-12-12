@@ -5,7 +5,7 @@ baselink:   /barriers
 permalink:  /barriers
 date:       2025-11-02
 author:     Gavin
-img:        /img/wang.jpg
+img:        /img/barriers/wang.jpg
 
 visible:    1
 published:  true

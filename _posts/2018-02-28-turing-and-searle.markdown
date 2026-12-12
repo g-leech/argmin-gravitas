@@ -6,7 +6,7 @@ permalink:  /turing-test
 date:       2009-03-01
 author:     Gavin
 
-img:        /img/searle.jpg
+img:        /img/turing-test/searle.jpg
 published:	1
 visible: 	1
 quality: 	5

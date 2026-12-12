@@ -5,7 +5,7 @@ baselink:   /youth
 permalink:  /youth
 date:       2024-10-29
 author:     Gavin   
-img:        /img/minor-threat.jpg
+img:        /img/youth/minor-threat.jpg
 
 visible:    1
 published:  true
@@ -51,7 +51,7 @@ It's mostly maths and music.
 * Enrico Fermi (relativity), 19 
 * Evariste Galois (Algebra), 19
 * Vladimir Arnold (Hilbert's 13th), 19
-* Niels Abel (the quintic), 20
+* Niels Abel (general binomial, the quintic), 18
 <!--* Bose (stat mech), -->
 <!-- * Ramanujan (reinventing half of the above), 19 -->
 * von Neumann (foundations), 20

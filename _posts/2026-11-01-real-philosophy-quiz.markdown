@@ -5,7 +5,7 @@ baselink:   /philquiz
 permalink:  /philquiz
 date:       2026-11-01
 author:     Gavin
-img:		/img/djc16.jpg
+img:		/img/philquiz/djc16.jpg
 
 visible:    1
 published:  true

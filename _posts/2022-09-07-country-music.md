@@ -5,7 +5,7 @@ baselink:   /country
 permalink:  /country
 date:       2022-09-07
 author:     Gavin   
-img:        /img/DALLE country music encrypted, watercolours halved.jpg
+img:        /img/country/DALLE country music encrypted, watercolours halved.jpg
 
 visible:    1
 published:  true
@@ -21,7 +21,7 @@ argument:
 ---
 
 <center>
-    <img src="/img/DALLE country music encrypted, watercolours.jpg" width="50%" />
+    <img src="/img/country/DALLE country music encrypted, watercolours.jpg" width="50%" />
     <br>
     <small><i>DALL-E: "country music encrypted, watercolours</i>"</small>
 </center>
@@ -134,7 +134,7 @@ Several possible lines of attack:
 <br><br>
 
 <center>
-    <img src="/img/DALLE 2022-09-11Merle Haggard cryptography, watercolours.jpg" width="70%" />
+    <img src="/img/country/DALLE 2022-09-11Merle Haggard cryptography, watercolours.jpg" width="70%" />
     <br>
     <small><i>"Merle Haggard cryptography, watercolours"</i></small>
 </center>

@@ -5,7 +5,7 @@ baselink:   /self-help
 permalink:  /self-help
 date:       2020-06-07
 author:     Gavin   
-img:        /img/comp.png
+img:        /img/self-help/comp.png
 
 visible:    1
 published:  true

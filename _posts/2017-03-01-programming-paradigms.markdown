@@ -5,7 +5,7 @@ baselink:		/paradigms
 permalink:		/paradigm/
 date:   		2017-03-01  <!--site.time-->
 author:			Gavin	
-img:			/img/smolLisp.jpg
+img:			/img/paradigm/smolLisp.jpg
 
 published:		false
 visible:		0

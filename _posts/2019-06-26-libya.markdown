@@ -6,7 +6,7 @@ permalink:  /libya
 date:       2019-03-26
 author:     Gavin
 
-img:        /img/lib.jpg
+img:        /img/libya/lib.jpg
 published:  true
 visible:    1
 

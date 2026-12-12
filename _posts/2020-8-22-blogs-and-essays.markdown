@@ -5,7 +5,7 @@ baselink:   /sites
 permalink:  /sites
 date:       2020-04-27
 author:     Gavin   
-img:        /img/construct.jpg
+img:        /img/sites/construct.jpg
 
 visible:    1
 published:  true

@@ -5,7 +5,7 @@ baselink:   /eckersley
 permalink:  /eckersley
 date:       2022-09-03
 author:     Gavin
-img:        /img/obit-eckersley.jpg
+img:        /img/eckersley/obit-eckersley.jpg
 
 visible:    1
 published:  true
@@ -14,7 +14,7 @@ summary:    "Elegy for a security engineer who made the internet significantly l
 categories: death
 ---
 
-![](/img/obit-eckersley.jpg)
+![](/img/eckersley/obit-eckersley.jpg)
 
 Security engineer, digital rights activist, AI safety and policy researcher. Beloved in these communities.
 

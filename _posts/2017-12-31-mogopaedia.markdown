@@ -6,7 +6,7 @@ permalink:  /mogos
 date:       2023-11-30  <!--site.time-->
 author:     Gavin
 
-img:        /img/johnd.png
+img:        /img/mogos/johnd.png
 published:	true
 visible: 	1
 quality: 	4
@@ -213,7 +213,7 @@ But he knows there are people like me (and he's not like Grothendieck or Perelma
 
 <br>
 
-<img src="/img/cool.png" />
+<img src="/img/mogos/cool.png" />
 
 <br>
 
@@ -321,7 +321,7 @@ The trouble is that between AHWT and TLotWTC he became a Musician. (He might hav
 <br />
 
 <center>
-    <img width="50%" src="/img/darn.png" />
+    <img width="50%" src="/img/mogos/darn.png" />
 </center>
 
 

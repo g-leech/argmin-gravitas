@@ -24,7 +24,7 @@ categories:	greats, computers
 {%	assign cope = "https://web.archive.org/web/20220221045546/https://sci-hub.se/10.1007/978-3-319-22156-4_3"		%}
 
 <center>
-	<img src="/img/turing.jpg" width="40%" />
+	<img src="/img/enigma/turing.jpg" width="40%" />
 </center><br>
 
 <blockquote>in the early days of computing, a number of terms for the practitioners of the field of computing were suggested in the Communications of the ACM — turingineer, turologist, flow-charts-man, applied meta-mathematician, and applied epistemologist.</blockquote><center>- wiki</center>
@@ -80,11 +80,15 @@ This is true of Bletchley. But instructive failures are only helpful if they occ
 The most annoying part of the films making up emotionally powerful unifying themes for Turing is that they are already there. But to grasp them, you'd have to actually display what was most wonderful and important about him, his technical work, and there goes the box office. 
 <br><br>
 
-<blockquote>In an end-of-term sing-song [at Sherborne, when Turing was 12], the following couplet described him: <br><br>
+Here is a <a href="https://oldshirburnian.org.uk/alan-turings-sporting-life/">true theme</a> which a competent filmmaker could have used: 
 
-<blockquote>Turing’s fond of the football field
+<blockquote>In an end-of-term sing-song [at Hazelhurst, when Turing was 10-14], the following couplet described him: <br><br>
+
+<blockquote>Little Turing’s fond of the football field
 <br>For geometric problems the touch-lines yield
 <br></blockquote>
+
+<img src="/img/1923-Hockey-or-Watching-the-Daisies-Grow-by-Ethel-Sara-Turing-743x1024.jpg" />
 
 ... another verse had him ‘watching the daisies grow’ during hockey... although intended as a joke against his dreamy passivity, there might have been a truth in the observation.
 <br>
