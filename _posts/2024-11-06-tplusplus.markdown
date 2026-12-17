@@ -94,7 +94,7 @@ Let the “Transformer++” be a Transformer with
 | __Sparsification__ | Sparse? | Dense | Dense? | Dense | MoE | MoE |
 |  |  | | | | | |
 | __Weights quantization__ | BF16 training | Yes | No, FP32 | Yes | Yes | Yes |
-| __Weights quantization__ | 8-bit post-training | In one version | No | No | No | In one version |
+| __Weights quantization__ | 8-bit post-training | In one version | No | [7B Instruct GPTQ-Int8](https://github.com/QwenLM/Qwen3/blob/0f0ecfba609c08a3cdbb3a589bf74e36255ebd75/README.md#L94) | No | In one version |
 {% endcapture %}
 
 <div class="table-wrapper">
