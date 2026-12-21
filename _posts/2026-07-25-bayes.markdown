@@ -1,4 +1,4 @@
-A3:---
+---
 layout:     math_post
 title:      "Bayesianity"
 baselink:   /bayes

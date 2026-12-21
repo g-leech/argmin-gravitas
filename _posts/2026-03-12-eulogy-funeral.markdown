@@ -25,7 +25,7 @@ I'm grateful we had two months' warning - about a third of people get less than 
 
 She died of toughness, years of thrawnness before a late, late diagnosis, when there was 'nothing they could do' for her. Half of cancer victims do this, have this done to them, make it to stage 4 before anyone does anything. How different is this from medieval times? 
 
-Regardless, I'm grateful for oxycodone, midazolam, zopiclone, omeprazole, chlorphenamine, levomepromazine, and hyoscine. I give particular thanks to dexamethasone, which let her enjoy her food - so, so much - to the end. 
+Regardless, I'm grateful for oxycodone, oramorph, midazolam, zopiclone, omeprazole, chlorphenamine, levomepromazine, and hyoscine. I give particular thanks to dexamethasone, which let her enjoy her food - so, so much - to the end. 
 
 I am grateful for her grace and patience. Whatever wounds life gave her, she didn't pass em on.
 

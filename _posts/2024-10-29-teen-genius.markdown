@@ -46,14 +46,18 @@ It's mostly maths and music.
 * Milnor (knots), 18
 * Wiener (logic), 18
 * Lagrange (variational calculus), 18 
+<!--  Wolfram (Fox–Wolfram variables), 18 -->
 * Landau (quantum mechanics), 19
 * WR Hamilton (optics), 19
 * Enrico Fermi (relativity), 19 
 * Evariste Galois (Algebra), 19
 * Vladimir Arnold (Hilbert's 13th), 19
+* Chandrasekhar (the white dwarf mass limit), 19
+* Kolmogorov (divergent Fourier series), 19
 * Niels Abel (general binomial, the quintic), 18
 <!--* Bose (stat mech), -->
 <!-- * Ramanujan (reinventing half of the above), 19 -->
+<!-- Dirichlet (Fermat's Last Theorem for n=5), 20 -->
 * von Neumann (foundations), 20
 * Aaronson (complexity), 20
 * Grothendieck (functional analysis), 21
@@ -64,6 +68,7 @@ It's mostly maths and music.
 * Newton (calculus), 22
 <!-- Hannah Cairo https://arxiv.org/abs/2502.06137 -->
 * Dürer (painting), 13
+* van Leyden (engraving), 14
 * Doré (Hercule), 15
 * Turner (painting), 15
 * Picasso (painting), 15
@@ -73,17 +78,20 @@ It's mostly maths and music.
 * Tezuka (anime), 18
 * Rembrandt (painting), 18
 * Velazquez (painting), 19
+* Millais (painting), 19
+* Schiele (painting), 20
 * Bernini (sculpture), 13
 * Michelangelo (sculpture), 16
 * Braille (braille), 15
 * Westinghouse (rotary steam engine), 19
+* Philo Farnsworth (tv), 14-21
 * Marconi (telegraph),  20
 * Humphrey Davy (nitrous oxide), 20
 * Torvalds (Linux), 21
 <!-- Vigée Le Brun -->
 <!-- Basquiat -->
 
-In writing, we have Rimbaud, Chatterton, Joyce, the Shelleys, Pope, Dylan Thomas, Pushkin, Schiller, Neruda, Keats, Büchner.
+In writing, we have Rimbaud, Chatterton, Joyce, the Shelleys, Pope, Dylan Thomas, Sagan, Pushkin, Schiller, Neruda, Austen, Keats, Büchner.
 
 
 
@@ -92,13 +100,13 @@ In writing, we have Rimbaud, Chatterton, Joyce, the Shelleys, Pope, Dylan Thomas
 <!-- Bergman https://math.berkeley.edu/~gbergman/papers/base_tau.pdf -->
 <!-- Colt revolver -->
 
-In leadership, Alexander, Augustus Caesar, Ismail I, Tokugawa Ieyasu, Muhammad ibn al-Qasim, Lafayette, Genghis Khan, Jeanne d'Arc, the Black Prince, Alexander Nevsky, Kangxi, Shivaji, Ranjit Singh.
+In leadership, Alexander, Augustus Caesar, Ismail I, Tokugawa Ieyasu, Muhammad ibn al-Qasim, Lafayette, Genghis Khan, Jeanne d'Arc, the Black Prince, Alexander Nevsky, Edward IV, Kangxi, Shivaji, Ranjit Singh.
 <!-- Garibaldi, 26  -->
 
 I don't give a fuck about chess.
 
-People sometimes note that no teen has ever done great work in e.g. philosophy or history. Kripke and Grotius are as close as we get.
-
+People sometimes note that no teen has ever done great work in e.g. philosophy or history. Kripke, Schelling, and Grotius are as close as we get.
+<!-- Hume -->
 
 On the other hand, it is normal for teenagers to make incredible music, such that it's unremarkable and people don't make lists. But I have:
 
@@ -106,9 +114,9 @@ On the other hand, it is normal for teenagers to make incredible music, such tha
 <div class="accordion">
 	<h3>Young music</h3>
 	<div>
-		Linley Junior, William Crotch, Mozart, Mendelssohn, the Schumanns, Bizet, Rossini, Arriaga, Schubert, Paganini, Prokofiev, Rachmaninoff, Chopin, Liszt, Scriabin, Saint-Saëns, Glazunov, Barber, Weber, Monteverdi, Poulenc; Shostakovich, Messiaen, Walton, Handel, Joseph Joachim, Strauss, Lili Boulanger, Nejiko Suwa, Fritz Kreisler, Yehudi Menuhin, Glenn Gould, Britten, Michael Rabin, Midori, Nino Rota.<br><br>
-		Miles, Herbie, Bud Powell, Sonny Rollins, Wayne Shorter, Charlie Haden, Charlie Parker, Billie Holiday, Wynton Marsalis <br><br>
-		McCartney, Randy Newman, Björk, OutKast, Redd Kross, Minor Threat, Replacements (Tommy was 12!), Buzzcocks, The Germs, Bad Brains, Kool Herc, Behemoth, Death, Kate Bush, Sepultura, Laura Marling, Dizzee Rascal, Arctic Monkeys, AFX, Beirut, Bad Religion, Metallica, Sondre Lerche, Green Day, Os Mutantes, Ash, Prince, Stevie Wonder, Milla Jovovich, Karen Brooks, Cap'n Jazz, Ani Difranco, Nas, James Ferraro, Yoji Mabuchi, Avey Tare, Gordon Gano, Lil Wayne, Mobb Deep, Mike Oldfield, De La Soul, Them, Johnny Marr, Leiber & Stoller, Carole King, Conor Oberst, Fiona Apple, MJ, Frankie Lymon, Maurice Williams, Aretha, Alex Chilton, A Tribe Called Quest, Jennifer Herrema.
+		Korngold, Linley Junior, William Crotch, Mozart, Mendelssohn, the Schumanns, Bizet, Rossini, Arriaga, Schubert, Paganini, Prokofiev, Rachmaninoff, Chopin, Liszt, Scriabin, Saint-Saëns, Glazunov, Barber, Weber, Monteverdi, Poulenc; Shostakovich, Messiaen, Walton, Handel, Joseph Joachim, Strauss, Lili Boulanger, Nejiko Suwa, Fritz Kreisler, Yehudi Menuhin, Glenn Gould, Britten, Michael Rabin, Midori, Nino Rota.<br><br>
+		Miles, Tony Williams, Herbie, Bud Powell, Sonny Rollins, Wayne Shorter, Charlie Haden, Charlie Parker, Billie Holiday, Wynton Marsalis <br><br>
+		McCartney, Randy Newman, Björk, OutKast, Redd Kross, Minor Threat, Shuggie Otis, Replacements (Tommy was 12!), Buzzcocks, The Germs, Bad Brains, Kool Herc, Behemoth, Death, Kate Bush, Sepultura, Laura Marling, Ice Cube, LL Cool J, Lil Wayne, Mobb Deep, De La Soul, Dizzee Rascal, Hugh Mundell, Roky Erickson, Arctic Monkeys, AFX, Beirut, Bad Religion, Metallica, Sondre Lerche, Green Day, Os Mutantes, Ash, Prince, Stevie Wonder, Milla Jovovich, Karen Carpenter, Karen Brooks, Cap'n Jazz, Ani Difranco, Nas, James Ferraro, Yoji Mabuchi, Avey Tare, Gordon Gano, J Mascis, Mike Oldfield, Them, Johnny Marr, Leiber & Stoller, Carole King, Conor Oberst, Fiona Apple, MJ, Frankie Lymon, Maurice Williams, Aretha, Alex Chilton, A Tribe Called Quest, Jennifer Herrema.
 		<!-- Horsegirl, Squirrel Bait -->
 		Jackson Browne, Rowland Howard, Feargal Sharkey, Phil Spector (18), Jimmy Webb, Milo Aukerman, Gaz Coombes, Elvis, Eddie Cochran, Brian Wilson
 	</div>
