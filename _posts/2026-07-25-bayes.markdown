@@ -118,7 +118,7 @@ Finally consider some ultra-ambitious goals for such a theory:
 	</li>
 	<li>We’d like one theory that covers science, intuition, and logic. Classical logic handles certainty; Bayes claims to be its unique extension to uncertainty (Cox: real-valued plausibilities are consistent with <em>propositional</em> logic).  </li>
 	<li>frequentism is a theory of procedures, not beliefs; falsificationism is qualitative and flees from the commonsensical idea of conformation; formal learning theory is about eventual convergence.  </li>
-	<li>Big problem: logical uncertainty</li>
+	<li>Big problem: logical uncertainty. (Best current answer: <a href="https://arxiv.org/abs/1609.03543">Garrabrant induction</a>, see <a href="#objections">below</a>.)</li>
 	</ul>
 	</li>
 	<li>
@@ -543,7 +543,9 @@ probabilities are (nearly) a unique solution for sensible numerical beliefs
 ### c\. It’s actually not general
 
 * Can’t use this as stated for mathematical propositions. (“logical uncertainty”)  
+  * Best repair: [Garrabrant induction](https://arxiv.org/abs/1609.03543) (2016). Drop coherence-at-every-moment; instead demand that no efficient trader can make unbounded money betting against your credences. This is computable, and gives you sensible probabilities for unproven theorems, which become coherent in the limit.  
 * Lonely theory. Can’t use this as stated for distributed social reasoning. But 99% of science is social, multi-agent  
+  * Garrabrant induction helps here too: the reasoner *is* a market of many traders, and other minds are just more computations to be uncertain about. ([Details](#objections).)  
 * All of the above is single-agent. Science's objectivity is intersubjective  
 * Impossibility of opinion pooling. No pooling operator preserves both unanimity and independence; external Bayesianity conflicts with eventwise independence (Genest–Zidek 1986; Dietrich–List).   
 * Treating peers' credences as normal evidence doesn’t work: you’d need a likelihood for other minds.  
@@ -625,6 +627,9 @@ You didn’t become more intelligent in the last hour. The difference between yo
 <li>Debiasing: Tetlock &amp; Gardner, Superforecasting; Gigerenzer on natural frequencies.  </li>
 <li>
 <p>Epistemology: Ramsey, &ldquo;Truth and Probability&rdquo; (1926); Talbott, &ldquo;Bayesian Epistemology&rdquo; (SEP); Yudkowsky, &ldquo;An Intuitive Explanation of Bayes&rsquo; Theorem&rdquo; and Map and Territory*</p>
+</li>
+<li>
+<p>Logical uncertainty: Garrabrant et al., <a href="https://arxiv.org/abs/1609.03543">&ldquo;Logical Induction&rdquo;</a> (2016); Leike, Taylor &amp; Fallenstein, <a href="https://arxiv.org/abs/1609.05058">&ldquo;A Formal Solution to the Grain of Truth Problem&rdquo;</a> (2016); Demski &amp; Garrabrant, <a href="https://arxiv.org/abs/1902.09469">&ldquo;Embedded Agency&rdquo;</a> (2019).</p>
 </li>
 <li>
 <p>Critiques  </p>
@@ -808,6 +813,7 @@ Seven independent arguments lead to the same arithmetic. Surprising convergence 
 <li>Old evidence (Glymour 1980): Mercury&rsquo;s perihelion was known 60 years before GR; if \(P(E)=1\), conditionalisation confirms nothing  -  yet it <em>was</em> the confirmation. Mirror image: Bayes assigns no credit for novel prediction, because confirmation is a timeless function of (H, E, K) and genesis is screened off. Same axis, opposite ends. (Live reply: novelty matters only as evidence about overfitting risk  -  Hitchcock–Sober 2004.)  </li>
 <li>Bayes assigns no credit for <em>novel</em> prediction  </li>
 <li>Repairs: counterfactual ur-priors; Garber (1983), update on discovering H ⊢ E rather than on E. But Garber&rsquo;s fix requires <em>learning entailment facts</em>, and logical omniscience  -  forced by the axioms, \(P(\text{theorem})=1\)  -  forbids exactly that. The cluster&rsquo;s two objections block each other&rsquo;s repairs; real agents are uncertain about mathematics itself.</li>
+<li>The way out is <a href="https://arxiv.org/abs/1609.03543">Garrabrant induction</a> (Garrabrant, Benson-Tilsen, Critch, Soares &amp; Taylor 2016). Give up \(P(\text{theorem})=1\) at finite times: credences are prices in a market of polynomial-time traders, and the only demand is that no such trader can exploit you without bound. Then entailment facts <em>can</em> be learned (the prices move as a deductive process grinds out proofs, and also beforehand, as traders spot patterns), which is the thing Garber needed. Old evidence gets a straight answer: what was learned in 1915 was the logical fact GR ⊢ perihelion, and the price of GR moved accordingly.</li>
 </ul>
 <h3>4. Justification gap (the theorems don't nail down a perfect and unique theory)</h3>
 <ul>
@@ -837,6 +843,13 @@ Seven independent arguments lead to the same arithmetic. Surprising convergence 
   <li>All of the above is single-agent. Science&rsquo;s objectivity is intersubjective  </li>
   <li>No pooling operator preserves both unanimity and independence; external Bayesianity conflicts with eventwise independence (Genest–Zidek 1986; Dietrich–List). Science&rsquo;s objectivity is intersubjective; Bayesianism is irreducibly monadic, and the peer-disagreement literature shows no Bayesian resolution.  </li>
   <li>The supra-Bayesian move (treat peers&rsquo; credences as evidence) doesn’t work: you’d need a likelihood for other minds.</li>
+  <li>Multi-agent Bayes also needs a grain of truth about the <em>other agents</em> (Kalai–Lehrer): each must give positive prior mass to the others&rsquo; actual strategies. But a Bayesian can&rsquo;t fit a reasoner as powerful as itself in its own hypothesis class.</li>
+  <li>Repair: <a href="https://arxiv.org/abs/1609.03543">Garrabrant induction</a>.  <ul>
+    <li>The reasoner is already a society. A logical inductor&rsquo;s credence is a market price, set by every polynomial-time trader at once, each weighted by its wealth (i.e. its track record). Aggregation is done by betting, and so is not a pooling operator on credences; the Genest–Zidek impossibility doesn&rsquo;t bite.  </li>
+    <li>Other minds are computations, and the output of a computation you haven&rsquo;t run is just the thing logical uncertainty is about. So you get credences about what a peer (or you, later) will conclude without hand-writing a likelihood for them. Inductors provably come to trust their own future beliefs, and can reason about reasoners as strong as themselves.  </li>
+    <li>No grain of truth needed: the guarantee is relative to the traders, &ldquo;do as well as any efficient strategy&rdquo;, and so no hypothesis has to be true. (Cousin result: reflective oracles give a <a href="https://arxiv.org/abs/1609.05058">formal solution to the grain of truth problem</a> for Bayesian agents modelling each other; Leike, Taylor &amp; Fallenstein 2016.)  </li>
+    <li>Caveats: the guarantees are all asymptotic, the algorithm is computable but absurdly slow, and it&rsquo;s a theory of one mind which contains many, not yet a theory of many minds (no account of communication, credit, or division of labour).</li>
+  </ul></li>
 </ul>
 <h3>Answers</h3>
 <ul>
@@ -844,7 +857,7 @@ Seven independent arguments lead to the same arithmetic. Surprising convergence 
   <li>Generalised Bayes:   </li>
   <li>Imprecise Bayes: Seidenfeld–Wasserman 1993. conditioning can strictly widen every member&rsquo;s interval whatever the outcome; belief inertia. vacuous credal sets never learn; and no agreed IP decision theory  </li>
   <li>tempered posteriors  </li>
-  <li>Bounded/logical-uncertainty Bayes   </li>
+  <li>Bounded/logical-uncertainty Bayes: <a href="https://arxiv.org/abs/1609.03543">Garrabrant induction</a>. Covers logical omniscience, old evidence, and some of the lonely problem. The price is that it isn&rsquo;t Bayes: no conditionalisation, and coherence only in the limit.  </li>
   <li>Reverse Bayesianism (Karni–Vierø 2013)  </li>
   <li>Open-minded Bayesianism (Wenmackers–Romeijn 2016)  </li>
   <li>Awareness growth (Steele–Stefánsson).</li>
@@ -852,7 +865,7 @@ Seven independent arguments lead to the same arithmetic. Surprising convergence 
 <p>And there are various binds in fixing these:</p>
 <ul>
   <li>Defending washout consumes premises attacked in 2 (grain of truth) and 4 (countable additivity).  </li>
-  <li>Defending Garber consumes logical learning, forbidden by the axioms defended in 4.  </li>
+  <li>Defending Garber consumes logical learning, forbidden by the axioms defended in 4.  <ul><li>Garrabrant induction buys logical learning by being incoherent at every finite time. So the Dutch book and accuracy arguments only hold of it asymptotically.</li></ul></li>
   <li>Jeffrey conditioning loses order invariance</li>
   <li>Defending 2 and 5 via generalised posteriors (SafeBayes) abandons the likelihood. Which loses you all the coherence arguments.</li>
 </ul>

@@ -1,0 +1,72 @@
+  .table-wrapper.m2e table {
+    min-width: 560px;
+    font-size: 0.85em;
+    line-height: 1.4;
+  }
+  .table-wrapper.m2e th,
+  .table-wrapper.m2e td {
+    border: none;
+    border-bottom: 1px solid #ddd;
+    padding: 0.6em 0.7em;
+    text-align: left;
+    vertical-align: top;
+  }
+  .table-wrapper.m2e thead th {
+    border-bottom: 1px solid var(--text-color);
+    font-size: 0.85em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: bottom;
+  }
+  .table-wrapper.m2e tr.grp th {
+    border-bottom: 1px solid var(--text-color);
+    font-size: 1.1em;
+    padding-top: 1.4em;
+  }
+  .table-wrapper.m2e .dot {
+    display: inline-block;
+    width: 0.7em;
+    height: 0.7em;
+    border-radius: 50%;
+    margin-right: 0.5em;
+  }
+  .table-wrapper.m2e td.when {
+    white-space: nowrap;
+  }
+  .table-wrapper.m2e td.n {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .table-wrapper.m2e .none,
+  .table-wrapper.m2e .yard {
+    color: var(--grey-color);
+  }
+  .table-wrapper.m2e .hollow {
+    cursor: help;
+  }
+  /* figures */
+  .m2e-fig {
+    margin: 1.5em 0;
+    text-align: center;
+  }
+  .m2e-fig img {
+    border: none;
+    width: 100%;
+    max-width: 38rem;
+  }
+  /* the chart is wider than the text column on big screens; click through for the full SVG */
+  .m2e-chart {
+    width: min(1150px, 96vw);
+    margin: 1.5em 0 1.5em calc(50% - min(1150px, 96vw) / 2);
+  }
+  .m2e-chart a {
+    display: block;
+    transform: none !important;
+  }
+  .m2e-chart img {
+    border: none;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+  }
