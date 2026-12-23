@@ -8,7 +8,7 @@ author:     Gavin
 img:        /img/mid-to-einstein/thumb.png
 
 visible:    1
-published:  true
+published:  false
 quality:
 
 summary:    AI is improving really fast at some things
