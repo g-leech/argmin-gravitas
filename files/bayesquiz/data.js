@@ -10,7 +10,7 @@
 //            churchWho says who each church is and churchNotes what it holds; the chart’s popups show both.
 window.BAYESQUIZ = {
 parts: [
-  {"id":"trunk","name":"The trunk","note":"Eleven questions that place you on the tree."},
+  {"id":"trunk","name":"The trunk","note":"Twelve questions, eleven of which place you on the tree."},
   {"id":"probability","name":"What probability is","note":""},
   {"id":"foundations","name":"Foundations","note":""},
   {"id":"priors","name":"Priors","note":""},
@@ -156,6 +156,25 @@ questions: [
       {"cite":"Rubin (1978), “Bayesian inference for causal effects: the role of randomization”, Annals of Statistics 6(1)","url":"https://doi.org/10.1214/aos/1176344064"},
       {"cite":"Good (1961), “A causal calculus (I)”, British Journal for the Philosophy of Science 11(44)","url":"https://doi.org/10.1093/bjps/XI.44.305"},
       {"cite":"Stanford Encyclopedia of Philosophy, “Causal Models”","url":"https://plato.stanford.edu/entries/causal-models/"},
+    ],
+  },
+  { id: "bayesianity", part: "trunk", title: "Bayesianity",
+    icon: ["👑","To the Bayesian all things are Bayesian"],
+    q: "Is all good inference Bayesian inference, openly or in disguise?",
+    what: "The strong claim, which this site calls Bayesianity: whatever reasons well is doing Bayes, or an approximation to it, whether it knows it or not.\nThe case rests on the complete class theorem, on the way successful methods keep turning out to have Bayesian readings (ridge regression as a Gaussian prior, ensembles as model averaging, minimum description length as coding with a mixture), and on Solomonoff induction as an ideal.\nAgainst: much of what works in practice, deep learning above all, was not designed that way and resists the reading; model checking is not conditioning; and Garrabrant induction and generalised posteriors buy their advantages by not being Bayes.",
+    options: [
+      {"k":"yes","label":"yes","gloss":": methods work to the extent that they approximate Bayes"},
+      {"k":"no","label":"no","gloss":": Bayes is one good framework among several"},
+    ],
+    cases: {
+      "yes": "A good method that is Bayes for no prior is inadmissible, and one that is has a prior you can examine. Finding the Bayesian reading of a method has repeatedly shown when it will fail.",
+      "no": "Reinterpretation after the fact is cheap, and an ideal explains practice only if practice was guided by it or approximates it. The methods that built modern AI did neither.",
+    },
+    refs: [
+      {"cite":"Good (1976), “The Bayesian Influence, or How to Sweep Subjectivism under the Carpet”","url":"https://fitelson.org/probability/good_bayes.pdf"},
+      {"cite":"“Bayesianity”, on this site","url":"/bayes"},
+      {"cite":"Wald (1947), “An essentially complete class of admissible decision functions”, Annals of Mathematical Statistics 18(4)","url":"https://doi.org/10.1214/aoms/1177730345"},
+      {"cite":"Gelman & Shalizi (2013), “Philosophy and the practice of Bayesian statistics”, British Journal of Mathematical and Statistical Psychology 66(1)","url":"https://doi.org/10.1111/j.2044-8317.2011.02037.x"},
     ],
   },
   { id: "prior_source", part: "trunk", title: "Priors",
@@ -932,25 +951,6 @@ questions: [
       {"cite":"Samuelson (1979), “Why we should not make mean log of wealth big though years to act are long”, Journal of Banking & Finance 3(4)","url":"https://doi.org/10.1016/0378-4266(79)90023-2"},
       {"cite":"Breiman (1961), “Optimal gambling systems for favorable games”, Fourth Berkeley Symposium","url":"https://projecteuclid.org/euclid.bsmsp/1200512159"},
       {"cite":"Garrabrant (2022), “Geometric Rationality”, LessWrong","url":"https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg"},
-    ],
-  },
-  { id: "bayesianity", part: "scope", title: "Bayesianity",
-    icon: ["👑","To the Bayesian all things are Bayesian"],
-    q: "Is all good inference Bayesian inference, openly or in disguise?",
-    what: "The strong claim, which this site calls Bayesianity: whatever reasons well is doing Bayes, or an approximation to it, whether it knows it or not.\nThe case rests on the complete class theorem, on the way successful methods keep turning out to have Bayesian readings (ridge regression as a Gaussian prior, ensembles as model averaging, minimum description length as coding with a mixture), and on Solomonoff induction as an ideal.\nAgainst: much of what works in practice, deep learning above all, was not designed that way and resists the reading; model checking is not conditioning; and Garrabrant induction and generalised posteriors buy their advantages by not being Bayes.",
-    options: [
-      {"k":"yes","label":"yes","gloss":": methods work to the extent that they approximate Bayes"},
-      {"k":"no","label":"no","gloss":": Bayes is one good framework among several"},
-    ],
-    cases: {
-      "yes": "A good method that is Bayes for no prior is inadmissible, and one that is has a prior you can examine. Finding the Bayesian reading of a method has repeatedly shown when it will fail.",
-      "no": "Reinterpretation after the fact is cheap, and an ideal explains practice only if practice was guided by it or approximates it. The methods that built modern AI did neither.",
-    },
-    refs: [
-      {"cite":"Good (1976), “The Bayesian Influence, or How to Sweep Subjectivism under the Carpet”","url":"https://fitelson.org/probability/good_bayes.pdf"},
-      {"cite":"“Bayesianity”, on this site","url":"/bayes"},
-      {"cite":"Wald (1947), “An essentially complete class of admissible decision functions”, Annals of Mathematical Statistics 18(4)","url":"https://doi.org/10.1214/aoms/1177730345"},
-      {"cite":"Gelman & Shalizi (2013), “Philosophy and the practice of Bayesian statistics”, British Journal of Mathematical and Statistical Psychology 66(1)","url":"https://doi.org/10.1111/j.2044-8317.2011.02037.x"},
     ],
   },
   { id: "science", part: "scope", title: "Science",
