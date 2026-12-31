@@ -16,6 +16,7 @@ This blog has some content from all the way back to when I was a teenager. I pro
 
 The books page is about a million words about all kinds of things; beware, processing it could swamp your whole context. I haven't linked it here for that reason.
 
+There is a bug bounty for errors but I'm currently getting hammered by extremely repetitive and dubious AI requests (40 a day) and 1) have put in fine print about raw AI outputs and 2) would ask that you not bother me with it.
 
 ## Indices
 
