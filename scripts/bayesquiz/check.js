@@ -83,6 +83,13 @@ for (const k of D.kinds) {
   if (!onTheWay) bad(k.id + ': its answers lead to ' + got.trail.join(' > ') + ', but its home is ' + home);
   lines.push((there ? 'arrives  ' : onTheWay ? 'on the way' : 'CONFLICT ').padEnd(11) + k.id.padEnd(14) + got.trail.slice(1).join(' > ') + (there ? '' : '   (home: ' + home + (got.pending ? '; no view on ' + got.pending : '') + ')'));
 }
+// The prior.
+const P = D.prior || {};
+for (const [id, w] of Object.entries(P.tilt || {})) { if (!nodes[id]) bad('prior: tilt on unknown tree node ' + id); if (!(w > 0)) bad('prior: tilt on ' + id + ' must be positive'); }
+if (P.fidelity != null && !(P.fidelity > 0 && P.fidelity <= 1)) bad('prior: fidelity must be in (0, 1]');
+for (const g of P.groups || []) for (const id of g.under || []) if (!nodes[id]) bad('prior: group ' + g.name + ' names unknown tree node ' + id);
+if (P.groups && !P.groups.some(g => g.rest)) bad('prior: no group takes the rest');
+if (P.groups && P.none && !P.groups.some(g => g.none)) bad('prior: no group for none of the above');
 for (const id of Object.keys(D.homes)) if (!D.kinds.some(k => k.id === id)) bad('home given for unknown kind ' + id);
 for (const [k, c] of Object.entries(D.kindChurch)) { if (!D.kinds.some(x => x.id === k)) bad('church given for unknown kind ' + k); if (!churchIds.has(c)) bad('unknown church ' + c); }
 for (const [a, b] of D.descent.concat(D.influence)) if (!churchIds.has(a) || !churchIds.has(b)) bad('line between unknown churches ' + a + ', ' + b);

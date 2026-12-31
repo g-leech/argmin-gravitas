@@ -8,7 +8,26 @@
 // homes      where each kind sits on the tree. scripts/bayesquiz/check.js verifies this against the kind’s own answers.
 // churches   the chart of the Laplacian Ecumene, with the votes that each sociological answer casts (on the options, as votes).
 //            churchWho says who each church is and churchNotes what it holds; the chart’s popups show both.
+// prior      what the quiz believes before any answer. Every kind starts at weight 1; tilt multiplies the weight of every kind filed
+//            under a tree node; none is the weight of “none of the above” (0 leaves it out). fidelity is how far someone of a kind is
+//            expected to keep to its recorded answers (1: always; 0: no better than chance). groups are the families whose posterior
+//            the board charts: a kind falls in the first group naming a node on its way up the tree. note is shown beside the prior.
 window.BAYESQUIZ = {
+prior: {
+  tilt: {"outside": 2, "objective": 2, "conventional": 2, "default": 2},
+  none: 1,
+  fidelity: 0.6,
+  note: "This is the prior, before any answer. It leans, weakly, towards your not being a Bayesian at all, and towards objective Bayes if you are: each of those kinds starts at twice the weight of the others.",
+  groups: [
+    {"name": "Not a Bayesian", "under": ["outside"]},
+    {"name": "Objective Bayesians", "under": ["objective", "conventional", "default"]},
+    {"name": "Subjective Bayesians", "under": ["subjective"]},
+    {"name": "Methodological Bayesians", "under": ["method"]},
+    {"name": "Naturalised Bayesians", "under": ["mind"]},
+    {"name": "Other Bayesians", "rest": true},
+    {"name": "None of the above", "none": true},
+  ],
+},
 parts: [
   {"id":"trunk","name":"The trunk","note":"Twelve questions, eleven of which place you on the tree."},
   {"id":"probability","name":"What probability is","note":""},

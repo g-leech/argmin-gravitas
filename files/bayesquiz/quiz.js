@@ -31,10 +31,11 @@ const KINDS = D.kinds.map(k => {
   }
   return Object.assign({}, k, { ans, why, home: D.homes[k.id] || null });
 });
-const BY_ID = Object.fromEntries(KINDS.map(k => [k.id, k]));
+const BY_ID = Object.fromEntries(KINDS.map(k => [k.id, k]));   // “none of the above” joins it below
 
 // ---------- scoring ----------
-// Every answer becomes a spread of support over the options; agreement is the overlap of two spreads.
+// Every answer becomes a spread of credence over the options; agreement is the overlap of two spreads.
+// Yours may be given outright with the sliders, as {k: 'P', w: weights, o: the heaviest}. A mark on a mark-each item runs from -2 (no) to 2 (yes), and a slider sets it anywhere between.
 const COMBO_W = [0.1, 0, 0.1, 0.3, 0.6, 1];      // unlisted, reject, lean against, neutral, lean towards, accept
 function spread(a, n) {
   const v = new Array(n).fill(0);
@@ -44,6 +45,9 @@ function spread(a, n) {
     a.w.forEach((d, j) => { v[j] = COMBO_W[d] ?? 0; });
     const s = v.reduce((x, y) => x + y, 0);
     v.forEach((x, j) => { v[j] = x / s; });
+  } else if (a.k === 'P') {
+    const s = a.w.reduce((x, y) => x + y, 0);
+    a.w.forEach((x, j) => { v[j] = x / s; });
   } else v.fill(1 / n);
   return v;
 }
@@ -64,25 +68,101 @@ function isReal(a) {
   if (a.k === 'M') return a.v.some(x => x != null);
   return true;
 }
-const PRIOR_N = 3;       // shrinks a match towards 50% when it rests on few shared questions
+
+// ---------- the posterior ----------
+// The hypotheses are the kinds, plus “none of the above”. Each starts at weight 1, times any tilt on the tree node it is filed under.
+const P = D.prior || {};
+const FID = P.fidelity == null ? 0.6 : P.fidelity;     // how far someone of a kind keeps to its recorded answers; the rest is noise
+const NONE = { id: 'none', name: 'None of the above', short: 'none of the above', adj: 'sui generis', dates: '', tag: 'a variety of your own',
+  blurb: 'Nobody on record predicts your answers better than chance would. Good counted 46,656 varieties; this would be one more.', ans: {}, why: {}, home: null };
+const HYPS = KINDS.concat(P.none ? [NONE] : []);
+if (P.none) BY_ID.none = NONE;
+const homePath = k => (k.home && findPath(k.home)) || [];
+const PRIOR = (() => {
+  const w = HYPS.map(k => k === NONE ? P.none : homePath(k).reduce((x, n) => x * ((P.tilt || {})[n.id] || 1), 1));
+  const s = w.reduce((x, y) => x + y, 0);
+  return w.map(x => x / s);
+})();
+// What a kind is expected to answer: its recorded spread, diluted by noise. With no recorded view, anything.
+function expect(q, pa) {
+  const n = q.options.length;
+  if (q.multi) return q.options.map((o, j) => pa && pa.v[j] != null ? FID * (pa.v[j] + 2) / 4 + (1 - FID) / 2 : 0.5);
+  if (!pa) return new Array(n).fill(1 / n);
+  return spread(pa, n).map(x => FID * x + (1 - FID) / n);
+}
+const EXPECT = HYPS.map(k => Object.fromEntries(CORE.map(q => [q.id, expect(q, k.ans[q.id])])));
+// The probability of your answer under a kind. A credence short of certainty is soft evidence (Pearl’s virtual evidence):
+// the kind’s chance of each option, weighted by how far you hold it. An even spread therefore says nothing.
+function likelihood(q, ua, t) {
+  if (q.multi) {
+    let l = 1;
+    ua.v.forEach((x, j) => { if (x != null) { const c = (x + 2) / 4; l *= c * t[j] + (1 - c) * (1 - t[j]); } });
+    return l;
+  }
+  const u = spread(ua, q.options.length);
+  return u.reduce((x, uj, j) => x + uj * t[j], 0);
+}
+const log2 = x => Math.log(x) / Math.LN2;
 function rankAll(answers) {
   const qs = CORE.filter(q => isReal(answers[q.id]));
-  const rows = [];
-  for (const k of KINDS) {
+  const logp = HYPS.map((k, i) => qs.reduce((x, q) => x + Math.log(likelihood(q, answers[q.id], EXPECT[i][q.id])), Math.log(PRIOR[i])));
+  const top = Math.max(...logp), z = logp.reduce((x, l) => x + Math.exp(l - top), 0);
+  const rows = HYPS.map((k, i) => {
     let s = 0, n = 0;
     for (const q of qs) {
-      const pa = k.ans[q.id];
-      if (!pa) continue;
-      const a = agree(q, answers[q.id], pa);
-      if (a == null) continue;
-      s += a; n++;
+      if (!k.ans[q.id]) continue;
+      const a = agree(q, answers[q.id], k.ans[q.id]);
+      if (a != null) { s += a; n++; }
     }
-    if (n < 3) continue;
-    rows.push({ k, n, pct: s / n, score: (s + 0.5 * PRIOR_N) / (n + PRIOR_N) });
-  }
-  rows.sort((a, b) => b.score - a.score || b.n - a.n);
+    return { k, i, n, pct: n ? s / n : null, prior: PRIOR[i], post: Math.exp(logp[i] - top) / z };
+  });
+  rows.sort((a, b) => b.post - a.post || b.n - a.n);
   return { rows, answered: qs.length };
 }
+// How many bits an answer to q is expected to yield about which kind you are: the mutual information between kind and answer.
+function infoGain(q, rows) {
+  const m = q.options.length, outcomes = q.multi ? 1 << m : m;
+  const like = rows.map(r => {
+    const t = EXPECT[r.i][q.id];
+    if (!q.multi) return t;
+    const out = new Array(outcomes);
+    for (let x = 0; x < outcomes; x++) { let l = 1; for (let j = 0; j < m; j++) l *= (x >> j) & 1 ? t[j] : 1 - t[j]; out[x] = l; }
+    return out;
+  });
+  let g = 0;
+  for (let x = 0; x < outcomes; x++) {
+    const pred = rows.reduce((s, r, i) => s + r.post * like[i][x], 0);
+    rows.forEach((r, i) => { if (r.post > 0 && like[i][x] > 0) g += r.post * like[i][x] * log2(like[i][x] / pred); });
+  }
+  return g;
+}
+// The question not yet put to you that is expected to tell most.
+function mostInformative(rows, answers) {
+  let best = null;
+  for (const q of CORE) {
+    if (answers[q.id]) continue;
+    const g = infoGain(q, rows);
+    if (!best || g > best.g) best = { q, g };
+  }
+  return best && best.g >= 0.05 ? best : null;
+}
+// The weight of evidence (Good’s term) that one answer lends a kind against the field, in bits; the field is the other kinds at their prior weights.
+function weight(q, ua, k) {
+  const i = HYPS.indexOf(k);
+  let rest = 0, w = 0;
+  HYPS.forEach((h, j) => { if (j !== i) { rest += PRIOR[j] * likelihood(q, ua, EXPECT[j][q.id]); w += PRIOR[j]; } });
+  return log2(likelihood(q, ua, EXPECT[i][q.id]) / (rest / w));
+}
+// The families the board reports on: a kind belongs to the first group that names a node on its way up the tree.
+const GROUPS = (P.groups || []).map(g => Object.assign({ prior: 0 }, g));
+const groupOf = k => {
+  if (k === NONE) return GROUPS.find(g => g.none);
+  const up = homePath(k).map(n => n.id).reverse();
+  for (const id of up) { const g = GROUPS.find(g => (g.under || []).includes(id)); if (g) return g; }
+  return GROUPS.find(g => g.rest);
+};
+const GROUP_OF = HYPS.map(groupOf);
+GROUP_OF.forEach((g, i) => { if (g) g.prior += PRIOR[i]; });
 
 // ---------- the tree ----------
 // Walk down from the root. At each node take the first child whose condition holds. Stop at a question not yet answered.
@@ -90,7 +170,7 @@ function holds(when, answers) {
   if (when.otherwise) return true;
   const a = answers[when.q];
   if (!a || a.k === 'S') return null;
-  if (a.k !== 'A' && a.k !== 'L' && a.k !== 'C') return false;
+  if (a.k !== 'A' && a.k !== 'L' && a.k !== 'C' && a.k !== 'P') return false;
   return when.in.includes(Q[QI[when.q]].options[a.o].k);
 }
 function route(answers) {
@@ -158,6 +238,8 @@ const CHURCH = Object.fromEntries(D.churches.map(c => [c.id, c]));
 // ---------- formatting ----------
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = x => Math.round(x * 100) + '%';
+const prob = x => x < 0.005 ? '<1%' : x > 0.995 && x < 1 ? '>99%' : pct(x);
+const bits = x => (x < 0 ? '−' : '+') + Math.abs(x).toFixed(1);
 const MARK = { 2: 'yes', 1: 'lean yes', '-1': 'lean no', '-2': 'no' };
 function fmt(q, a) {
   if (!a) return '—';
@@ -165,12 +247,17 @@ function fmt(q, a) {
   if (a.k === 'U') return 'Undecided';
   const o = q.options;
   if (a.k === 'M') {
-    const yes = [], no = [];
-    a.v.forEach((x, j) => { if (x > 0) yes.push((x === 1 ? 'lean ' : '') + o[j].label); else if (x < 0) no.push((x === -1 ? 'lean no on ' : '') + o[j].label); });
-    return [yes.length ? 'Yes: ' + yes.join(', ') : '', no.length ? 'No: ' + no.join(', ') : ''].filter(Boolean).join(' · ') || 'Neutral on all';
+    const yes = [], no = [], cr = [];
+    a.v.forEach((x, j) => {
+      if (x == null) return;
+      if (!Number.isInteger(x) || x === 0) cr.push(pct((x + 2) / 4) + ' ' + o[j].label);
+      else if (x > 0) yes.push((x === 1 ? 'lean ' : '') + o[j].label); else no.push((x === -1 ? 'lean no on ' : '') + o[j].label);
+    });
+    return [yes.length ? 'Yes: ' + yes.join(', ') : '', no.length ? 'No: ' + no.join(', ') : '', cr.length ? 'Credences: ' + cr.join(', ') : ''].filter(Boolean).join(' · ') || 'Neutral on all';
   }
   if (a.k === 'A') return cap(o[a.o].label);
   if (a.k === 'L') return 'Lean: ' + o[a.o].label;
+  if (a.k === 'P') return spread(a, o.length).map((x, j) => [x, o[j].label]).filter(x => x[0] >= 0.005).sort((x, y) => y[0] - x[0]).map(x => pct(x[0]) + ' ' + x[1]).join(', ');
   if (a.k === 'C') return a.w.map((d, j) => d === 5 ? o[j].label : d === 4 ? 'lean ' + o[j].label : null).filter(Boolean).map((s, i) => i ? s : cap(s)).join(', and ');
   return '—';
 }
@@ -182,7 +269,7 @@ const list = xs => xs.length > 1 ? xs.slice(0, -1).join(', ') + ' and ' + xs[xs.
 
 // ---------- state ----------
 const STORE = 'bayesquiz.v1';
-let S = { idx: 0, answers: {}, view: 'quiz', cmp: null, about: false, srcs: false };
+let S = { idx: 0, answers: {}, view: 'quiz', cmp: null, about: false, srcs: false, sliders: false };
 const cmpOpen = id => S.view === 'cmp' && S.cmp === id;
 function load() {
   try {
@@ -190,18 +277,20 @@ function load() {
     if (d && typeof d === 'object') {
       const answers = {};
       for (const [qid, a] of Object.entries(d.answers || {})) if (QI[qid] != null && valid(Q[QI[qid]], a)) answers[qid] = a;
-      Object.assign(S, { idx: d.idx | 0, answers, about: !!d.about, srcs: !!d.srcs });
+      Object.assign(S, { idx: d.idx | 0, answers, about: !!d.about, srcs: !!d.srcs, sliders: !!d.sliders });
     }
   } catch (e) {}
 }
 function valid(q, a) {
   if (!a || typeof a !== 'object') return false;
   if (a.k === 'S' || a.k === 'U') return true;
-  if (a.k === 'M') return !!q.multi && Array.isArray(a.v) && a.v.length === q.options.length;
+  if (a.k === 'M') return !!q.multi && Array.isArray(a.v) && a.v.length === q.options.length && a.v.every(x => x == null || (typeof x === 'number' && x >= -2 && x <= 2));
+  if (a.k === 'P') return !q.multi && !q.soc && Array.isArray(a.w) && a.w.length === q.options.length && a.w.every(x => typeof x === 'number' && x >= 0 && x <= 100)
+    && a.w.some(x => x > 0) && Number.isInteger(a.o) && a.o >= 0 && a.o < q.options.length;
   return (a.k === 'A' || a.k === 'L') && !q.multi && Number.isInteger(a.o) && a.o >= 0 && a.o < q.options.length;
 }
 function save() {
-  try { localStorage.setItem(STORE, JSON.stringify({ idx: S.idx, answers: S.answers, about: S.about, srcs: S.srcs })); } catch (e) {}
+  try { localStorage.setItem(STORE, JSON.stringify({ idx: S.idx, answers: S.answers, about: S.about, srcs: S.srcs, sliders: S.sliders })); } catch (e) {}
 }
 
 const $sheet = document.getElementById('bq-sheet');
@@ -244,30 +333,72 @@ function renderQuestion() {
   let h = '<p class="where">Question ' + (S.idx + 1) + ' of ' + Q.length + (q.good ? ' · Good’s facet ' + q.good : '') + '</p>';
   if (q.icon) h += '<p class="qicon" role="img" aria-label="' + esc(q.icon[1]) + '" title="' + esc(q.icon[1]) + '">' + q.icon[0] + '</p>';
   h += '<h2>' + esc(q.title) + helpTip(q) + '</h2>';
-  h += '<p class="gloss">' + esc(q.q) + (q.multi ? ' Mark each one.' : '') + '</p>';
+  const slide = S.sliders && !q.soc;
+  h += '<p class="gloss">' + esc(q.q) + (slide ? (q.multi ? ' Give each one your credence.' : ' Weigh the options: the weights are rescaled to sum to 100%.') : q.multi ? ' Mark each one.' : '') + '</p>';
   const labels = q.multi ? ['yes', 'lean yes', 'lean no', 'no'] : q.soc ? ['this one'] : ['accept', 'lean'];
   const keys = q.multi ? [2, 1, -1, -2] : q.soc ? ['A'] : ['A', 'L'];
   h += '<ul class="opts">';
   q.options.forEach((o, j) => {
-    let chosen = false;
-    const btns = keys.map((k, c) => {
+    let chosen = !!(a && a.k === 'P' && a.o === j);
+    const btns = slide ? sliderHTML(q, a, o, j) : keys.map((k, c) => {
       const on = q.multi ? !!(a && a.k === 'M' && a.v[j] === k) : !!(a && a.k === k && a.o === j);
       if (on) chosen = true;
       return '<button type="button" class="pick" data-k="' + k + '" data-o="' + j + '" aria-pressed="' + on + '" aria-label="' + labels[c] + ': ' + esc(o.label) + '">' + labels[c] + '</button>';
     }).join('');
+    if (slide) chosen = isChosen(q, a, j);
     h += '<li' + (chosen ? ' class="chosen"' : '') + '><span class="opt" data-pick="' + j + '">' + esc(o.label) + (o.gloss ? '<span class="og">' + esc(o.gloss) + '</span>' : '') + '</span>';
     h += '<span class="ctl">' + btns + (answered && !q.soc ? whoTip(q, o, j) : '') + '</span></li>';
   });
   h += '</ul><p class="also">';
   if (!q.multi && !q.soc) h += '<button type="button" class="pick" data-k="U" aria-pressed="' + !!(a && a.k === 'U') + '">undecided / reject the premise</button>';
-  h += '<button type="button" class="pick" data-k="S" aria-pressed="' + !!(a && a.k === 'S') + '">skip</button></p>';
-  if (answered && !q.soc) h += '';
+  h += '<button type="button" class="pick" data-k="S" aria-pressed="' + !!(a && a.k === 'S') + '">skip</button>';
+  if (!q.soc) h += '<button type="button" class="pick" data-k="sliders" aria-pressed="' + S.sliders + '">answer with credences</button>';
+  h += '</p>';
   h += renderAbout(q);
   const last = S.idx === Q.length - 1;
   h += '<p class="nav"><button type="button" class="step" id="bq-prev"' + (S.idx === 0 ? ' disabled' : '') + '>← previous</button>';
   h += '<button type="button" class="step" id="bq-next">' + (last ? 'see my results →' : 'next →') + '</button></p>';
   h += renderJump();
   $sheet.innerHTML = h;
+}
+
+// The sliders. On a pick-one question each sets a weight, and the weights are normalised; on a mark-each question each is a credence that the answer is yes.
+function sliderValue(q, a, j) {
+  if (!a) return null;
+  if (q.multi) return a.k === 'M' && a.v[j] != null ? Math.round((a.v[j] + 2) * 25) : null;
+  if (a.k === 'P') return a.w[j];
+  return a.k === 'A' || a.k === 'L' ? Math.round(spread(a, q.options.length)[j] * 100) : null;
+}
+function credText(q, a, j) {
+  const v = sliderValue(q, a, j);
+  if (v == null) return '—';
+  return q.multi ? v + '%' : pct(spread(a, q.options.length)[j]);
+}
+const isChosen = (q, a, j) => !!a && (q.multi ? a.k === 'M' && a.v[j] != null : (a.k === 'A' || a.k === 'L' || a.k === 'P') && a.o === j);
+function sliderHTML(q, a, o, j) {
+  const v = sliderValue(q, a, j);
+  return '<input type="range" class="cred" min="0" max="100" step="1" value="' + (v == null ? (q.multi ? 50 : 0) : v) + '" data-o="' + j + '"' + (v != null ? ' data-set="1"' : '')
+    + ' aria-label="' + (q.multi ? 'credence' : 'weight') + ': ' + esc(o.label) + '"><output class="credv">' + credText(q, a, j) + '</output>';
+}
+// Read the sliders into an answer, and bring their labels up to date without redrawing them (a redraw would end the drag).
+function readSliders(t) {
+  const q = Q[S.idx], els = [...$sheet.querySelectorAll('input.cred')];
+  if (els.length !== q.options.length) return;
+  t.dataset.set = '1';
+  let a = null;
+  if (q.multi) a = { k: 'M', v: els.map(el => el.dataset.set ? el.value / 25 - 2 : null) };
+  else {
+    const w = els.map(el => +el.value);
+    if (w.some(x => x > 0)) a = { k: 'P', w, o: w.indexOf(Math.max(...w)) };
+  }
+  if (a) S.answers[q.id] = a; else delete S.answers[q.id];
+  els.forEach((el, j) => {
+    el.nextElementSibling.textContent = credText(q, a, j);
+    el.closest('li').classList.toggle('chosen', isChosen(q, a, j));
+  });
+  $sheet.querySelectorAll('.also .pick[data-k="U"], .also .pick[data-k="S"]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  renderBoard();
+  settle();
 }
 
 function revealText(q, a) {
@@ -326,32 +457,20 @@ function renderAbout(q) {
 }
 
 // ---------- the board ----------
-function treeHTML(node, path) {
+function treeHTML(node, path, mass) {
   const on = path.includes(node), here = kindsAt(node.id);
   let h = '<li class="' + (on ? 'on' : '') + (node === path[path.length - 1] && path.length > 1 ? ' here' : '') + '">';
   if (node.edge) h += '<span class="edge">' + esc(node.edge) + '</span> ';
   h += '<span class="node" title="' + esc(node.blurb) + '">' + esc(node.name) + '</span>';
+  if (node !== D.tree) h += ' <span class="pm" title="The probability that your nearest kind is filed here or below">' + prob(mass[node.id] || 0) + '</span>';
   if (here.length) h += '<span class="who">: ' + commas(here.map(k => [kindBtn(k)])) + '</span>';
-  if (node.children) h += '<ul>' + node.children.map(c => treeHTML(c, path)).join('') + '</ul>';
+  if (node.children) h += '<ul>' + node.children.map(c => treeHTML(c, path, mass)).join('') + '</ul>';
   return h + '</li>';
 }
 
-// The unanswered question on which the two leading kinds differ most.
-function tiebreak(rows) {
-  if (rows.length < 2) return null;
-  const a = rows[0].k, b = rows[1].k;
-  let best = null, gap = 0;
-  for (const q of CORE) {
-    if (S.answers[q.id]) continue;
-    const x = a.ans[q.id], y = b.ans[q.id];
-    if (!x || !y) continue;
-    const g = 1 - agree(q, x, y);
-    if (g > gap + 1e-9) { gap = g; best = q; }
-  }
-  return best && gap >= 0.5 ? { q: best, a, b } : null;
-}
-
-function renderPlace(r) {
+function renderPlace(r, ranks) {
+  const mass = {};
+  for (const x of ranks.rows) for (const n of homePath(x.k)) mass[n.id] = (mass[n.id] || 0) + x.post;
   let h = '<h3>Your place on the tree</h3>';
   if (r.path.length === 1) {
     h += r.pending
@@ -366,41 +485,58 @@ function renderPlace(r) {
     else if (r.stuck) h += '<p class="sub">You are undecided at this fork, so this is as far as the tree can take you.</p>';
     if (here.length) h += '<p class="sub">Filed here: ' + list(here.map(k => kindBtn(k, k.name))) + '.</p>';
   }
-  h += '<details class="dropdown"><summary>The whole tree</summary><ul class="tree">' + treeHTML(D.tree, r.path).replace(/^<li class="[^"]*">/, '<li class="top">') + '</ul>'
-    + '<p class="sub">Each fork is one question. Hover over a family for its creed; select a name to compare yourself with it.</p></details>';
+  h += '<details class="dropdown"><summary>The whole tree</summary><ul class="tree">' + treeHTML(D.tree, r.path, mass).replace(/^<li class="[^"]*">/, '<li class="top">') + '</ul>'
+    + '<p class="sub">Each fork is one question. Hover over a family for its creed; select a name to compare yourself with it. The percentages are the posterior: the tree follows your answers, and they follow the kinds.</p></details>';
   return h;
 }
 
+// The posterior over families, as bars; a tick on each marks its prior.
+function familyBars(rows) {
+  if (!GROUPS.length) return '';
+  const mass = new Map(GROUPS.map(g => [g, 0]));
+  rows.forEach(x => { const g = GROUP_OF[x.i]; if (g) mass.set(g, mass.get(g) + x.post); });
+  return '<ul class="fams">' + GROUPS.map(g => '<li title="' + esc(g.name) + ': ' + prob(mass.get(g)) + ', from a prior of ' + pct(g.prior) + '"><span class="fl">' + esc(g.name) + '</span>'
+    + '<span class="bar"><span class="fill" style="width:' + (mass.get(g) * 100).toFixed(1) + '%"></span><span class="tick" style="left:' + (g.prior * 100).toFixed(1) + '%"></span></span>'
+    + '<span class="fp">' + prob(mass.get(g)) + '</span></li>').join('') + '</ul>';
+}
+const HOW = 'Each kind begins at a prior weight, and “none of the above” is one of them. Someone of a given kind is taken to give its recorded answer most of the time ('
+  + pct(FID) + ' fidelity, the rest noise), each question independently; where a kind has no recorded view, every answer is as likely as any other. Your answers then update the prior by Bayes’s rule.'
+  + ' A lean, or a spread set with the sliders, is soft evidence, so an even spread moves nothing. The questions are not really independent and you are not really one of ' + KINDS.length
+  + ' people, so the percentages are surer than they should be.';
+
 function renderMatches(r, ranks) {
   const { rows, answered } = ranks;
-  let h = '<h3>Closest kinds</h3>';
+  let h = '<h3>Closest kinds</h3>' + familyBars(rows);
+  if (GROUPS.length) h += '<p class="sub">' + (answered ? 'The probability that your nearest kind is in each family, given your answers so far. The tick is the prior.' : esc(P.note || 'This is the prior, before any answer.')) + '</p>';
+  const mi = mostInformative(rows, S.answers);
+  if (mi) h += '<p class="sub">The question expected to tell most about you' + (answered ? ' now' : '') + ': ' + jumpBtn(mi.q.id) + ' (about ' + mi.g.toFixed(1) + ' bits).</p>';
+  const how = '<details class="dropdown"><summary>How this is reckoned</summary><p class="sub">' + esc(HOW) + '</p></details>';
   if (answered < 3) {
     const left = 3 - answered;
     return h + '<p>Answer ' + left + ' more question' + (left === 1 ? '' : 's') + ' to start the ranking. There are ' + KINDS.length + ' kinds to match against, from '
-      + list(['definetti', 'jaynes', 'gelman', 'friston', 'garrabrant'].map(id => BY_ID[id]).filter(Boolean).map(k => esc(k.name))) + ' to a few who are not Bayesians at all.</p>';
+      + list(['definetti', 'jaynes', 'gelman', 'friston', 'garrabrant'].map(id => BY_ID[id]).filter(Boolean).map(k => esc(k.name))) + ' to a few who are not Bayesians at all.</p>' + how;
   }
-  if (!rows.length) return h + '<p class="sub">No kind shares three of your answers yet.</p>';
   h += '<ol class="matches">' + rows.slice(0, 8).map((x, i) =>
-    '<li>' + kindBtn(x.k, x.k.name) + '<span class="pc" title="' + pct(x.pct) + ' agreement on ' + x.n + ' shared questions, before allowing for how few that is">' + pct(x.score) + '</span><span class="sub">' + [esc(x.k.adj), esc(x.k.tag), x.n + ' shared question' + (x.n === 1 ? '' : 's')].filter(Boolean).join(' · ') + '</span>'
+    '<li>' + kindBtn(x.k, x.k.name) + '<span class="pc" title="Posterior probability, from a prior of ' + (x.prior * 100).toFixed(1) + '%' + (x.n ? '; ' + pct(x.pct) + ' agreement on ' + x.n + ' shared questions' : '') + '">' + prob(x.post) + '</span><span class="sub">'
+    + [esc(x.k.adj), esc(x.k.tag), x.k === NONE ? '' : x.n + ' shared question' + (x.n === 1 ? '' : 's')].filter(Boolean).join(' · ') + '</span>'
     + (i === 0 && !cmpOpen(x.k.id) ? '<button type="button" class="step" data-cmp="' + esc(x.k.id) + '">compare your answers →</button>' : '') + '</li>').join('') + '</ol>';
-  if (rows.length > 8) { const far = rows[rows.length - 1]; h += '<p class="sub">Furthest: ' + kindBtn(far.k, far.k.name) + ' ' + pct(far.score) + '</p>'; }
+  const far = rows.filter(x => x.n >= 3).sort((x, y) => x.pct - y.pct)[0];
+  if (far) h += '<p class="sub">Furthest: ' + kindBtn(far.k, far.k.name) + ', ' + pct(far.pct) + ' agreement on ' + far.n + ' shared questions.</p>';
   const top = rows[0].k;
   if (top.home && r.path.length > 1 && !r.pending && !r.stuck && !r.path.some(n => n.id === top.home)) {
     const home = findPath(top.home);
     if (home) h += '<p class="sub">The tree files you under ' + esc(r.node.name) + ', and ' + esc(top.name) + ' under ' + esc(home[home.length - 1].name) + ': you agree on the details and part at a fork.</p>';
   }
-  const t = tiebreak(rows);
-  if (t) h += '<p class="sub">To tell ' + esc(t.a.short) + ' from ' + esc(t.b.short) + ', answer ' + jumpBtn(t.q.id) + '.</p>';
   const lone = loneliest();
   if (lone) h += '<p class="sub">Your loneliest position: ' + esc(lone.q.title) + ', “' + esc(lone.q.options[lone.o].label) + '” (' + (lone.n ? 'shared only with ' + list(lone.who.map(k => esc(k.short))) : 'none of the ' + KINDS.length + ' is on record for it') + ').</p>';
-  return h;
+  return h + how;
 }
 // The answer of yours that the fewest kinds share, among questions on which at least five have a view.
 function loneliest() {
   let best = null;
   for (const q of CORE) {
     const a = S.answers[q.id];
-    if (q.multi || !a || (a.k !== 'A' && a.k !== 'L')) continue;
+    if (q.multi || !a || (a.k !== 'A' && a.k !== 'L' && a.k !== 'P')) continue;
     if (KINDS.filter(k => k.ans[q.id]).length < 5) continue;
     const who = holders(q, a.o).map(x => x.k);
     if (!best || who.length < best.n) best = { q, o: a.o, n: who.length, who };
@@ -506,7 +642,7 @@ function renderChurch(ranks) {
     h += '<p class="blurb">' + esc(D.churchNotes[mine] || '') + '</p>';
     const also = rows.slice(1, 3).filter(x => x[1] >= rows[0][1] / 2).map(x => esc(CHURCH[x[0]].name));
     if (also.length) h += '<p class="sub">You have also been seen at the ' + list(also) + '.</p>';
-    const top = ranks.rows[0] && ranks.rows[0].k, tc = top && D.kindChurch[top.id];
+    const top = ranks.answered >= 3 ? ranks.rows[0].k : null, tc = top && D.kindChurch[top.id];
     if (top && tc && tc !== mine) h += '<p class="sub">In doctrine you are closest to ' + esc(top.name) + ', who belongs to the ' + esc(CHURCH[tc].name) + '. Upbringing and conviction have come apart.</p>';
     else if (top && tc && tc === mine) h += '<p class="sub">Your closest kind, ' + esc(top.name) + ', sits in the same pew.</p>';
     if (n < SOC.length) h += '<p class="sub">On ' + n + ' of ' + SOC.length + ' sociological questions so far.</p>';
@@ -516,7 +652,7 @@ function renderChurch(ranks) {
 
 function renderBoard() {
   const r = route(S.answers), ranks = rankAll(S.answers);
-  $board.innerHTML = '<section>' + renderPlace(r) + '</section><section>' + renderMatches(r, ranks) + '</section><section>' + renderGood() + '</section><section>' + renderChurch(ranks) + '</section>';
+  $board.innerHTML = '<section>' + renderPlace(r, ranks) + '</section><section>' + renderMatches(r, ranks) + '</section><section>' + renderGood() + '</section><section>' + renderChurch(ranks) + '</section>';
 }
 
 // ---------- comparison with one kind ----------
@@ -530,27 +666,27 @@ function renderCompare() {
     const ua = S.answers[q.id], pa = k.ans[q.id];
     if (!isReal(ua) || !pa) continue;
     const ag = agree(q, ua, pa);
-    if (ag != null) lines.push({ q, ua, pa, ag });
+    if (ag != null) lines.push({ q, ua, pa, ag, w: weight(q, ua, k) });
   }
   const agreeN = lines.filter(l => l.ag >= 0.75).length;
   const partN = lines.filter(l => l.ag >= 0.4 && l.ag < 0.75).length;
   const diffN = lines.filter(l => l.ag < 0.4).length;
   let h = '<p class="back"><button type="button" class="step" id="bq-back">← back to the questions</button></p>';
-  h += '<p class="where">' + (rk === 0 ? 'Your closest kind' : rk > 0 ? 'Kind ' + (rk + 1) + ' of ' + rows.length : 'Comparison') + '</p>';
+  h += '<p class="where">' + (rk === 0 ? 'Your closest kind' : 'Kind ' + (rk + 1) + ' of ' + rows.length) + '</p>';
   h += '<h2>' + esc(k.name) + '</h2>';
   h += '<p class="gloss">' + esc([k.adj, k.dates, k.tag].filter(Boolean).join(' · ')) + '</p>';
   h += '<blockquote>' + esc(k.blurb) + '</blockquote>';
   const home = k.home && findPath(k.home);
   if (home && home.length > 1) h += '<p class="sub">On the tree: ' + home.slice(1).map(n => esc(n.name)).join(' → ') + '.' + (D.kindChurch[k.id] ? ' Church: ' + esc(CHURCH[D.kindChurch[k.id]].name) + '.' : '') + '</p>';
-  if (r) h += '<p class="score"><span class="big">' + pct(r.pct) + '</span> agreement across the ' + r.n + ' questions on which you both have a view' + (pct(r.score) !== pct(r.pct) ? ', which ranks as ' + pct(r.score) + ' once allowance is made for how few that is.' : '.')
+  h += '<p class="score"><span class="big">' + prob(r.post) + '</span> probability that this is your nearest kind, from a prior of ' + (r.prior * 100).toFixed(1) + '%.'
+    + (r.n ? ' You agree ' + pct(r.pct) + ' across the ' + r.n + ' question' + (r.n === 1 ? '' : 's') + ' on which you both have a view.' : k === NONE ? '' : ' You share no answered question with ' + esc(k.short) + ' so far.')
     + (k.wiki ? ' ' + extLink('https://en.wikipedia.org/wiki/' + encodeURIComponent(k.wiki.replace(/ /g, '_')), 'Wikipedia article') + '.' : '') + '</p>';
-  else h += '<p class="score">You share fewer than three answered questions with ' + esc(k.short) + ' so far.</p>';
-  if (lines.length) h += '<p class="sub">✓ agree ' + agreeN + ' · ~ partly ' + partN + ' · ✗ disagree ' + diffN + '</p>';
+  if (lines.length) h += '<p class="sub">✓ agree ' + agreeN + ' · ~ partly ' + partN + ' · ✗ disagree ' + diffN + '. Bits are the weight of evidence each answer lends ' + esc(k.short) + ' against the field: +1 doubles the odds, −1 halves them.</p>';
   const mark = ag => ag >= 0.75 ? ['yes', '✓'] : ag >= 0.4 ? ['part', '~'] : ['no', '✗'];
-  const table = ls => '<div class="table-wrap"><table><thead><tr><th>Question</th><th>You</th><th>' + esc(k.short) + '</th><th><span class="sr">Verdict</span></th></tr></thead><tbody>' + ls.map(l => {
+  const table = ls => '<div class="table-wrap"><table><thead><tr><th>Question</th><th>You</th><th>' + esc(k.short) + '</th><th class="wt">Bits</th><th><span class="sr">Verdict</span></th></tr></thead><tbody>' + ls.map(l => {
     const [cls, sym] = mark(l.ag);
     return '<tr' + (l.ag < 0.4 ? ' class="diff"' : '') + '><td class="q">' + jumpBtn(l.q.id) + '</td><td>' + esc(fmt(l.q, l.ua)) + '</td><td>' + esc(fmt(l.q, l.pa))
-      + (k.why[l.q.id] ? '<span class="why">' + esc(k.why[l.q.id]) + '</span>' : '') + '</td><td class="mk ' + cls + '" title="' + pct(l.ag) + ' agreement">' + sym + '</td></tr>';
+      + (k.why[l.q.id] ? '<span class="why">' + esc(k.why[l.q.id]) + '</span>' : '') + '</td><td class="wt">' + bits(l.w) + '</td><td class="mk ' + cls + '" title="' + pct(l.ag) + ' agreement">' + sym + '</td></tr>';
   }).join('') + '</tbody></table></div>';
   if (diffN) h += '<h3>Where you part ways</h3>' + table(lines.slice().sort((x, y) => x.ag - y.ag).filter(l => l.ag < 0.4));
   if (lines.length) h += '<h3>Every shared question</h3>' + table(lines);
@@ -566,11 +702,10 @@ function exportText() {
   const r = route(S.answers), ranks = rankAll(S.answers), code = goodCode(S.answers), ch = churchScores(S.answers);
   const L = ['What kind of Bayesian are you? My answers', location.origin + location.pathname, 'Exported ' + new Date().toISOString().slice(0, 10), ''];
   L.push('PLACE ON THE TREE', r.path.length > 1 ? r.node.name + ' (' + r.path.slice(1).map(n => n.edge).join(' → ') + ')' : 'Not yet placed.', '');
-  L.push('CLOSEST KINDS');
+  L.push('CLOSEST KINDS (posterior probability)');
   if (ranks.answered < 3 || !ranks.rows.length) L.push('Answer at least 3 questions to get matches.');
   else {
-    ranks.rows.slice(0, 8).forEach((x, i) => L.push((i + 1) + '. ' + x.k.name + ', ' + pct(x.score) + ' (' + pct(x.pct) + ' agreement on ' + x.n + ' shared questions)'));
-    if (ranks.rows.length > 8) { const far = ranks.rows[ranks.rows.length - 1]; L.push('Furthest: ' + far.k.name + ', ' + pct(far.score)); }
+    ranks.rows.slice(0, 8).forEach((x, i) => L.push((i + 1) + '. ' + x.k.name + ', ' + prob(x.post) + (x.n ? ' (' + pct(x.pct) + ' agreement on ' + x.n + ' shared questions)' : '')));
   }
   L.push('', 'GOOD NUMBER', code.join('') + '   (Good himself: ' + GOOD_OWN + ')', '');
   L.push('CHURCH', ch.rows.length ? CHURCH[ch.rows[0][0]].name : 'Unassigned.', '');
@@ -588,6 +723,9 @@ function exportText() {
 function render() {
   if (S.view === 'cmp') renderCompare(); else renderQuestion();
   renderBoard();
+  settle();
+}
+function settle() {
   document.getElementById('bq-erase').disabled = !Object.keys(S.answers).length;
   document.getElementById('bq-export').disabled = !Object.values(S.answers).some(isReal);
   save();
@@ -618,7 +756,7 @@ function pick(k, j, shift) {
 function go(d) {
   const n = S.idx + d;
   if (n >= Q.length) {
-    const top = rankAll(S.answers).rows[0];
+    const ranks = rankAll(S.answers), top = ranks.answered >= 3 && ranks.rows[0];
     if (top) { S.view = 'cmp'; S.cmp = top.k.id; render(); scrollTop(); }
     else $board.scrollIntoView({ block: 'start', behavior: smooth() });
     return;
@@ -662,7 +800,17 @@ $root.addEventListener('click', (e) => {
   if (t.id === 'bq-prev') return go(-1);
   if (t.id === 'bq-next') return go(1);
   if (t.dataset.pick != null) return Q[S.idx].multi ? pick(2, +t.dataset.pick) : pick('A', +t.dataset.pick, e.shiftKey);
+  if (t.dataset.k === 'sliders') { S.sliders = !S.sliders; render(); return; }
   if (t.dataset.k) return pick(t.dataset.k, t.dataset.o != null ? +t.dataset.o : null);
+});
+// A slider moves: take the answer as it goes, and redraw the question only once it is let go.
+$root.addEventListener('input', (e) => { if (e.target.matches && e.target.matches('input.cred')) readSliders(e.target); });
+$root.addEventListener('change', (e) => {
+  if (!e.target.matches || !e.target.matches('input.cred')) return;
+  const o = e.target.dataset.o;
+  render();
+  $sheet.querySelector('input.cred[data-o="' + o + '"]')?.focus();
+  document.getElementById('bq-next')?.classList.add('flash');
 });
 // Remember whether each fold is open, so it stays that way from question to question ('toggle' does not bubble).
 $root.addEventListener('toggle', (e) => {
@@ -720,5 +868,5 @@ fill('bq-ncore', String(CORE.length));
 fill('bq-nkinds', String(KINDS.length));
 try { fill('bq-varieties', varieties().toLocaleString('en-GB')); } catch (e) {}
 render();
-window.BAYESQUIZ_API = { route, rankAll, goodCode, churchScores, decode, agree, KINDS, Q };
+window.BAYESQUIZ_API = { route, rankAll, infoGain, mostInformative, weight, goodCode, churchScores, decode, agree, KINDS, HYPS, PRIOR, GROUPS, Q };
 })();

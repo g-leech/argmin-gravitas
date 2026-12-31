@@ -198,6 +198,19 @@ categories: stats, rationality, philosophy
 #bayesquiz #bq-sheet .refs { margin: .6em 0 0; padding-left: 1.4em; }
 #bayesquiz #bq-sheet .refs li { margin-bottom: .3em; }
 #bayesquiz td.q .name { text-align: left; }
+#bayesquiz .ctl:has(.cred) { align-items: center; gap: .6em; }
+#bayesquiz input.cred { width: 10em; max-width: 45vw; margin: 0; accent-color: var(--theme); }
+#bayesquiz input.cred:not([data-set]) { opacity: .5; }
+#bayesquiz .credv { min-width: 2.6em; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+#bayesquiz .fams { list-style: none; padding: 0; margin: 1em 0 0; display: grid; gap: .4em; max-width: 36em; }
+#bayesquiz .fams li { display: grid; grid-template-columns: 13em 1fr 3em; align-items: center; gap: .8em; }
+#bayesquiz .fams .bar { position: relative; height: .7em; border-radius: 2px; background: var(--rule); }
+#bayesquiz .fams .fill { position: absolute; inset: 0 auto 0 0; border-radius: 2px; background: var(--theme); }
+#bayesquiz .fams .tick { position: absolute; top: -.2em; bottom: -.2em; width: 2px; margin-left: -1px; background: var(--fg); }
+#bayesquiz .fams .fp { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { #bayesquiz .fams li { grid-template-columns: 8.5em 1fr 3em; } }
+#bayesquiz .tree .pm { color: var(--muted); font-size: .8em; font-variant-numeric: tabular-nums; }
+#bayesquiz th.wt, #bayesquiz td.wt { width: 3.2em; color: var(--muted); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 </style>
 
 <div id="bayesquiz">
@@ -211,7 +224,7 @@ categories: stats, rationality, philosophy
 <br>
 <p>Two? IJ Good once jokingly said there were <a href="https://fitelson.org/probability/good_bayes.pdf">at least 46,656</a> varieties of Bayesian, because there are 11 active disagreements with multiple independent views. Here's a quiz in his honour.</p>
 <br>
-<p>It gives you a position in the tree of intellectual positions, a nearest-neighbour, a string summarising your view in Good's taxonomy, and a "church" (social grouping).</p>
+<p>It gives you a position in the tree of intellectual positions, a posterior over which of <span id="bq-nkinds"></span> named Bayesians (and non-Bayesians) you are nearest, a string summarising your view in Good's taxonomy, and a "church" (social grouping).</p>
 <br>
 <p>(You get reclassified after every answer so <b>you don't have to do the whole thing</b>.)</p>
 <br>
